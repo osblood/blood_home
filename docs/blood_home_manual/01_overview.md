@@ -6,7 +6,7 @@
 |---|---|---|
 | [blood_oschema](https://forge.ourworld.tf/blood_code/blood_oschema) | Makes a Hero service in Blood from its oschema, with the shared RPC library and the first services | `hero_proc`, `hero_planner` |
 | [blood_foundry](https://forge.ourworld.tf/blood_code/blood_foundry) | The backend of Hero Foundry: a repository with its history in one SQLite file | `hero_foundry` |
-| [blood_office](https://forge.ourworld.tf/blood_code/blood_office) | A native office suite, starting with Word files | `hero_office` |
+| [blood_office](https://forge.ourworld.tf/blood_code/blood_office) | A native office suite, starting with Word files, with an agent backend for them | `blood_office` (served), `hero_office` (not served) |
 
 ## Compatible with Hero
 
@@ -14,6 +14,12 @@
 - The Rust repo stays the source of a contract. Copy it again when it changes; do not edit the copy.
 - A service in Blood speaks binary RPC only. hero_router translates for browsers and for other Heroes.
 - blood_foundry reads and writes the same file format as hero_foundry.
+
+## Reaching a Blood service
+
+- hero_router calls a Blood service only when its `hero_repo.toml` has a `[[services]]` entry whose `path` holds an `oschema` or `schemas` folder. Declare only `rpc_bin` and no named socket, or hero_router takes another name. Checked in blood_office; the other repos are not checked yet.
+- blood_office serves its `document` domain with 20 methods (create, open, read, edit, comment, tracked changes, save, export, close). It is reachable through hero_router as MCP at `/local/blood_office/mcp` and as JSON-RPC at `/local/blood_office/api/document/rpc`. It runs with the window or headless.
+- blood_office's Makefile: `make start` runs it headless under hero_proc, `make start FILE=x.docx` runs it with a window on that file. Others: `build`, `check`, `test`, `test-integration`, `run`, `stop`, `restart`, `status`, `logs`, `window`, `push`.
 
 ## How far it is
 
