@@ -5,7 +5,7 @@ This repo is the place for what concerns all of them: docs, plans and issues.
 
 | Repo | What it is | Contracts in `services/` |
 |---|---|---|
-| [blood_oschema](https://forge.ourworld.tf/blood_code/blood_oschema) | Makes a Hero service in Blood from its oschema, and holds the shared RPC library | `hero_proc`, `hero_planner` |
+| [blood_oschema](https://forge.ourworld.tf/blood_code/blood_oschema) | Makes a Hero service in Blood from its oschema, with the shared RPC library and the first services | `hero_proc`, `hero_planner` |
 | [blood_foundry](https://forge.ourworld.tf/blood_code/blood_foundry) | The backend of Hero Foundry: a repository with its history in one SQLite file | `hero_foundry` |
 | [blood_office](https://forge.ourworld.tf/blood_code/blood_office) | A native office suite, starting with Word files | `hero_office` |
 
