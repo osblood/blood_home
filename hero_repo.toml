@@ -1,0 +1,29 @@
+# hero_repo.toml — home_blood
+
+name        = "home_blood"
+display     = "Blood Home"
+description = "What Hero in the language Blood is, which repos it has, and how to work on them."
+status      = "construction"
+forge_org   = "blood_code"
+forge_repo  = "home_blood"
+forge_repo_branch = "development"
+
+services = []
+
+[[content]]
+name         = "home_blood_docs"
+path         = "docs"
+display      = "home_blood Docs"
+description  = "Collection marker over the home_blood books."
+status       = "ok"
+content_type = "hero_collection"
+dependencies = []
+
+[[content]]
+name         = "home_blood_manual"
+path         = "docs/home_blood_manual"
+display      = "Hero in Blood"
+description  = "The repos of blood_code, how they fit together, and how to work on them."
+status       = "ok"
+content_type = "hero_doc"
+dependencies = []
