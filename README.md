@@ -12,4 +12,4 @@ This repo is the place for what concerns all of them: docs, plans and issues.
 All of it is research: Blood is pre-alpha, and no Hero runs on this code. The Rust code is in
 [lhumina_code](https://forge.ourworld.tf/lhumina_code).
 
-Read [docs/home_blood_manual](docs/home_blood_manual/01_overview.md) first. Work happens on the branch `development`.
+Read [docs/blood_home_manual](docs/blood_home_manual/01_overview.md) first. Work happens on the branch `development`.
