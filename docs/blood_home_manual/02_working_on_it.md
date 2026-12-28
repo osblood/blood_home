@@ -31,6 +31,7 @@ Then commit the copy by itself, so that the change of the contract can be seen.
 
 | Repo | Where its `services/` comes from |
 |---|---|
-| blood_oschema | `hero_proc/services/hero_proc` and `hero_planner/services/hero_planner` |
+| blood_oschema | `hero_proc/services/hero_proc` |
+| blood_planner | `hero_planner/services/hero_planner`: `make contract` there |
 | blood_foundry | `hero_foundry/services` |
 | blood_office | `hero_office_ui/services` |
