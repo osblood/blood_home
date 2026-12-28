@@ -33,5 +33,6 @@ Then commit the copy by itself, so that the change of the contract can be seen.
 |---|---|
 | blood_oschema | `hero_proc/services/hero_proc` |
 | blood_planner | `hero_planner/services/hero_planner`: `make contract` there |
+| blood_business | `hero_business/services/hero_business`: `make contract` there |
 | blood_foundry | `hero_foundry/services` |
 | blood_office | `hero_office_ui/services` |
