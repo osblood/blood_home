@@ -1,0 +1,15 @@
+title    = "Hero in Blood"
+subtitle = "From a clean machine to a running service: the org, the language, install, makefiles, command line and UI"
+author   = "OurWorld Engineering"
+date     = "December 2026"
+template = "clean-eu"
+formats  = ["ebook", "pdf"]
+tags     = ["lhumina", "blood", "manual"]
+
+[input]
+sort      = "alphabetical"
+recursive = true
+
+[headings]
+auto_number  = true
+number_depth = 2

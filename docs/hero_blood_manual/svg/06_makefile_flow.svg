@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="960" height="380" fill="#ffffff"/>
+  <text x="480" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#1d2b3a">What the standard Makefile does</text>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d2b3a"/></marker></defs>
+  <g font-size="14" text-anchor="middle" fill="#1d2b3a">
+    <rect x="20" y="150" width="130" height="60" rx="10" fill="#f4f7fb" stroke="#8aa4c4" stroke-width="2"/>
+    <text x="85" y="186" font-weight="bold">make libs</text>
+    <rect x="185" y="150" width="130" height="60" rx="10" fill="#f4f7fb" stroke="#8aa4c4" stroke-width="2"/>
+    <text x="250" y="186" font-weight="bold">make gen</text>
+    <rect x="350" y="150" width="130" height="60" rx="10" fill="#e8f0fb" stroke="#4a78b5" stroke-width="2"/>
+    <text x="415" y="186" font-weight="bold">make build</text>
+    <rect x="515" y="150" width="130" height="60" rx="10" fill="#e8f0fb" stroke="#4a78b5" stroke-width="2"/>
+    <text x="580" y="186" font-weight="bold">make test</text>
+    <rect x="680" y="150" width="130" height="60" rx="10" fill="#eef8f0" stroke="#4f9a63" stroke-width="2"/>
+    <text x="745" y="186" font-weight="bold">make install</text>
+    <rect x="800" y="150" width="140" height="60" rx="10" fill="#eef8f0" stroke="#4f9a63" stroke-width="2"/>
+    <text x="870" y="186" font-weight="bold">make run</text>
+  </g>
+  <line x1="150" y1="180" x2="182" y2="180" stroke="#1d2b3a" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="315" y1="180" x2="347" y2="180" stroke="#1d2b3a" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="480" y1="180" x2="512" y2="180" stroke="#1d2b3a" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="645" y1="180" x2="677" y2="180" stroke="#1d2b3a" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="810" y1="180" x2="800" y2="180" stroke="none"/>
+  <g font-size="12" fill="#4a5a6a" text-anchor="middle">
+    <text x="85" y="232">shared libs</text>
+    <text x="250" y="232">schemas to Blood</text>
+    <text x="415" y="232">the program</text>
+    <text x="580" y="232">unit and integration</text>
+    <text x="745" y="232">to ~/hero/bin</text>
+    <text x="870" y="232">start under hero_proc</text>
+  </g>
+  <g font-size="13" fill="#1d2b3a">
+    <text x="60" y="290" font-weight="bold">Also in the file</text>
+    <text x="60" y="312">check, lint, test-integration, test-compat, test-all, start, stop, restart, status, logs, info, push</text>
+    <text x="60" y="334">Every target has a ## line, so make shows it. Never edit the Makefile of one repo: change the shared one.</text>
+  </g>
+</svg>
