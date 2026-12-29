@@ -22,9 +22,9 @@ It can be run again at any time. It never throws work away, never removes an old
 
 ## What it does, in order
 
-1. **Pre-flight.** It checks for `git`, `curl`, `make` and `python3`, and for the host: Apple Silicon and macOS 15 or newer, or Linux. On a Mac it needs Apple Clang 17 or newer.
+1. **Pre-flight.** It checks for `git`, `curl`, `make` and `python3`, and for the host: Apple Silicon (`arm64`) and macOS 15 or newer (Intel Macs have no Blood 0.0.26 release), or Linux (`x86_64`). On a Mac it needs Apple Clang 17 or newer. On Linux no `sudo` or system `clang` is required: `setup.sh` installs a self-contained rootless UI runtime (`~/.local/blood-ui`, Clang 19 + `ui-clang` + Wayland/Vulkan/Weston) and the Makefiles automatically set `BLOOD_CC` to `~/.local/blood-ui/bin/ui-clang` when host `clang` is absent. Window binaries on Linux are built through `blood_lib/scripts/build_window.py`.
 2. **Folders.** It works in `~/hero` only: code in `~/hero/code`, programs in `~/hero/bin`. Other folders would give two halves of one install.
-3. **Repos.** It clones `blood_lab`, `blood_lib` and `blood_oschema` into `~/hero/code`, or fast-forwards them to the branch (`development`). A clone is made beside its folder first, so a broken clone leaves nothing behind.
+3. **Repos.** It clones `blood_lab`, `blood_lib`, `poraui` (shallow `--depth 1` to avoid pulling full binary history) and `blood_oschema` into `~/hero/code`, or fast-forwards them to the branch (`development`). A clone is made beside its folder first, so a broken clone leaves nothing behind.
 4. **Blood.** It reads the version from `workspace.blood` in `blood_lab` (0.0.26) and makes sure it is installed at `~/.local/blood`. It uses `blood_lib/scripts/setup.sh` for that.
 5. **hlab.** It builds the workstation tool with `make install` in `blood_lab`. The result is `~/hero/bin/hlab`.
 6. **Every app.** It runs `hlab build` for each Blood app it knows, in order, and restarts nothing unless you ask.
