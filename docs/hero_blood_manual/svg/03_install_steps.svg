@@ -24,25 +24,25 @@
     <text x="670" y="158">in blood_lab</text>
     <text x="670" y="180">-&gt; ~/hero/bin/hlab</text>
     <rect x="780" y="90" width="160" height="110" rx="10" fill="#eef8f0" stroke="#4f9a63" stroke-width="2"/>
-    <text x="860" y="118" font-weight="bold">5. hlab builds all</text>
-    <text x="860" y="140">every app</text>
-    <text x="860" y="158">hlab build NAME</text>
-    <text x="860" y="180">then clean old names</text>
+    <text x="860" y="118" font-weight="bold">5. hlab install</text>
+    <text x="860" y="140">the deployment</text>
+    <text x="860" y="158">builds and starts it</text>
+    <text x="860" y="180">asks if all is well</text>
   </g>
   <line x1="180" y1="145" x2="208" y2="145" stroke="#1d2b3a" stroke-width="2" marker-end="url(#a)"/>
   <line x1="370" y1="145" x2="398" y2="145" stroke="#1d2b3a" stroke-width="2" marker-end="url(#a)"/>
   <line x1="560" y1="145" x2="588" y2="145" stroke="#1d2b3a" stroke-width="2" marker-end="url(#a)"/>
   <line x1="750" y1="145" x2="778" y2="145" stroke="#1d2b3a" stroke-width="2" marker-end="url(#a)"/>
   <g font-size="13" fill="#4a5a6a" text-anchor="middle">
-    <text x="480" y="250">Re-running is safe: it never removes a program before the new one is installed and running,</text>
+    <text x="480" y="250">Re-running is safe: hlab install only builds what is missing or old,</text>
     <text x="480" y="270">and it never touches data. A lock stops two runs at once.</text>
   </g>
   <g font-size="13" fill="#1d2b3a">
     <text x="60" y="320" font-weight="bold">Flags</text>
     <text x="60" y="342">--dry-run   show, change nothing</text>
     <text x="330" y="342">--only-hlab   stop after hlab</text>
-    <text x="600" y="342">--restart   restart running services</text>
-    <text x="60" y="366">--apps "A B"   a list of apps</text>
+    <text x="600" y="342">--no-start   install, start nothing</text>
+    <text x="60" y="366">NAME...   a deployment or apps</text>
     <text x="330" y="366">--pull   fast-forward app repos</text>
     <text x="600" y="366">--force   keep local work on a branch</text>
   </g>

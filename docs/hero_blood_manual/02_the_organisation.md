@@ -6,7 +6,7 @@ Every Blood repo lives in the `blood_code` organisation on the Forge: `forge.our
 
 ## Programs and their names
 
-A program that a person or a service runs is named with a short **`h`** prefix. The one exception today is `blood_buildmaster`, which keeps its full name. The rules are the same for all the others:
+A program that a person or a service runs is named with a short **`h`** prefix. The exceptions today are `blood_buildmaster` and `blood_agent`, which keep their full names. The rules are the same for all the others:
 
 - The **service** has the plain name: `hboard`, `hplanner`, `hbiz`, `hcode`, `hfoundry`, `hoffice`, `hlab`, `hpub`.
 - The **window** has the suffix `_ui`: `hboard_ui`, `hplanner_ui`.
@@ -31,10 +31,15 @@ The name in hero_proc is the name of the program file. The socket, the data fold
 | `blood_publisher` | `hpub` | Finds the books in your repos and publishes them as web pages |
 | `blood_buildmaster` | `blood_buildmaster` | Builds Blood programs and books |
 | `blood_doc_generator` | `hdocs`, `hdocs_ui` | Books from folders of Markdown |
+| `blood_agent` | `blood_agent` | The one agent for all work |
+| `blood_reflex` | `hreflex` | `hero_reflex` in Blood, beside the Rust one |
+| `blood_router` | `hrouter` | `hero_router` in Blood, beside the Rust one |
 | `blood_oschema` | `hoschema` | The generator: schemas to Blood code, client and server |
 | `blood_lib` | none | The shared libraries every repo uses |
 | `blood_skills` | none | Agent skills for Blood |
 | `blood_home` | none | This manual, and the overview of the repos |
+| `blood_release` | none | Packages with a minimal local Hero |
+| `blood_freeflow` | none | The specification of Freeflow in Blood |
 
 ## Which repo to start with
 

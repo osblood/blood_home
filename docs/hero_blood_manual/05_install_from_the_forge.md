@@ -23,12 +23,12 @@ git clone --branch development https://forge.ourworld.tf/blood_code/blood_planne
 ## Build and install one program
 
 ```bash
-hlab build hplanner            # compile, test where the repo has tests, install to ~/hero/bin
-hlab build hplanner --restart  # the same, then restart the service so it uses the new program
+hlab install hplanner          # get it, build it, install it to ~/hero/bin, start it
+hlab build hplanner --restart  # build what is in the checkout, install it, restart the service so it uses the new program
 hlab service start hplanner    # start by the name of the program
 ```
 
-`hlab build` takes the program names of chapter 2. It compiles on this machine only.
+Both take the program names of chapter 2 and the deployments of chapter 4. It compiles on this machine only.
 
 ## Build it by hand
 
@@ -47,10 +47,10 @@ The Blood toolchain is not in the Forge. It comes from its own installer, pinned
 ## Pull a newer version of everything
 
 ```bash
-bash ~/hero/code/blood_lab/scripts/hlab_build.sh --pull --restart
+hlab update
 ```
 
-It fast-forwards every app repo, rebuilds, reinstalls and restarts the running services. Local commits are not lost: a repo that cannot fast-forward keeps its HEAD and says so.
+It brings `hlab` itself up to date first. Then it fast-forwards the repo of every app that is installed, builds those with something new, and restarts their services when they run. Local commits are not lost: a repo that cannot fast-forward keeps its HEAD and says so.
 
 ## Share your work back
 
