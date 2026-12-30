@@ -1,10 +1,10 @@
 # The Command Line
 
-Every Hero program has the same standard words, with the same meaning and the same exit codes. People, `hlab` and the scripts need to learn only one set.
+**Every program has the same standard commands, with the same meaning and the same exit codes.** Learn them once, for people, scripts and agents.
 
-![Life of a service under its program](svg/04_service_lifecycle.svg)
+![The life of a service](../svg/04_service_life.svg)
 
-## The standard words
+## The standard commands
 
 | Command | Does |
 |---|---|
@@ -20,7 +20,8 @@ Every Hero program has the same standard words, with the same meaning and the sa
 | `--delete` | stops it and takes it out of hero_proc. Data and program stay |
 | `--health` | asks the running service: `blood_whiteboard is well` |
 | `--version`, `--info` | name, version and commit |
-| `--meta` | the schemas, screens and flows in the program, as JSON |
+| `--meta` | which schemas, screens and flows are in the program, as JSON |
+| `--screen` | with `--start`: in `screen`, also when hero_proc answers |
 | `--debug [NAME] [--visible]` | only for programs with a window: tests and agents can see and use it |
 
 `--status`, `--list`, `--health`, `--version` and `--info` take `--json`.
@@ -39,21 +40,21 @@ Every Hero program has the same standard words, with the same meaning and the sa
 ```bash
 hboard --status          # hboard: running, in hero_proc      (exit 0)
 hboard --health          # blood_whiteboard is well
-hboard --info --json     # {"name":"blood_whiteboard","version":"0.1.0",...}
+hboard --info --json     # {"name":"blood_whiteboard","version":"0.1.0","commit":"…","language":"blood"}
 hboard --logs -n 50
 hboard --restart
 ```
 
 ## Commands of the service itself
 
-A service can add its own words for people, for example `hoffice list`. A word of the service is written without the `--` prefix; the standard words start with `--`. Such a command calls the running server over `rpc_bin.sock`. It does not open the data itself.
+A service can add commands for people, for example `hproxy doors` or `hpub list`. The service's own commands have no `--`, and the standard ones do. Such a command calls the running server over `rpc_bin.sock`. It does not open the data itself.
 
-## Where the words come from
+## Where they come from
 
-The standard words are one library, `command_line` in `blood_lib`. A program calls it first, so the words are the same everywhere. Change them there, never in a repo.
+The standard commands are one library, `command_line` in `blood_lib`. A program calls it first, so they are the same everywhere. Change them there, never in a repo.
 
 ## How a program reaches hero_proc
 
 `hboard --start` asks hero_proc to run the program file at its own path, with `--server`. The name in hero_proc is the name of the program file: `hboard`. An old entry with a different name is removed by `--start`, `--restart`, `--stop` or `--delete`.
 
-When hero_proc does not answer, the program is started in `screen` instead. `--status` says so. Such a program is not restarted after a failure or a reboot. `screen -r blood.<name>` shows it, and its log is in `$PATH_VAR/command_line/<name>.log`. Do not write pid files or `nohup` scripts of your own.
+When hero_proc does not answer, the program is started in `screen` instead. `--status` says so. Such a program is not restarted after a failure or a reboot. `screen -r blood.<name>` shows it, and its log is in `$PATH_VAR/command_line/<name>.log`.

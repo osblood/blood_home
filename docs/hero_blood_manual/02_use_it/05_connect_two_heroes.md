@@ -1,6 +1,6 @@
-# Connect to Another Hero
+# Connect Two Heroes
 
-With one link, `hnav` on your computer works with the services of another Hero, as a full admin. No port has to be opened: the two Heroes find each other over Mycelium.
+**With one link, `hnav` on your computer works with the services of another Hero, as a full admin.** No port has to be opened: the two Heroes find each other over [Mycelium](https://github.com/threefoldtech/mycelium), a network that encrypts from end to end.
 
 ## Connect, in two steps
 
@@ -28,8 +28,7 @@ hnav --hero berlin
 
 *Marketplace* now lists the happs of berlin, and each one that you open talks to berlin.
 
-> [!WARNING]
-> Who has the link is a full admin of that Hero. Give it only to somebody you trust, and not in a public chat. With the key alone nobody gets in.
+> **Careful.** Who has the link is a full admin of that Hero. Give it only to somebody you trust, and not in a public chat. With the key alone nobody gets in.
 
 ## With buttons
 
@@ -63,11 +62,11 @@ hnav connect list                 # the Heroes you know, and what you may do the
 The other side sees your key, and that says little. So tell your Hero who it is. It passes this on to each Hero that it connects to, and gets the same from them:
 
 ```bash
-hnav connect me "Laptop of Jan" --person "Jan" --contact "jan@example.com" --place "Ghent"
+hnav connect me "Laptop of Ada" --person "Ada" --contact "ada@example.com" --place "Brussels"
 hnav connect me                   # what is there now
 ```
 
-These are your own words; only the key is proven. The other side sees them in its list of Heroes and, in the console of hero_router, with your key. For one time only: `hnav connect LINK --as "Jan, from the train"`.
+These are your own words; only the key is proven. The other side sees them in its list of Heroes and, in the console of hero_router, with your key. For one time only: `hnav connect LINK --as "Ada, from the train"`.
 
 ## More choices
 

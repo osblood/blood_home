@@ -1,12 +1,16 @@
-# Open a Folder with hnav
+# The Navigator
 
-`hnav` is the Blood Navigator. Give it a folder, and it opens what is in there: a **happ** (screens, in a folder with `happ.otoml`), or a folder with **flows** (`.hflow` files). Nothing is registered, imported or built first.
+**`hnav` is one window for the screens of all services.** Start it without anything, and it shows the services, books and apps of your Hero.
+
+![The Navigator](../images/hnav.png)
+
+## Open a folder
+
+Give it a folder, and it opens what is in there: a **happ** (screens, in a folder with `happ.otoml`), or **flows** (`.hflow` files). Nothing has to be registered, imported or built first.
 
 ```bash
-cd ~/hero/code/blood_navigator && make install     # puts hnav in ~/hero/bin
-
 hnav .                                             # the folder you are in
-hnav ~/hero/code/hero_system_sal/flows_tests       # a folder with flows
+hnav my_flows                                      # a folder with flows
 hnav ~/hero/code/blood_planner/services/hero_planner/happs2/planner    # one happ
 ```
 

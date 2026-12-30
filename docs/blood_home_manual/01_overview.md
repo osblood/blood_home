@@ -1,29 +1,34 @@
 # Overview
 
-**`blood_code` holds Hero parts written in Blood. They keep to the contracts of the Rust services, so either can stand in for the other.**
+**`blood_code` holds parts of Hero OS, written in Blood.** Together they are Blood OS. The manual *Blood OS*, in this same repo, says what it is, how to install it and what we measured. This small book is for who works on the repos.
 
-| Repo | What it is | Contracts in `services/` |
+The list of all repos, with their programs, is in one place: *The Repos* in that manual.
+
+## Contracts
+
+A contract is the folder `services/<service>/`: the schemas, the screens and the flows. Most services have the contract of the one in Rust, so either can stand in for the other.
+
+| Repo | Contract in `services/` | Comes from |
 |---|---|---|
-| [blood_oschema](https://forge.ourworld.tf/blood_code/blood_oschema) | Makes a Hero service in Blood from its oschema, for the other repos here | `hero_proc`, to test with |
-| [blood_planner](https://forge.ourworld.tf/blood_code/blood_planner) | Projects, boards, plans, money and time: the example of a whole service | `hero_planner` |
-| [blood_business](https://forge.ourworld.tf/blood_code/blood_business) | Customers, deals, contracts, invoices, books and people. The largest service: 13 domains, 793 methods | `hero_business` |
-| [blood_communicator](https://forge.ourworld.tf/blood_code/blood_communicator) | Contacts, calendar and messages, and what other Heroes may do with them. It has its own contract: Heroes call each other, without custom messages | |
-| [blood_foundry](https://forge.ourworld.tf/blood_code/blood_foundry) | The backend of Hero Foundry: a repository with its history in one SQLite file | `hero_foundry` |
-| [blood_office](https://forge.ourworld.tf/blood_code/blood_office) | A native office suite, starting with Word files, with an agent backend for them | `blood_office` (served), `hero_office` (not served) |
+| blood_planner | `hero_planner` | Rust |
+| blood_business | `hero_business` | Rust |
+| blood_foundry | `hero_foundry`, and a small one of its own | Rust |
+| blood_code | `hero_code` | Rust, without slides; the domain `git` is changed here |
+| blood_reflex | `hero_reflex` | Rust |
+| blood_router | `hero_router` | Rust |
+| blood_proxy | `hero_proxy` | Rust |
+| blood_office | `blood_office` (served), `hero_office` (not served) | its own |
+| blood_whiteboard, blood_communicator, blood_agent, blood_doc_generator, blood_publisher, blood_buildmaster, blood_lab | the name of the repo | its own |
+| blood_oschema | `hero_proc`, to test with | Rust |
 
-## Compatible with Hero
-
-- `services/<service>/oschemas` is the contract of a service, and `services/<service>/happs` holds its screens. Each repo has a copy from the Rust repo, in the same places.
-- The Rust repo stays the source of a contract. Copy it again when it changes; do not edit the copy.
+- For a contract from Rust, the Rust repo stays the source. Copy it again when it changes, and do not edit the copy.
 - A service in Blood speaks binary RPC only. hero_router translates for browsers and for other Heroes.
 - blood_foundry reads and writes the same file format as hero_foundry.
 
 ## Reaching a Blood service
 
-- hero_router calls a Blood service only when its `hero_repo.toml` has a `[[services]]` entry whose `path` holds an `oschema` or `schemas` folder. Declare only `rpc_bin` and no named socket, or hero_router takes another name. Checked in blood_office; the other repos are not checked yet.
-- blood_office serves its `document` domain with 20 methods (create, open, read, edit, comment, tracked changes, save, export, close). It is reachable through hero_router as MCP at `/local/blood_office/mcp` and as JSON-RPC at `/local/blood_office/api/document/rpc`. It runs with the window or headless.
-- blood_office's Makefile: `make start` runs it headless under hero_proc, `make start FILE=x.docx` runs it with a window on that file. Others: `build`, `check`, `test`, `test-integration`, `run`, `stop`, `restart`, `status`, `logs`, `window`, `push`.
+hero_router finds a service by its socket, and asks it for its definitions. In `hero_repo.toml` the `[[services]]` entry has `purpose = ["rpc"]` and `sockets = []`. Do not declare `rpc_bin` there: the router then looks for a service with another name.
 
 ## How far it is
 
-Blood is pre-alpha and changes often. No Hero runs on this code. What was tried and measured is in the manual of each repo.
+Blood is pre-alpha and changes often. Since 30 December 2026 `hreflex` runs one of our own Heroes in place of the service in Rust. What was tried and measured is in the manual of each repo, and together in *Blood OS*.

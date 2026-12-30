@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="'IBM Plex Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" role="img" aria-label="Blood against Rust, how many times better">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#ff4258"/></marker></defs>
+<rect width="960" height="560" fill="#0a0a0a"/>
+<rect x="20" y="16" width="133" height="22" fill="#ff4258"/>
+<text x="28" y="32" font-size="13" fill="#0a0a0a" font-weight="bold">BLOOD IS BETTER</text>
+<text x="416" y="71" font-size="13" fill="#d8d5cf" text-anchor="end">router: small call, 64 connections</text>
+<rect x="430" y="56" width="348" height="20" fill="#dc1f3a"/>
+<text x="786" y="71" font-size="13" fill="#f4f2ee" font-weight="bold">11.3×</text>
+<text x="416" y="107" font-size="13" fill="#d8d5cf" text-anchor="end">router: CPU for each request</text>
+<rect x="430" y="92" width="285" height="20" fill="#dc1f3a"/>
+<text x="723" y="107" font-size="13" fill="#f4f2ee" font-weight="bold">7.3×</text>
+<text x="416" y="143" font-size="13" fill="#d8d5cf" text-anchor="end">router: memory at rest</text>
+<rect x="430" y="128" width="191" height="20" fill="#dc1f3a"/>
+<text x="629" y="143" font-size="13" fill="#f4f2ee" font-weight="bold">3.8×</text>
+<text x="416" y="179" font-size="13" fill="#d8d5cf" text-anchor="end">proxy: CPU for 100 bytes</text>
+<rect x="430" y="164" width="222" height="20" fill="#dc1f3a"/>
+<text x="660" y="179" font-size="13" fill="#f4f2ee" font-weight="bold">4.7×</text>
+<text x="416" y="215" font-size="13" fill="#d8d5cf" text-anchor="end">reflex: find 50 lines in a log</text>
+<rect x="430" y="200" width="334" height="20" fill="#dc1f3a"/>
+<text x="772" y="215" font-size="13" fill="#f4f2ee" font-weight="bold">10.3×</text>
+<text x="416" y="251" font-size="13" fill="#d8d5cf" text-anchor="end">reflex: run four sums, 16 at once</text>
+<rect x="430" y="236" width="99" height="20" fill="#dc1f3a"/>
+<text x="537" y="251" font-size="13" fill="#f4f2ee" font-weight="bold">2.0×</text>
+<text x="416" y="287" font-size="13" fill="#d8d5cf" text-anchor="end">reflex: ping, one caller</text>
+<rect x="430" y="272" width="0" height="20" fill="#dc1f3a"/>
+<text x="438" y="287" font-size="13" fill="#f4f2ee" font-weight="bold">1.0×, the same</text>
+<line x1="430" y1="46" x2="430" y2="306" stroke="#94918b" stroke-width="1"/>
+<rect x="20" y="328" width="126" height="22" fill="#ff4258"/>
+<text x="28" y="344" font-size="13" fill="#0a0a0a" font-weight="bold">RUST IS BETTER</text>
+<text x="416" y="383" font-size="13" fill="#d8d5cf" text-anchor="end">reflex: ping, 128 callers *</text>
+<rect x="430" y="368" width="302" height="20" fill="#6c6a66"/>
+<text x="740" y="383" font-size="13" fill="#f4f2ee" font-weight="bold">8.2×</text>
+<text x="416" y="419" font-size="13" fill="#d8d5cf" text-anchor="end">router: threads</text>
+<rect x="430" y="404" width="420" height="20" fill="#6c6a66"/>
+<text x="858" y="419" font-size="13" fill="#f4f2ee" font-weight="bold">18.7×</text>
+<text x="416" y="455" font-size="13" fill="#d8d5cf" text-anchor="end">proxy: memory after the load</text>
+<rect x="430" y="440" width="125" height="20" fill="#6c6a66"/>
+<text x="563" y="455" font-size="13" fill="#f4f2ee" font-weight="bold">2.4×</text>
+<text x="416" y="491" font-size="13" fill="#d8d5cf" text-anchor="end">reflex: disk after the load</text>
+<rect x="430" y="476" width="157" height="20" fill="#6c6a66"/>
+<text x="595" y="491" font-size="13" fill="#f4f2ee" font-weight="bold">3.0× (more work kept)</text>
+<line x1="430" y1="358" x2="430" y2="510" stroke="#94918b" stroke-width="1"/>
+<text x="20" y="534" font-size="12" fill="#94918b">* In the long test. Measured again in turns on one machine, the two were equal.</text>
+</svg>

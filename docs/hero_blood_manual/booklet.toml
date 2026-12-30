@@ -1,15 +1,37 @@
-title    = "Hero in Blood"
-subtitle = "From a clean machine to a running service: the org, the language, install, makefiles, command line and UI"
-author   = "OurWorld Engineering"
+title    = "Blood OS"
+subtitle = "The manual: parts of Hero OS, written again in the language Blood"
+author   = "Incubaid NV, Belgium"
 date     = "December 2026"
-template = "clean-eu"
+template = "blood_os"
 formats  = ["ebook", "pdf"]
-tags     = ["lhumina", "blood", "manual"]
+tags     = ["blood", "blood-os", "manual"]
 
 [input]
 sort      = "alphabetical"
 recursive = true
 
 [headings]
-auto_number  = true
+auto_number  = false
 number_depth = 2
+
+[toc]
+enabled = true
+depth   = 2
+title   = "Contents"
+
+[images]
+default_width  = "100%"
+default_align  = "center"
+caption        = true
+caption_source = "alt"
+break_inside   = "avoid"
+
+[pagination]
+h1_page_break_before       = true
+keep_headings_with_next    = true
+avoid_break_inside_tables  = true
+avoid_break_inside_figures = true
+
+# The style of the ebook is in title/title.md: the look of a dark template does not reach it otherwise.
+[ebook]
+embeds = true

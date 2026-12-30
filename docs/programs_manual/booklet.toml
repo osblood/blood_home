@@ -1,10 +1,10 @@
 title    = "Get and Build Programs"
 subtitle = "Download a program with one command, open them all as a drive, and have the farm build yours"
-author   = "OurWorld Engineering"
+author   = "Incubaid NV, Belgium"
 date     = "December 2026"
-template = "clean-eu"
+template = "blood_os"
 formats  = ["pdf", "ebook"]
-tags     = ["lhumina", "blood", "build", "download"]
+tags     = ["blood", "build", "download"]
 
 [input]
 sort      = "alphabetical"
@@ -17,7 +17,7 @@ number_depth = 2
 [toc]
 enabled = true
 depth   = 2
-title   = "Get and Build Programs"
+title   = "Contents"
 
 [images]
 default_width  = "95%"
@@ -31,3 +31,7 @@ h1_page_break_before       = true
 keep_headings_with_next    = true
 avoid_break_inside_tables  = true
 avoid_break_inside_figures = true
+
+# The style of the ebook is in title/title.md: the look of a dark template does not reach it otherwise.
+[ebook]
+embeds = true

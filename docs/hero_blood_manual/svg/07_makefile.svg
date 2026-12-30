@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" font-family="'IBM Plex Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" role="img" aria-label="The standard Makefile">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#ff4258"/></marker></defs>
+<rect width="960" height="220" fill="#0a0a0a"/>
+<rect x="20" y="30" width="136" height="96" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="34" y="56" font-size="15" fill="#f4f2ee" font-weight="bold">libs</text>
+<text x="34" y="80" font-size="13" fill="#d8d5cf">blood_lib</text>
+<text x="34" y="100" font-size="13" fill="#d8d5cf">to lib/</text>
+<line x1="156" y1="78" x2="174" y2="78" stroke="#ff4258" stroke-width="2" marker-end="url(#a)"/>
+<rect x="176" y="30" width="136" height="96" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="190" y="56" font-size="15" fill="#f4f2ee" font-weight="bold">gen</text>
+<text x="190" y="80" font-size="13" fill="#d8d5cf">schemas to</text>
+<text x="190" y="100" font-size="13" fill="#d8d5cf">Blood code</text>
+<line x1="312" y1="78" x2="330" y2="78" stroke="#ff4258" stroke-width="2" marker-end="url(#a)"/>
+<rect x="332" y="30" width="136" height="96" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="346" y="56" font-size="15" fill="#f4f2ee" font-weight="bold">build</text>
+<text x="346" y="80" font-size="13" fill="#d8d5cf">target/</text>
+<text x="346" y="100" font-size="13" fill="#d8d5cf">&lt;name&gt;</text>
+<line x1="468" y1="78" x2="486" y2="78" stroke="#ff4258" stroke-width="2" marker-end="url(#a)"/>
+<rect x="488" y="30" width="136" height="96" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="502" y="56" font-size="15" fill="#f4f2ee" font-weight="bold">test</text>
+<text x="502" y="80" font-size="13" fill="#d8d5cf">tests of</text>
+<text x="502" y="100" font-size="13" fill="#d8d5cf">the code</text>
+<line x1="624" y1="78" x2="642" y2="78" stroke="#ff4258" stroke-width="2" marker-end="url(#a)"/>
+<rect x="644" y="30" width="136" height="96" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="658" y="56" font-size="15" fill="#f4f2ee" font-weight="bold">install</text>
+<text x="658" y="80" font-size="13" fill="#d8d5cf">to</text>
+<text x="658" y="100" font-size="13" fill="#d8d5cf">~/hero/bin</text>
+<line x1="780" y1="78" x2="798" y2="78" stroke="#ff4258" stroke-width="2" marker-end="url(#a)"/>
+<rect x="800" y="30" width="136" height="96" fill="#161618" stroke="#ff4258" stroke-width="2"/>
+<text x="814" y="56" font-size="15" fill="#f4f2ee" font-weight="bold">run</text>
+<text x="814" y="80" font-size="13" fill="#d8d5cf">starts it</text>
+<text x="814" y="100" font-size="13" fill="#d8d5cf">and waits</text>
+<text x="20" y="166" font-size="13" fill="#94918b">make build does libs and gen first. make run also installs. make check is what must be good</text>
+<text x="20" y="186" font-size="13" fill="#94918b">before a push. make alone shows all targets with a line about each.</text>
+</svg>

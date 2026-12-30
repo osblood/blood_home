@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="'IBM Plex Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" role="img" aria-label="The programs of Blood OS">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#ff4258"/></marker></defs>
+<rect width="960" height="560" fill="#0a0a0a"/>
+<rect x="20" y="16" width="110" height="22" fill="#ff4258"/>
+<text x="28" y="32" font-size="13" fill="#0a0a0a" font-weight="bold">WHAT YOU SEE</text>
+<rect x="20" y="48" width="221" height="54" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="32" y="70" font-size="14" fill="#f4f2ee" font-weight="bold">hnav</text>
+<text x="32" y="90" font-size="12" fill="#94918b">Navigator, all screens</text>
+<rect x="253" y="48" width="221" height="54" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="265" y="70" font-size="14" fill="#f4f2ee" font-weight="bold">hoffice</text>
+<text x="265" y="90" font-size="12" fill="#94918b">Word, Excel, PowerPoint</text>
+<rect x="486" y="48" width="221" height="54" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="498" y="70" font-size="14" fill="#f4f2ee" font-weight="bold">h…_ui</text>
+<text x="498" y="90" font-size="12" fill="#94918b">a window of a service</text>
+<rect x="719" y="48" width="221" height="54" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="731" y="70" font-size="14" fill="#f4f2ee" font-weight="bold">hproxy</text>
+<text x="731" y="90" font-size="12" fill="#94918b">web pages, to a browser</text>
+<rect x="20" y="118" width="157" height="22" fill="#ff4258"/>
+<text x="28" y="134" font-size="13" fill="#0a0a0a" font-weight="bold">WHAT DOES THE WORK</text>
+<rect x="20" y="150" width="221" height="54" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="32" y="172" font-size="14" fill="#f4f2ee" font-weight="bold">hplanner</text>
+<text x="32" y="192" font-size="12" fill="#94918b">projects, time, money</text>
+<rect x="253" y="150" width="221" height="54" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="265" y="172" font-size="14" fill="#f4f2ee" font-weight="bold">hbiz</text>
+<text x="265" y="192" font-size="12" fill="#94918b">customers, invoices</text>
+<rect x="486" y="150" width="221" height="54" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="498" y="172" font-size="14" fill="#f4f2ee" font-weight="bold">hcommunicator</text>
+<text x="498" y="192" font-size="12" fill="#94918b">mail, chat, calendar</text>
+<rect x="719" y="150" width="221" height="54" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="731" y="172" font-size="14" fill="#f4f2ee" font-weight="bold">hboard</text>
+<text x="731" y="192" font-size="12" fill="#94918b">whiteboards</text>
+<rect x="20" y="214" width="221" height="54" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="32" y="236" font-size="14" fill="#f4f2ee" font-weight="bold">hfoundry</text>
+<text x="32" y="256" font-size="12" fill="#94918b">repos, whole history</text>
+<rect x="253" y="214" width="221" height="54" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="265" y="236" font-size="14" fill="#f4f2ee" font-weight="bold">hcode</text>
+<text x="265" y="256" font-size="12" fill="#94918b">files, changes, jobs</text>
+<rect x="486" y="214" width="221" height="54" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="498" y="236" font-size="14" fill="#f4f2ee" font-weight="bold">hdocs, hpub</text>
+<text x="498" y="256" font-size="12" fill="#94918b">books, and their pages</text>
+<rect x="719" y="214" width="221" height="54" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="731" y="236" font-size="14" fill="#f4f2ee" font-weight="bold">blood_agent</text>
+<text x="731" y="256" font-size="12" fill="#94918b">the agent</text>
+<rect x="20" y="284" width="149" height="22" fill="#ff4258"/>
+<text x="28" y="300" font-size="13" fill="#0a0a0a" font-weight="bold">WHAT IT STANDS ON</text>
+<rect x="20" y="316" width="221" height="54" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="32" y="338" font-size="14" fill="#f4f2ee" font-weight="bold">hero_router</text>
+<text x="32" y="358" font-size="12" fill="#94918b">who may call what</text>
+<rect x="253" y="316" width="221" height="54" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="265" y="338" font-size="14" fill="#f4f2ee" font-weight="bold">hero_proc</text>
+<text x="265" y="358" font-size="12" fill="#94918b">keeps it all running</text>
+<rect x="486" y="316" width="221" height="54" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="498" y="338" font-size="14" fill="#f4f2ee" font-weight="bold">hreflex</text>
+<text x="498" y="358" font-size="12" fill="#94918b">checks and runs flows</text>
+<rect x="719" y="316" width="221" height="54" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="731" y="338" font-size="14" fill="#f4f2ee" font-weight="bold">hlab</text>
+<text x="731" y="358" font-size="12" fill="#94918b">installs and builds</text>
+<rect x="20" y="386" width="173" height="22" fill="#ff4258"/>
+<text x="28" y="402" font-size="13" fill="#0a0a0a" font-weight="bold">WHAT IT IS MADE WITH</text>
+<rect x="20" y="418" width="221" height="54" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="32" y="440" font-size="14" fill="#f4f2ee" font-weight="bold">blood_lib</text>
+<text x="32" y="460" font-size="12" fill="#94918b">the shared libraries</text>
+<rect x="253" y="418" width="221" height="54" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="265" y="440" font-size="14" fill="#f4f2ee" font-weight="bold">hoschema</text>
+<text x="265" y="460" font-size="12" fill="#94918b">schema to Blood code</text>
+<rect x="486" y="418" width="221" height="54" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="498" y="440" font-size="14" fill="#f4f2ee" font-weight="bold">PoraUI</text>
+<text x="498" y="460" font-size="12" fill="#94918b">windows, by Porabuild</text>
+<rect x="719" y="418" width="221" height="54" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="731" y="440" font-size="14" fill="#f4f2ee" font-weight="bold">blood-web</text>
+<text x="731" y="460" font-size="12" fill="#94918b">web pages, by Anomaly</text>
+<text x="20" y="520" font-size="13" fill="#94918b">hero_router and hero_proc are the ones in Rust. The router in Blood is not live yet.</text>
+</svg>

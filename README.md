@@ -1,18 +1,31 @@
-# Hero in Blood: home
+# Blood OS: home
 
-Parts of the Hero platform, written in the language [Blood](https://github.com/anomalyco/blood).
-This repo is the place for what concerns all of them: docs, plans and issues.
+**Parts of Hero OS, written again in the language [Blood](https://blood-lang.org).** A planner, whiteboards, an office suite, mail, a store for repositories, a maker of books, an agent, and the router and proxy that hold them together.
 
-| Repo | What it is | Contracts in `services/` |
-|---|---|---|
-| [blood_oschema](https://forge.ourworld.tf/blood_code/blood_oschema) | Makes a Hero service in Blood from its oschema | `hero_proc`, to test with |
-| [blood_planner](https://forge.ourworld.tf/blood_code/blood_planner) | Projects, boards, plans, money and time. The example of a whole service | `hero_planner` |
-| [blood_business](https://forge.ourworld.tf/blood_code/blood_business) | Customers, deals, contracts, invoices, books and people. The largest service: 13 domains, 793 methods | `hero_business` |
-| [blood_communicator](https://forge.ourworld.tf/blood_code/blood_communicator) | Contacts, calendar and messages, and what other Heroes may do with them. It has its own contract: Heroes call each other, without custom messages | |
-| [blood_foundry](https://forge.ourworld.tf/blood_code/blood_foundry) | The backend of Hero Foundry: a repository with its history in one SQLite file | `hero_foundry` |
-| [blood_office](https://forge.ourworld.tf/blood_code/blood_office) | A native office suite, starting with Word files | `hero_office` |
+Website: [bloodos.twin.tf](https://bloodos.twin.tf/). This repo has what concerns all of them: the manual, plans and issues.
 
-All of it is research: Blood is pre-alpha, and no Hero runs on this code. The Rust code is in
-[lhumina_code](https://forge.ourworld.tf/lhumina_code).
+| Read | |
+|---|---|
+| [Why we made this](docs/hero_blood_manual/01_welcome/01_why_we_made_this.md) | the story |
+| [Quick start](docs/hero_blood_manual/01_welcome/03_quick_start.md) | from an empty Ubuntu to a running service |
+| [Blood and Rust, measured](docs/hero_blood_manual/05_results/01_blood_and_rust.md) | the results, also where Rust is better |
+| [All repos](docs/hero_blood_manual/06_community/02_the_repos.md) | which repo makes which program |
+| [Join in](docs/hero_blood_manual/06_community/01_contribute.md) | questions, bugs, code |
 
-Read [docs/blood_home_manual](docs/blood_home_manual/01_overview.md) first. Work happens on the branch `development`.
+The whole manual in one file: [ebook](ebook/hero_in_blood-ebook.html) or [PDF](ebook/hero_in_blood.pdf). To make them again:
+
+```bash
+hdocs build docs/hero_blood_manual -f ebook,pdf -o ebook --output-name hero_in_blood --strict --no-publish
+```
+
+Two smaller books: [working on the repos](docs/blood_home_manual/01_overview.md), and [get and build programs](docs/programs_manual/01_download.md).
+
+## State
+
+Blood is pre-alpha, and so is this. Since 30 December 2026 the flow service `hreflex` runs one of our own Heroes; the rest runs on our development machine. `hero_router` and `hero_proc` are still the ones in Rust, and the router in Blood is not live yet. See [Where it stands](docs/hero_blood_manual/01_welcome/05_where_it_stands.md).
+
+## Who and what
+
+Blood and blood-web are made by [Anomaly](https://anoma.ly), and PoraUI by [Porabuild](https://porabuild.com). We are not affiliated with them.
+
+Apache License 2.0. Copyright 2026 Incubaid NV, Belgium. Work happens on the branch `development`.

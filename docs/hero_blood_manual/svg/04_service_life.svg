@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" font-family="'IBM Plex Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" role="img" aria-label="The life of a service">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#ff4258"/></marker></defs>
+<rect width="960" height="300" fill="#0a0a0a"/>
+<rect x="20" y="60" width="170" height="76" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="34" y="86" font-size="15" fill="#f4f2ee" font-weight="bold">SOURCE</text>
+<text x="34" y="110" font-size="13" fill="#d8d5cf">a checkout</text>
+<rect x="270" y="60" width="170" height="76" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="284" y="86" font-size="15" fill="#f4f2ee" font-weight="bold">INSTALLED</text>
+<text x="284" y="110" font-size="13" fill="#d8d5cf">~/hero/bin</text>
+<rect x="520" y="60" width="170" height="76" fill="#161618" stroke="#343230" stroke-width="1"/>
+<text x="534" y="86" font-size="15" fill="#f4f2ee" font-weight="bold">KNOWN</text>
+<text x="534" y="110" font-size="13" fill="#d8d5cf">to hero_proc</text>
+<rect x="770" y="60" width="170" height="76" fill="#161618" stroke="#ff4258" stroke-width="2"/>
+<text x="784" y="86" font-size="15" fill="#f4f2ee" font-weight="bold">RUNNING</text>
+<text x="784" y="110" font-size="13" fill="#d8d5cf">answers calls</text>
+<line x1="190" y1="98" x2="268" y2="98" stroke="#ff4258" stroke-width="2" marker-end="url(#a)"/>
+<text x="229" y="86" font-size="11" fill="#f4f2ee" text-anchor="middle">install</text>
+<line x1="440" y1="98" x2="518" y2="98" stroke="#ff4258" stroke-width="2" marker-end="url(#a)"/>
+<text x="479" y="86" font-size="11" fill="#f4f2ee" text-anchor="middle">--register</text>
+<line x1="690" y1="98" x2="768" y2="98" stroke="#ff4258" stroke-width="2" marker-end="url(#a)"/>
+<text x="729" y="86" font-size="11" fill="#f4f2ee" text-anchor="middle">--start</text>
+<line x1="855" y1="136" x2="855" y2="186" stroke="#ff4258" stroke-width="2"/>
+<line x1="855" y1="186" x2="607" y2="186" stroke="#ff4258" stroke-width="2"/>
+<line x1="607" y1="186" x2="607" y2="140" stroke="#ff4258" stroke-width="2" marker-end="url(#a)"/>
+<text x="731" y="178" font-size="13" fill="#f4f2ee" text-anchor="middle">--stop</text>
+<text x="20" y="236" font-size="13" fill="#94918b">--start does the two steps before it by itself, and waits until the service answers.</text>
+<text x="20" y="256" font-size="13" fill="#94918b">When a service fails, hero_proc starts it again. After --stop it stays down.</text>
+<text x="20" y="276" font-size="13" fill="#94918b">--delete takes it out of hero_proc. The data and the program stay.</text>
+</svg>

@@ -1,7 +1,7 @@
 # hero_repo.toml — blood_home
 
 name        = "blood_home"
-display     = "Blood Home"
+display     = "Blood OS Home"
 description = "What Hero in the language Blood is, which repos it has, and how to work on them."
 status      = "construction"
 forge_org   = "blood_code"
@@ -22,7 +22,7 @@ dependencies = []
 [[content]]
 name         = "blood_home_manual"
 path         = "docs/blood_home_manual"
-display      = "Hero in Blood"
+display      = "Working on Blood OS"
 description  = "The repos of blood_code, how they fit together, and how to work on them."
 status       = "ok"
 content_type = "hero_doc"

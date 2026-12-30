@@ -1,0 +1,35 @@
+# Where It Stands
+
+**Blood OS is a research project that we use ourselves. It is pre-alpha.** Things change every day, and some are missing. This page is from 30 December 2026.
+
+## What is in use
+
+- **`hreflex` runs one of our own Heroes since 30 December 2026.** It took the place of the service in Rust, with its data. One command brings the old one back.
+- The other services run on our development machine, beside those in Rust.
+- This manual was made with `hdocs`.
+
+## How far each part is
+
+| Part | State |
+|---|---|
+| planner, business, whiteboard, publisher, book maker | run, with tests against the running service |
+| foundry | reads and writes the same files as the one in Rust |
+| office | Word, Excel and PowerPoint. Not every feature of those formats |
+| communicator | mail, chat and calendar between Heroes. It does not replace the one in Rust: it has another contract |
+| agent | answers, reads, and writes after your yes. A coder can work beside you in a folder |
+| reflex | runs one of our Heroes |
+| router | all 21 domains are there, and it is measured and tested. **It is not live**: our Heroes run the router in Rust |
+| proxy | serves pages and passes calls. Our Heroes still use the proxy in Rust |
+| `hero_proc`, which keeps services running | the one in Rust. Nothing in Blood to use yet |
+
+## What is missing
+
+- **No security review.** Blood itself says that its cryptography and TLS are unaudited. Do not put this on the open internet with data that matters.
+- **The proxy has no certificates of its own.** Put a gateway before it for `https`.
+- **Macs are not in our tests.** An earlier `hoffice` did run on one. Intel Macs cannot work: there is no Blood for them.
+- **Ready programs are for Linux on Intel and AMD only.** They run on Ubuntu and Debian, not on Alpine.
+- **Rights by group** are not there: a named right works only for admins.
+
+## What we promise
+
+Nothing yet. Formats and names can change. We try to keep your data readable, and to write down here what is true. Do you find a line that is not? [Tell us](../06_community/01_contribute.md).

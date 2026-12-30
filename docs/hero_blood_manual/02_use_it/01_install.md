@@ -1,0 +1,114 @@
+# Install
+
+**There are two ways: download the programs, or build them on your own machine.**
+
+| | Download | Build |
+|---|---|---|
+| Works on | Linux on Intel and AMD, with Ubuntu or Debian | the same, and a Mac with Apple Silicon and macOS 15 |
+| Needs | `curl`, `zstd`, `screen` | a compiler as well |
+| Good for | trying it, servers | changing the code |
+
+Everything lives in one folder, `~/hero`: programs in `bin`, code in `code`, data in `var`. Nothing needs root.
+
+## Download
+
+First get `hlab`, as in the [quick start](../01_welcome/03_quick_start.md). Then:
+
+```bash
+hlab service core --download          # a named set of programs, and start them
+hlab service workstation --download   # the usual set
+hlab service hboard,hpub --download   # only these
+hlab service core --update            # of the last commit of each. Waits until it is built
+hlab service core status              # also start, stop and restart
+```
+
+- `hero_proc` and `hero_router` come along when they are not here.
+- Each program comes packed, is checked by its SHA-256, and is put in place in one step. One that you already have is not sent again.
+- A service that ran is started again, with its data as it was.
+- **A window needs the libraries of a desktop.** `hlab` says which are missing, and gives the `apt-get` line. `hoffice` is service and window in one, so it does not run without them.
+
+## Build
+
+```bash
+curl -sSfL "https://forge.ourworld.tf/api/v1/repos/blood_code/blood_lab/raw/scripts/hlab_build.sh?ref=development" | bash
+```
+
+![What the install script does](../svg/03_install_steps.svg)
+
+The repos are public, so no login is needed. Later you can run it again, with options:
+
+```bash
+bash ~/hero/code/blood_lab/scripts/hlab_build.sh [OPTIONS] [SET | APP...]
+```
+
+### What it needs
+
+| On | Needs |
+|---|---|
+| both | `git`, `curl`, `make`, `python3` |
+| Linux | `sudo apt-get install libc6-dev gcc`. For the windows it brings a Clang of its own, about 500 MB, in `~/.local/blood-ui` |
+| Mac | Apple Silicon, macOS 15, and the Command Line Tools 16.3 or newer: `xcode-select --install` |
+
+### What it does
+
+1. It looks whether all of that is there.
+2. It gets `blood_lab`, `blood_lib`, `blood_oschema` and PoraUI to `~/hero/code`.
+3. It installs the version of Blood that `workspace.blood` names, in `~/.blood`, with a link in `~/.local/blood`.
+4. It builds `hlab`.
+5. It runs `hlab install` with the names you gave. Without a name that is the set `workstation`.
+
+### Options
+
+| Option | Does |
+|---|---|
+| `--dry-run` | prints what it would do, changes nothing |
+| `--only-hlab` | stops when `hlab` is there |
+| `--branch NAME` | uses another branch than `development` for hlab |
+| `--pull` | also fast-forwards the repos of the apps |
+| `--no-start` | installs the apps and starts nothing |
+| `--force` | takes the state of the Forge. Local changes are kept in `git stash`, local commits on a branch `hlab_build_kept_<time>` |
+
+### Settings
+
+| Variable | Default |
+|---|---|
+| `FORGE_KEY` | none: the login that is here, if any |
+| `FORGE_URL` | `https://forge.ourworld.tf` |
+| `HLAB_REF` | `development` |
+| `PATH_ROOT` | `$HOME/hero` |
+| `PATH_CODE` | `$PATH_ROOT/code` |
+| `PATH_BIN` | `$PATH_ROOT/bin` |
+| `BLOOD_LINK` | `$HOME/.local/blood` |
+
+## The sets
+
+`hlab` calls a set a *deployment*. `hlab deployments` lists them.
+
+| Set | Has |
+|---|---|
+| `minimal` | `hero_router` |
+| `core` | minimal, and `hero_reflex`, `hfoundry`, `hcode`, `hdocs`, `hoffice`, `blood_agent`, `hnav` |
+| `workstation` | core, and `hcommunicator`, `hplanner`, `hbiz`, `hboard`, `hpub` |
+| `developer` | workstation, and `hoschema`, `blood_buildmaster`, `ui_tools`, `skills`, `hreflex`, `hrouter`, `hproxy` |
+
+In a new install `hero_reflex` is the Blood program `hreflex`, under the name that the others ask for. A Rust `hero_reflex` that is already here stays. Only `hero_router`, and `hero_proc` under it, come from Rust.
+
+## From then on
+
+```bash
+hlab deployments core     # is all of it here, and is each one well?
+hlab install hboard       # one app; again it does nothing when it is the newest
+hlab build core           # only build, in the checkouts
+hlab update               # hlab first, then all that is installed and has something new
+hlab reset                # shows what would go: all apps but hlab
+hlab reset --yes          # does it
+```
+
+- `hlab install` starts the services. One that runs is started again when its program is new.
+- `hlab update` starts nothing that did not run.
+- `hlab reset` stops the services and removes the programs. **Your data and the code stay**, so `hlab install` brings everything back as it was.
+- Each of them takes `--dry-run`, and names of sets or apps.
+
+## When it stops
+
+Every error names the step and the line, for example `ERROR (compile and install hlab)`. Fix the cause and run the script again. When one app fails, `hlab install` goes on with the others and names it at the end. A lock in `~/hero/var/hlab_build.lock` stops two runs at once. A lock left by a run that is gone is taken over by itself.

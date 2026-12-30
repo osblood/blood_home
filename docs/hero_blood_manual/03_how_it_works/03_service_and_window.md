@@ -1,0 +1,24 @@
+# Service and Window
+
+**The service holds the data. The window shows it.** They are two programs, and the name says which is which.
+
+![The service and its window](../svg/06_service_and_window.svg)
+
+## The names
+
+| Suffix | Is | Example |
+|---|---|---|
+| none | the **service**: the server and the command line | `hboard`, `hplanner`, `hcode` |
+| `_ui` | the **window** only. It never starts a server | `hboard_ui`, `hplanner_ui`, `hcode_ui` |
+
+`hnav` is only a window. `hoffice` is both in one: the document that you see is the one that an agent edits. The communicator has a window for each part: `hchat`, `hmail`, `hcal`, `hcontacts`.
+
+## Why two
+
+- The service runs day and night, on a server too. It needs no screen.
+- You open a window when you want one, and close it again. Nothing is lost.
+- Other Heroes, scripts and agents use the service without the window.
+
+## A window can be tested
+
+Start a window with `--debug NAME`, and it is drawn in memory. A test, or an agent, can then see it, click in it and type. [Windows with PoraUI](../04_build_with_it/04_windows.md) shows how.
