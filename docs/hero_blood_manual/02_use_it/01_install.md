@@ -5,14 +5,22 @@
 | | Download | Build |
 |---|---|---|
 | Works on | Linux on Intel and AMD, with Ubuntu or Debian | the same, and a Mac with Apple Silicon and macOS 15 |
-| Needs | `curl`, `zstd`, `screen` | a compiler as well |
+| Needs | `curl`, `screen` | a compiler as well |
 | Good for | trying it, servers | changing the code |
 
 Everything lives in one folder, `~/hero`: programs in `bin`, code in `code`, data in `var`. Nothing needs root.
 
 ## Download
 
-First get `hlab`, as in the [quick start](../01_welcome/03_quick_start.md). Then:
+One line gets `hlab`, and `hlab` gets the usual set and starts it:
+
+```bash
+curl -sSfL "https://forge.ourworld.tf/api/v1/repos/blood_code/blood_lab/raw/scripts/hlab_build.sh?ref=development" | bash
+```
+
+With `| bash -s -- core` it is another set, or some apps. With `--only-hlab` it stops at `hlab`. It can be run again at any time. Where there is no built `hlab`, or it cannot be downloaded, the script says so and builds instead.
+
+From then on you ask `hlab` itself:
 
 ```bash
 hlab service core --download          # a named set of programs, and start them
@@ -30,7 +38,7 @@ hlab service core status              # also start, stop and restart
 ## Build
 
 ```bash
-curl -sSfL "https://forge.ourworld.tf/api/v1/repos/blood_code/blood_lab/raw/scripts/hlab_build.sh?ref=development" | bash
+curl -sSfL "https://forge.ourworld.tf/api/v1/repos/blood_code/blood_lab/raw/scripts/hlab_build.sh?ref=development" | bash -s -- --build
 ```
 
 ![What the install script does](../svg/03_install_steps.svg)
@@ -61,17 +69,19 @@ bash ~/hero/code/blood_lab/scripts/hlab_build.sh [OPTIONS] [SET | APP...]
 
 | Option | Does |
 |---|---|
+| `--build` | builds here. Without it the script downloads. On a Mac it always builds |
 | `--dry-run` | prints what it would do, changes nothing |
 | `--only-hlab` | stops when `hlab` is there |
 | `--branch NAME` | uses another branch than `development` for hlab |
-| `--pull` | also fast-forwards the repos of the apps |
+| `--pull` | builds, and also fast-forwards the repos of the apps |
 | `--no-start` | installs the apps and starts nothing |
-| `--force` | takes the state of the Forge. Local changes are kept in `git stash`, local commits on a branch `hlab_build_kept_<time>` |
+| `--force` | builds, and takes the state of the Forge. Local changes are kept in `git stash`, local commits on a branch `hlab_build_kept_<time>` |
 
 ### Settings
 
 | Variable | Default |
 |---|---|
+| `HERO_BUILD_FARM_URL` | `https://herobuilds.gent02.grid.tf` |
 | `FORGE_KEY` | none: the login that is here, if any |
 | `FORGE_URL` | `https://forge.ourworld.tf` |
 | `HLAB_REF` | `development` |

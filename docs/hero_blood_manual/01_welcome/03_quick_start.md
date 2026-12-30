@@ -7,12 +7,10 @@ You need Linux on an Intel or AMD processor. On a Mac, [build it yourself](../02
 ## 1. Get the tool
 
 ```bash
-sudo apt-get install -y curl zstd screen ca-certificates
+sudo apt-get install -y curl screen ca-certificates
 
-mkdir -p ~/hero/bin && export PATH=$HOME/hero/bin:$PATH
-curl -fsSL https://herobuilds.gent02.grid.tf/packed/blood_code/blood_lab/development/intel/hlab \
-  | zstd -d -o ~/hero/bin/hlab
-chmod +x ~/hero/bin/hlab
+curl -sSfL "https://forge.ourworld.tf/api/v1/repos/blood_code/blood_lab/raw/scripts/hlab_build.sh?ref=development" | bash -s -- --only-hlab
+export PATH=$HOME/hero/bin:$PATH
 ```
 
 `hlab` installs the rest. Put the `export` line in your `~/.bashrc` too.

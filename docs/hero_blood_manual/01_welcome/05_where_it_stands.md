@@ -19,13 +19,13 @@
 | agent | answers, reads, and writes after your yes. A coder can work beside you in a folder |
 | reflex | runs one of our Heroes |
 | router | all 21 domains are there, and it is measured and tested. It does the work on one of our own Heroes since 30 December 2026; the others run the router in Rust |
-| proxy | serves pages and passes calls. Our Heroes still use the proxy in Rust |
+| proxy | serves pages and passes calls. It serves five of our own sites, with `https`, since 30 December 2026 |
 | `hero_proc`, which keeps services running | the one in Rust. Nothing in Blood to use yet |
 
 ## What is missing
 
 - **No security review.** Blood itself says that its cryptography and TLS are unaudited. Do not put this on the open internet with data that matters.
-- **The proxy has no certificates of its own.** Put a gateway before it for `https`.
+- **The proxy never renewed a real certificate yet.** Asking Let's Encrypt for one was tried with their test service only. It speaks TLS 1.3 and HTTP/1.1, nothing older or newer.
 - **Macs are not in our tests.** An earlier `hoffice` did run on one. Intel Macs cannot work: there is no Blood for them.
 - **Ready programs are for Linux on Intel and AMD only.** They run on Ubuntu and Debian, not on Alpine.
 - **Rights by group** are not there: a named right works only for admins.
