@@ -13,11 +13,7 @@ export PATH=$HOME/.local/blood:$PATH
 cd ~/hero/code/blood_notes
 ```
 
-> **Careful.** On 30 December 2026 the script stops at its last step with *authority approval required*: the store now also wants random numbers, and the template does not grant that yet. Say yes to it yourself, and go on:
->
-> `perl -pi -e 's/\[\.Clock, \.Fs, \.Stdio\]/[.Clock, .Fs, .Random, .Stdio]/' workspace.blood server/package.blood && blood pkg lock`
-
-That stop is also a nice first meeting with Blood: a library cannot get a new right unless you write it down.
+Look in `server/package.blood`: each library is named there with the rights that it gets, such as files or the clock. A library cannot get a new right unless you write it down.
 
 ## Run it
 
