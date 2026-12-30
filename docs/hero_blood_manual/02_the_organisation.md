@@ -30,7 +30,7 @@ The name in hero_proc is the name of the program file. The socket, the data fold
 | `blood_communicator` | `hcommunicator`, `hchat`, `hmail`, `hcal`, `hcontacts` | Contacts, calendar, messages |
 | `blood_publisher` | `hpub` | Finds the books in your repos and publishes them as web pages |
 | `blood_buildmaster` | `blood_buildmaster` | Builds Blood programs and books |
-| `blood_doc_generator` | `hdocs2`, `hdocs2_ui` | Books from folders of Markdown |
+| `blood_doc_generator` | `hdocs`, `hdocs_ui` | Books from folders of Markdown |
 | `blood_oschema` | `hoschema` | The generator: schemas to Blood code, client and server |
 | `blood_lib` | none | The shared libraries every repo uses |
 | `blood_skills` | none | Agent skills for Blood |
