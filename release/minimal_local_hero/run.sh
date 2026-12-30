@@ -33,12 +33,24 @@ fi
 export OPENROUTER_BASE_URL="${OPENROUTER_BASE_URL:-https://openrouter.ai/api/v1}"
 export HERO_AI_PROVIDER="openrouter"
 
+if [ "${1:-}" = "--services-only" ]; then
+  SERVICES_ONLY=1
+  shift
+else
+  SERVICES_ONLY=0
+fi
+
 for svc in "${SERVICES[@]}"; do
   if [ -x "$BIN_DIR/$svc" ]; then
     echo "==> Starting $svc"
     "$BIN_DIR/$svc" --start
   fi
 done
+
+if [ "$SERVICES_ONLY" = 1 ]; then
+  echo "Minimal local Hero services started (OpenRouter-only)."
+  exit 0
+fi
 
 echo "==> Launching Hero Navigator (hnav)"
 exec "$BIN_DIR/hnav" "$@"
