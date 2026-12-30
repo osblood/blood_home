@@ -23,7 +23,7 @@ Run a self-contained local Hero workspace written in [Blood](https://github.com/
 bash release/minimal_local_hero/install.sh
 ```
 
-2. Configure your OpenRouter API key (the only external credential required):
+2. Configure your OpenRouter API key (the only external credential required) either directly inside Hero Navigator (`hnav` -> `Settings` -> `AI Provider (OpenRouter)`, saved locally with `chmod 600` to `~/.config/hero-blood/openrouter.env`) or by copying the env template:
 
 ```bash
 cp release/minimal_local_hero/openrouter.env.example ~/.config/hero-blood/openrouter.env
