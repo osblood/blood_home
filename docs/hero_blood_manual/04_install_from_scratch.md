@@ -61,7 +61,26 @@ A deployment is a named set of apps. `hlab deployments` lists them, and the list
 | `workstation` | core, and `hcommunicator`, `hplanner`, `hbiz`, `hboard`, `hpub` |
 | `developer` | workstation, and `hoschema`, `blood_buildmaster`, `ui_tools`, `skills`, `hreflex`, `hrouter` |
 
-Everything is the Blood program, but for two. `hero_router` and `hero_reflex` are from Rust, and `lab` installs them when they are not here. `hreflex` and `hrouter` are their Blood versions: they are installed beside them, and nothing starts them by itself. The deployments of servers (`operator`, `hub`, `depot`, `mos`, `router`) are in `lab`: `lab service deployments`.
+Everything is the Blood program, but for `hero_router` and `hero_proc` under it: those are from Rust. When they are not here, they are downloaded; after that `lab` updates them. `hero_reflex` is the Blood program `hreflex` under the name that all others ask for. A Rust `hero_reflex` that is here already stays. `hreflex` and `hrouter` by their own names are for developers: nothing starts them by itself. The deployments of servers (`operator`, `hub`, `depot`, `mos`, `router`) are in `lab`: `lab service deployments`.
+
+## Without building: download
+
+The build master has the programs ready. No checkout, no compiler and no login are needed, only `hlab` itself:
+
+```bash
+hlab service core --download          # all programs of core, and start them: about a minute
+hlab service workstation --download
+hlab service hboard,hpub --download   # some apps
+hlab service core --update            # of the last commit of each: waits until it is built
+hlab service core status              # also start, stop, restart
+```
+
+- It also brings and starts `hero_proc` and `hero_router` when they are not here.
+- A program is sent packed, checked by its SHA-256, and put in place in one step. One that is here already is not sent again.
+- A service that ran is restarted, with its data as it was.
+- There are programs for Linux on Intel and AMD. Elsewhere it says that there are none: use `hlab install`.
+- Programs with a window need the libraries of a desktop. On a server without one, `hlab` says which are missing and with which `apt-get` line they come. The services do without, but for `hoffice`, which is service and window in one program.
+- The address is `https://herobuilds.gent02.grid.tf`. `HERO_BUILD_FARM_URL` names another one.
 
 ## From then on
 

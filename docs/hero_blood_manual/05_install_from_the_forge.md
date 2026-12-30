@@ -28,7 +28,7 @@ hlab build hplanner --restart  # build what is in the checkout, install it, rest
 hlab service start hplanner    # start by the name of the program
 ```
 
-Both take the program names of chapter 2 and the deployments of chapter 4. It compiles on this machine only.
+Both take the program names of chapter 2 and the deployments of chapter 4. It compiles on this machine only. To get programs that are built already: `hlab service hplanner --download` (chapter 4).
 
 ## Build it by hand
 
