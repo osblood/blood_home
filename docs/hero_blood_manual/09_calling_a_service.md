@@ -73,7 +73,7 @@ Checked on 29 December 2026, on this Hero:
 | blood_communicator | `hcommunicator` | running | yes: the router reaches it |
 | blood_office | `hoffice` | running | yes: the router reaches it |
 | blood_lab | `hlab` | running | no: the router says the surface is not declared |
-| blood_publisher | `hpub` | not known to hero_proc | no: not running |
+| blood_publisher | `hpub` | running (30 December) | yes: `site_check` gives its answer |
 
 "Reaches it" means the router answered with a method error from the service, not with a socket error. Those services were not called with a full method list, so their own methods were not all tested.
 
