@@ -22,7 +22,7 @@ Two smaller books: [working on the repos](docs/blood_home_manual/01_overview.md)
 
 ## State
 
-Blood is pre-alpha, and so is this. Since 30 December 2026 the flow service `hreflex` runs one of our own Heroes; the rest runs on our development machine. `hero_router` and `hero_proc` are still the ones in Rust, and the router in Blood is not live yet. See [Where it stands](docs/hero_blood_manual/01_welcome/05_where_it_stands.md).
+Blood is pre-alpha, and so is this. Since 30 December 2026 the flow service `hreflex` runs one of our own Heroes; the rest runs on our development machine. The router in Blood does the work on that Hero too, since the same day; `hero_proc` is still the one in Rust. See [Where it stands](docs/hero_blood_manual/01_welcome/05_where_it_stands.md).
 
 ## Who and what
 

@@ -87,7 +87,7 @@ bash ~/hero/code/blood_lab/scripts/hlab_build.sh [OPTIONS] [SET | APP...]
 | Set | Has |
 |---|---|
 | `minimal` | `hero_router` |
-| `core` | minimal, and `hero_reflex`, `hfoundry`, `hcode`, `hdocs`, `hoffice`, `blood_agent`, `hnav` |
+| `core` | minimal, and `hero_reflex`, `hfoundry`, `hcode`, `hdocs`, `hoffice`, `hagent`, `hnav` |
 | `workstation` | core, and `hcommunicator`, `hplanner`, `hbiz`, `hboard`, `hpub` |
 | `developer` | workstation, and `hoschema`, `blood_buildmaster`, `ui_tools`, `skills`, `hreflex`, `hrouter`, `hproxy` |
 

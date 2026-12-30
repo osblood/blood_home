@@ -27,7 +27,7 @@
 
 | Program | What you do with it |
 |---|---|
-| **`hfoundry`** | Keeps repositories. Each one is a single SQLite file with its whole history |
+| **`hfoundry`** | Peer-to-peer code management: repositories, issues and boards that go from Hero to Hero, with their whole history |
 | **`hcode`** | A workbench: files, changes, jobs, logs and skills |
 | **`blood_buildmaster`** | Builds programs and books, keeps the logs, and can try the result in a clean container |
 | **`hoschema`** | Turns a schema into Blood code |
@@ -36,7 +36,7 @@
 
 | Program | What you do with it |
 |---|---|
-| **`blood_agent`** | An agent with a name and a job. What it wants to write or send waits for your yes, and you see exactly what it would send |
+| **`hagent`** | An agent with a name and a job. What it wants to write or send waits for your yes, and you see exactly what it would send |
 | **`hreflex`** | Runs flows: scripts with steps, which are checked first. After a crash it knows what was sent and what was not |
 
 ## What holds it together
@@ -46,7 +46,8 @@
 | **`hnav`** | The Navigator: one window for the screens of all services, on this Hero and others |
 | **`hlab`** | Installs, builds, updates and starts the rest |
 | **`hproxy`** | The way in from the web: gives a name to a service or a folder, and lets visitors in. New: our own Heroes still use the one in Rust |
-| **`hrouter`** | The router in Blood. It works, but is not live yet: the one in Rust does the work today |
+| **`hrouter`** | The router in Blood. It does the work on one of our own Heroes since 30 December 2026; the others still use the one in Rust |
+| **`hproc`** | Being written: keeps services running, does jobs, and holds the logs. Today the one in Rust does this everywhere |
 
 ![The Navigator](../images/hnav.png)
 

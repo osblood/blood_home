@@ -15,14 +15,14 @@
 | [blood_code](https://forge.ourworld.tf/blood_code/blood_code) | `hcode`, `hcode_ui` | Repos, files, changes, jobs and skills |
 | [blood_doc_generator](https://forge.ourworld.tf/blood_code/blood_doc_generator) | `hdocs`, `hdocs_ui` | Books from folders of Markdown |
 | [blood_publisher](https://forge.ourworld.tf/blood_code/blood_publisher) | `hpub` | Books as web pages |
-| [blood_agent](https://forge.ourworld.tf/blood_code/blood_agent) | `blood_agent` | The agent |
+| [blood_agent](https://forge.ourworld.tf/blood_code/blood_agent) | `hagent` | The agent |
 
 ## What they stand on
 
 | Repo | Programs | What it is |
 |---|---|---|
 | [blood_reflex](https://forge.ourworld.tf/blood_code/blood_reflex) | `hreflex` | Checks and runs flows |
-| [blood_router](https://forge.ourworld.tf/blood_code/blood_router) | `hrouter` | Services, users and calls. Not in use yet: our Heroes run the router in Rust |
+| [blood_router](https://forge.ourworld.tf/blood_code/blood_router) | `hrouter` | Services, users and calls. In use on one of our Heroes; the others run the router in Rust |
 | [blood_proxy](https://forge.ourworld.tf/blood_code/blood_proxy) | `hproxy` | The way in from the web. Our Heroes still use the proxy in Rust |
 | [blood_navigator](https://forge.ourworld.tf/blood_code/blood_navigator) | `hnav` | One window for all screens |
 

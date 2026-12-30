@@ -18,7 +18,7 @@
 | communicator | mail, chat and calendar between Heroes. It does not replace the one in Rust: it has another contract |
 | agent | answers, reads, and writes after your yes. A coder can work beside you in a folder |
 | reflex | runs one of our Heroes |
-| router | all 21 domains are there, and it is measured and tested. **It is not live**: our Heroes run the router in Rust |
+| router | all 21 domains are there, and it is measured and tested. It does the work on one of our own Heroes since 30 December 2026; the others run the router in Rust |
 | proxy | serves pages and passes calls. Our Heroes still use the proxy in Rust |
 | `hero_proc`, which keeps services running | the one in Rust. Nothing in Blood to use yet |
 
