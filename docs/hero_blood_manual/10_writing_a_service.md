@@ -32,7 +32,7 @@ The script makes the folder, the service and the Blood package. Files that alrea
 │   ├── gen/                   made by oschema, not in Git
 │   └── stamp.blood            made by make, not in Git
 ├── ui/                        the window, optional: a program of its own
-├── lib.mk, lib.rev            where the shared libraries come from
+├── lib.mk                     where the shared libraries come from: the newest of the branch
 └── integration_test/run.sh
 ```
 

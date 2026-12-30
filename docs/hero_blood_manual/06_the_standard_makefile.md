@@ -12,7 +12,7 @@ Every Blood repo has the same `Makefile`, and its targets have the same names as
 | Check | `libs-check`, `gen-check`, `lint`, `check` | look without changing; `check` is what must be good before a push |
 | Test | `test`, `test-integration`, `test-compat`, `test-all` | unit tests, tests against the running service, tests against the Rust service, all of them |
 | Run | `run`, `run-fg`, `start`, `stop`, `restart`, `status`, `logs`, `info` | install and start under hero_proc, or run in the foreground |
-| Repo | `libs-pin`, `push` | pin the shared library commit, commit and push |
+| Repo | `libs-pushed`, `push` | look whether the shared libraries are pushed; commit and push |
 
 ## The ones you use
 
@@ -22,7 +22,7 @@ Every Blood repo has the same `Makefile`, and its targets have the same names as
 | the program, quickly built | `make build` |
 | the program installed and running | `make run` |
 | what must be good before a push | `make check` |
-| another branch or commit of the shared libraries | `make build LIB_BRANCH=<name>` or `LIB_REV=<commit>` |
+| another branch of the shared libraries | `make build LIB_BRANCH=<name>`. Nothing is pinned: a build takes the newest of the branch |
 
 `build`, `test`, `lint`, `release` and `check` run `libs` and `gen` first. So `lib/` is always what `../blood_lib` has, and `gen/` is always what the schemas say.
 

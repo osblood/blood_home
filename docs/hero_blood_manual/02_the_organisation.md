@@ -24,6 +24,7 @@ The name in hero_proc is the name of the program file. The socket, the data fold
 | `blood_business` | `hbiz`, `hbiz_ui` | Customers, deals, contracts, invoices, books and people |
 | `blood_code` | `hcode`, `hcode_ui` | Repos, files, git, jobs, skills and scratchpads |
 | `blood_foundry` | `hfoundry`, `hfoundry_ui` | Repositories with their whole history in one file |
+| `blood_navigator` | `hnav` | The Navigator: opens the screens of services, and folders with happs or flows (chapter 11) |
 | `blood_whiteboard` | `hboard`, `hboard_ui` | Whiteboards: items, connectors, comments, votes, versions |
 | `blood_office` | `hoffice` | Word, Excel and PowerPoint files, for people and agents |
 | `blood_communicator` | `hcommunicator`, `hchat`, `hmail`, `hcal`, `hcontacts` | Contacts, calendar, messages |
