@@ -1,10 +1,23 @@
 # Quick Start
 
+**Our first test platforms are Linux and macOS, and no others for now.** Linux means an Intel or AMD processor (`x86_64`), macOS means a Mac with Apple Silicon (`arm64`). Windows, phones and other machines do not work yet. They will come very fast.
+
+## Fastest Way: 1-Line Installer (macOS Apple Silicon & Linux x86_64)
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/osblood/blood_release/development/get.sh | sh
+heroblood
+```
+
+This downloads the latest dual-platform release from [GitHub Releases](https://github.com/osblood/blood_release/releases/latest) and verifies its SHA256 checksum. Standard includes 26 native offline manuals in **Books** and offline voice (or pass `BLOOD_VARIANT=lite` for a smaller download).
+
+Once Blood Navigator opens, install any of the 19 apps file-per-file from **Marketplace** or on the command line with `heroblood install <app>`. Direct `.dmg` (macOS Apple Silicon) and `.deb` / `.tar.gz` (Linux) downloads are also on the [GitHub Releases](https://github.com/osblood/blood_release/releases/latest) page.
+
+## Install from Source / Server (`hlab`)
+
 **From an empty Ubuntu to a running service, in less than a minute.** We ran these lines on 30 December 2026 in a new container with Ubuntu 24.04. The download and start took 17 seconds.
 
-**Our first test platforms are Linux and macOS, and no others for now.** Linux means an Intel or AMD processor, macOS means a Mac with Apple Silicon. Windows, phones and other machines do not work yet. They will come very fast.
-
-The lines on this page are for Linux. For a Mac, take the [package](https://github.com/osblood/blood_release/releases/latest), or [build it yourself](../02_use_it/01_install.md).
+The lines below are for Linux servers or building from source. For a desktop package, see the 1-line installer above or [Install](../02_use_it/01_install.md).
 
 ## 1. Get the tool
 

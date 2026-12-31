@@ -1,8 +1,33 @@
 # Install
 
-**Our first test platforms are Linux and macOS, and no others for now.** Linux means an Intel or AMD processor, macOS means a Mac with Apple Silicon. Windows, phones and other machines do not work yet. They will come very fast.
+**Our first test platforms are Linux and macOS, and no others for now.** Linux means an Intel or AMD processor (`x86_64`), macOS means a Mac with Apple Silicon (`arm64`). Windows, phones and other machines do not work yet. They will come very fast.
 
-There are two ways: download the apps with `hlab`, or build them on your own machine. For a desktop there is also [one package](https://github.com/osblood/blood_release/releases/latest) with all of it, for Linux and for the Mac.
+## 1-Line Binary Installer (macOS Apple Silicon & Linux x86_64)
+
+For a local desktop, install the prebuilt release in one line:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/osblood/blood_release/development/get.sh | sh
+heroblood
+```
+
+The installer fetches the latest release from [GitHub Releases](https://github.com/osblood/blood_release/releases/latest), verifies SHA256 checksums, and installs Blood Navigator (`heroblood`) with core basics, 26 native offline manuals in **Books**, and offline voice (pass `BLOOD_VARIANT=lite` for a smaller download, or `BLOOD_PORTABLE=1` on Linux to install into `~/.local/opt/hero-blood` without `sudo`).
+
+Direct packages are also available on [GitHub Releases](https://github.com/osblood/blood_release/releases/latest):
+
+- **macOS (Apple Silicon):** `.dmg` (drag `Hero Blood.app` to Applications; unsigned pre-alpha builds need Right-click -> Open on first launch) or `.zip` / `.tar.gz`.
+- **Linux (`x86_64`):** `.deb` (`sudo apt install ./hero-blood_*_amd64.deb`) or portable `.tar.gz`.
+
+From the command line (or inside **Marketplace** in Blood Navigator), install any of the 19 apps file-per-file:
+
+```bash
+heroblood list-apps
+heroblood install <app>
+```
+
+## Install or Build with `hlab`
+
+There are two ways with `hlab`: download the apps on Linux, or build them on your own machine.
 
 | | Download | Build |
 |---|---|---|
