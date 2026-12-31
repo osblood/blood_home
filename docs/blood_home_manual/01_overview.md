@@ -2,7 +2,7 @@
 
 **`blood_code` holds parts of Hero OS, written in Blood.** Together they are Blood OS. The manual *Blood OS*, in this same repo, says what it is, how to install it and what we measured. This small book is for who works on the repos.
 
-The list of all repos, with their programs, is in one place: *The Repos* in that manual.
+The list of all repos, with their apps, is in one place: *The Repos* in that manual.
 
 ## Contracts
 
