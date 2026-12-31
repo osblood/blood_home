@@ -2,7 +2,9 @@
 
 **From an empty Ubuntu to a running service, in less than a minute.** We ran these lines on 30 December 2026 in a new container with Ubuntu 24.04. The download and start took 17 seconds.
 
-You need Linux on an Intel or AMD processor. On a Mac, [build it yourself](../02_use_it/01_install.md): there are no ready programs for macOS.
+**Our first test platforms are Linux and macOS, and no others for now.** Linux means an Intel or AMD processor, macOS means a Mac with Apple Silicon. Windows, phones and other machines do not work yet. They will come very fast.
+
+The lines on this page are for Linux. For a Mac, take the [package](https://github.com/osblood/blood_release/releases/latest), or [build it yourself](../02_use_it/01_install.md).
 
 ## 1. Get the tool
 

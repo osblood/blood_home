@@ -26,8 +26,8 @@
 
 - **No security review.** Blood itself says that its cryptography and TLS are unaudited. Do not put this on the open internet with data that matters.
 - **The proxy never renewed a real certificate yet.** Asking Let's Encrypt for one was tried with their test service only. It speaks TLS 1.3 and HTTP/1.1, nothing older or newer.
-- **Macs are not in our tests.** An earlier `hoffice` did run on one. Intel Macs cannot work: there is no Blood for them.
-- **Ready programs are for Linux on Intel and AMD only.** They run on Ubuntu and Debian, not on Alpine.
+- **Other platforms than Linux and macOS.** These two are our first test platforms. Windows, phones and other machines do not work yet, and will come very fast. Intel Macs cannot work: there is no Blood for them.
+- **What `hlab` downloads is for Linux on Intel and AMD only.** It runs on Ubuntu and Debian, not on Alpine. For a Mac there is a [package](https://github.com/osblood/blood_release/releases/latest).
 - **Rights by group** are not there: a named right works only for admins.
 
 ## What we promise

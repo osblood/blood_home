@@ -39,6 +39,13 @@
 | **`hagent`** | An agent with a name and a job. What it wants to write or send waits for your yes, and you see exactly what it would send |
 | **`hreflex`** | Runs flows: scripts with steps, which are checked first. After a crash it knows what was sent and what was not |
 
+## Search
+
+| Program | What you do with it |
+|---|---|
+| **`hindex`** | Finds words in all your texts, also when you type them wrong. The service is called `blood_indexer` |
+| **`hembed`** | Turns a text into numbers by what it means, for search, sorting and comparing. The models run on your own machine. The service is called `blood_embedder` |
+
 ## What holds it together
 
 | Program | What you do with it |

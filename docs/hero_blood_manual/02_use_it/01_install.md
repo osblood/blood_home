@@ -1,6 +1,8 @@
 # Install
 
-**There are two ways: download the programs, or build them on your own machine.**
+**Our first test platforms are Linux and macOS, and no others for now.** Linux means an Intel or AMD processor, macOS means a Mac with Apple Silicon. Windows, phones and other machines do not work yet. They will come very fast.
+
+There are two ways: download the programs with `hlab`, or build them on your own machine. For a desktop there is also [one package](https://github.com/osblood/blood_release/releases/latest) with all of it, for Linux and for the Mac.
 
 | | Download | Build |
 |---|---|---|

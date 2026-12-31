@@ -8,7 +8,7 @@
 |---|---|
 | to try things | the [quick start](../01_welcome/03_quick_start.md), and tell us where it stopped |
 | words | read a page of this manual, and mend what you did not understand |
-| Macs | build `hoffice` or `hnav` on Apple Silicon. We have no Mac in our tests, so each report helps |
+| Macs | run `hoffice` or `hnav` on Apple Silicon. macOS is one of our first two test platforms, and each report helps |
 | libraries | take one from [blood_lib](https://forge.ourworld.tf/blood_code/blood_lib): SQLite rows, a PDF writer, a command line, pages. Say what is missing for you |
 | speed | run our measurements on a quiet machine |
 | to build | make a small service, and show it |

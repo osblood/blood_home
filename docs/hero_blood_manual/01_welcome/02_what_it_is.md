@@ -2,6 +2,12 @@
 
 **Blood OS is a set of programs that together make a place to work, on a machine of your own.** It is not an operating system in the old sense: it runs on Linux or macOS, in your home folder, without root.
 
+## Where it runs today
+
+**Our first test platforms are Linux and macOS, and no others for now.** Linux means an Intel or AMD processor, macOS means a Mac with Apple Silicon. Windows, phones and other machines do not work yet. They will come very fast.
+
+## What you get
+
 You get a planner, whiteboards, an office suite, mail and chat, a business register, a store for repositories, a maker of books, and an agent. People use them in windows. Agents and scripts call the same programs, with the same methods.
 
 ![The programs of Blood OS](../svg/02_the_programs.svg)

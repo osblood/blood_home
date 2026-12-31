@@ -22,11 +22,11 @@ You can try it with a copy of your data. It is pre-alpha, as Blood is, and nobod
 
 ## Does it work on Windows?
 
-No. There may be a way through WSL, but we did not try it.
+Not yet. Our first test platforms are Linux and macOS, and no others for now. More will come very fast. There may be a way through WSL, but we did not try it.
 
 ## And on a Mac?
 
-On Apple Silicon with macOS 15 you can build it. We do not test on Macs, so expect to find something. There are no ready programs, and Intel Macs cannot work.
+Yes, with Apple Silicon and macOS 15. With Linux it is one of our first two test platforms. Take the [package](https://github.com/osblood/blood_release/releases/latest), or build it. Intel Macs cannot work.
 
 ## Do I need an account, or the internet?
 
