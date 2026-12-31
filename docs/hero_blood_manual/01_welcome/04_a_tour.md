@@ -52,9 +52,9 @@
 |---|---|
 | **`hnav`** | The Navigator: one window for the screens of all services, on this Hero and others |
 | **`hlab`** | Installs, builds, updates and starts the rest |
-| **`hproxy`** | The way in from the web: gives a name to a service or a folder, and lets visitors in. It serves our own sites since 30 December 2026 |
-| **`hrouter`** | The router in Blood. It does the work on one of our own Heroes since 30 December 2026; the others still use the one in Rust |
-| **`hproc`** | Being written: keeps services running, does jobs, and holds the logs. Today the one in Rust does this everywhere |
+| **`hproxy`** | The way in from the web: gives a name to a service or a folder, and lets visitors in. It serves our own sites |
+| **`hrouter`** | The router in Blood. It was developed in Rust first, and does the work on one of our own Heroes |
+| **`hproc`** | Keeps services running, does jobs, and holds the logs. It was developed in Rust first, and does the work on our own Heroes. A new install still brings the one in Rust |
 
 ![The Navigator](../images/hnav.png)
 

@@ -37,4 +37,4 @@ The full list is in the [glossary](../06_community/04_glossary.md).
 
 Most services here keep the contract of the Hero service in Rust: the same methods, the same ids, the same stored files. So the two can run beside each other, and we can compare them on the same work. Whiteboards, mail and the agent have a contract of their own.
 
-Two programs of a Blood OS install are the Rust ones: `hero_router`, and `hero_proc`, which keeps the others running. There is a router in Blood too. It does the work on one of our own Heroes since 30 December 2026, but an install does not bring it yet. The proxy that our own Heroes use, `hero_proxy`, is also still the one in Rust.
+Two programs of a Blood OS install are the Rust ones: `hero_router`, and `hero_proc`, which keeps the others running. There is a router, a keeper of services and a proxy in Blood too: `hrouter`, `hproc` and `hproxy`. They already do the work on machines of our own, but an install does not bring them yet.

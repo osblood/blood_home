@@ -23,7 +23,8 @@
 |---|---|---|
 | [blood_reflex](https://forge.ourworld.tf/blood_code/blood_reflex) | `hreflex` | Checks and runs flows |
 | [blood_router](https://forge.ourworld.tf/blood_code/blood_router) | `hrouter` | Services, users and calls. In use on one of our Heroes; the others run the router in Rust |
-| [blood_proxy](https://forge.ourworld.tf/blood_code/blood_proxy) | `hproxy` | The way in from the web. It serves our own sites since 30 December 2026 |
+| [blood_proc](https://forge.ourworld.tf/blood_code/blood_proc) | `hproc` | Keeps services running, does jobs, and holds the logs |
+| [blood_proxy](https://forge.ourworld.tf/blood_code/blood_proxy) | `hproxy` | The way in from the web. It serves our own sites |
 | [blood_indexer](https://forge.ourworld.tf/blood_code/blood_indexer) | `hindex` | Finds words in many texts, with an engine of its own |
 | [blood_embedder](https://forge.ourworld.tf/blood_code/blood_embedder) | `hembed` | Texts as numbers, by what they mean, from models that run here |
 | [blood_navigator](https://forge.ourworld.tf/blood_code/blood_navigator) | `hnav` | One window for all screens |

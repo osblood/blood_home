@@ -1,10 +1,10 @@
 # Where It Stands
 
-**Blood OS is a research project that we use ourselves. It is pre-alpha.** Things change every day, and some are missing. This page is from 30 December 2026.
+**Blood OS is a research project that we use ourselves. It is pre-alpha.** Things change every day, and some are missing. This page is from 31 December 2026.
 
 ## What is in use
 
-- **`hreflex` runs one of our own Heroes since 30 December 2026.** It took the place of the service in Rust, with its data. One command brings the old one back.
+- **`hreflex` runs one of our own Heroes.** It took the place of the service in Rust, with its data. One command brings the old one back.
 - The other services run on our development machine, beside those in Rust.
 - This manual was made with `hdocs`.
 
@@ -18,9 +18,11 @@
 | communicator | mail, chat and calendar between Heroes. It does not replace the one in Rust: it has another contract |
 | agent | answers, reads, and writes after your yes. A coder can work beside you in a folder |
 | reflex | runs one of our Heroes |
-| router | all 21 domains are there, and it is measured and tested. It does the work on one of our own Heroes since 30 December 2026; the others run the router in Rust |
-| proxy | serves pages and passes calls. It serves five of our own sites, with `https`, since 30 December 2026 |
-| `hero_proc`, which keeps services running | the one in Rust. Nothing in Blood to use yet |
+| router | all 21 domains are there, and it is measured and tested. It does the work on one of our own Heroes; the others run the router in Rust |
+| proxy | serves pages and passes calls. It serves five of our own sites, with `https` |
+| `hproc`, which keeps services running | all methods are there, and compared with the one in Rust. It does the work on both our Heroes. A new install still brings `hero_proc`, the one in Rust |
+| `hindex`, search for words | all of it is there, and compared with the one in Rust |
+| `hembed`, texts as numbers | all methods and models are there, and compared with the one in Rust. Needs Linux |
 
 ## What is missing
 

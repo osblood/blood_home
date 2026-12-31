@@ -10,7 +10,7 @@ For more than a year we had been working on Hero OS, a set of services that peop
 
 Then we found [Blood](https://blood-lang.org). A program says in its own code what it needs: this function reads files, that one uses the network, this one can fail in two ways. It compiles in seconds, and what comes out is one small file. We decided to port parts of Hero OS to it, and to see how far it goes.
 
-On 28 December 2026 we made the first commits in the repos that you see here. This manual is about what came of it: **Blood OS, parts of Hero OS written again in Blood.**
+This manual is about what came of it: **Blood OS, parts of Hero OS written again in Blood.**
 
 ## What we like about Blood
 

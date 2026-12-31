@@ -24,7 +24,7 @@ Two smaller books: [working on the repos](docs/blood_home_manual/01_overview.md)
 
 **Our first test platforms are Linux and macOS, and no others for now.** Linux means an Intel or AMD processor, macOS means a Mac with Apple Silicon. Windows, phones and other machines do not work yet. They will come very fast.
 
-Blood is pre-alpha, and so is this. Since 30 December 2026 the flow service `hreflex` runs one of our own Heroes; the rest runs on our development machine. The router in Blood does the work on that Hero too, since the same day; `hero_proc` is still the one in Rust. See [Where it stands](docs/hero_blood_manual/01_welcome/05_where_it_stands.md).
+Blood is pre-alpha, and so is this. The flow service `hreflex` and the router `hrouter` do the work on one of our own Heroes, and `hproc`, which keeps the services running, on both. See [Where it stands](docs/hero_blood_manual/01_welcome/05_where_it_stands.md).
 
 ## Who and what
 

@@ -6,7 +6,7 @@ It is parts of it, written again. Hero OS is in Rust and is what runs today. Blo
 
 ## Will you leave Rust?
 
-We have not decided that. First we want to know what works, and for that we have to use it. The router, the proxy and the process keeper of our own Heroes are still in Rust.
+We have not decided that. First we want to know what works, and for that we have to use it. On our own Heroes the Blood versions already do a part of the work, and the ones in Rust are kept beside them.
 
 ## Is it really an operating system?
 
