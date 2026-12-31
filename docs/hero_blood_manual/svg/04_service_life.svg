@@ -25,5 +25,5 @@
 <text x="731" y="178" font-size="13" fill="#f4f2ee" text-anchor="middle">--stop</text>
 <text x="20" y="236" font-size="13" fill="#94918b">--start does the two steps before it by itself, and waits until the service answers.</text>
 <text x="20" y="256" font-size="13" fill="#94918b">When a service fails, hero_proc starts it again. After --stop it stays down.</text>
-<text x="20" y="276" font-size="13" fill="#94918b">--delete takes it out of hero_proc. The data and the program stay.</text>
+<text x="20" y="276" font-size="13" fill="#94918b">--delete takes it out of hero_proc. The data and the app stay.</text>
 </svg>

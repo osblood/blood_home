@@ -48,10 +48,10 @@ html,body{-webkit-font-smoothing:antialiased}
 @media (prefers-reduced-motion:reduce){.doc-page.active{animation:none}html{scroll-behavior:auto}}
 </style>
 
-# Get and Build Programs
+# Get and Build Apps
 
 ## Download, look around, build
 
-Download a program with one command, open them all as a drive, and have the farm build yours.
+Download an app with one command, open them all as a drive, and have the farm build yours.
 
 Incubaid NV, Belgium. December 2026. Apache License 2.0.

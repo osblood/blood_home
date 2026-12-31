@@ -4,7 +4,7 @@
 
 ## Services
 
-| Repo | Programs | What it is |
+| Repo | Apps | What it is |
 |---|---|---|
 | [blood_planner](https://forge.ourworld.tf/blood_code/blood_planner) | `hplanner`, `hplanner_ui` | Projects, boards, plans, money and time |
 | [blood_business](https://forge.ourworld.tf/blood_code/blood_business) | `hbiz`, `hbiz_ui` | Customers, deals, contracts, invoices, books and people |
@@ -19,7 +19,7 @@
 
 ## What they stand on
 
-| Repo | Programs | What it is |
+| Repo | Apps | What it is |
 |---|---|---|
 | [blood_reflex](https://forge.ourworld.tf/blood_code/blood_reflex) | `hreflex` | Checks and runs flows |
 | [blood_router](https://forge.ourworld.tf/blood_code/blood_router) | `hrouter` | Services, users and calls. In use on one of our Heroes; the others run the router in Rust |
@@ -31,11 +31,11 @@
 
 ## Tools and libraries
 
-| Repo | Programs | What it is |
+| Repo | Apps | What it is |
 |---|---|---|
 | [blood_lab](https://forge.ourworld.tf/blood_code/blood_lab) | `hlab`, `hlab_ui` | Installs, builds and updates the rest |
 | [blood_builder](https://forge.ourworld.tf/blood_code/blood_builder) | `hbuilder` | One builder of the farm: Rust and Blood repositories |
-| [blood_buildmaster](https://forge.ourworld.tf/blood_code/blood_buildmaster) | `hbuildmaster` | Builds programs and books |
+| [blood_buildmaster](https://forge.ourworld.tf/blood_code/blood_buildmaster) | `hbuildmaster` | Builds apps and books |
 | [blood_oschema](https://forge.ourworld.tf/blood_code/blood_oschema) | `hoschema` | Schemas to Blood code |
 | [blood_lib](https://forge.ourworld.tf/blood_code/blood_lib) | none | The shared libraries |
 | [blood_skills](https://forge.ourworld.tf/blood_code/blood_skills) | none | What an agent has to know to work with Blood |
@@ -62,4 +62,4 @@ Libraries that you can use without the rest of Blood OS:
 
 ## Names
 
-A program that you run has a short name with **`h`** in front. A window has `_ui` behind it. The socket and the data keep the long name of the service, such as `blood_whiteboard`, because other Heroes know it by that name. `hlab apps list` shows both.
+An app that you run has a short name with **`h`** in front. A window has `_ui` behind it. The socket and the data keep the long name of the service, such as `blood_whiteboard`, because other Heroes know it by that name. `hlab apps list` shows both.

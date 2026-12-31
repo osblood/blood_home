@@ -1,6 +1,6 @@
 # Service and Window
 
-**The service holds the data. The window shows it.** They are two programs, and the name says which is which.
+**The service holds the data. The window shows it.** They are two apps, and the name says which is which.
 
 ![The service and its window](../svg/06_service_and_window.svg)
 

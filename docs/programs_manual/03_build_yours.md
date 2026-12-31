@@ -1,4 +1,4 @@
-# Build a Program in Blood
+# Build an App in Blood
 
 ## On your computer
 
@@ -26,6 +26,6 @@ curl -fsSL "https://herobuilds.gent02.grid.tf/packed/blood_code/blood_planner/de
 
 ## What the farm needs of a repo
 
-- A `Makefile` with a target `release` or `build` that puts the program in `target/`.
+- A `Makefile` with a target `release` or `build` that puts the app in `target/`.
 - The libraries `blood_lib`, `blood_oschema` and `poraui` stand beside the repo; the farm brings them.
 - The build runs in a container with Blood 0.0.26 and 0.0.28, Rust, the window libraries and OpenSSL.

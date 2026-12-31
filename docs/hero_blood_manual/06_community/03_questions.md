@@ -34,7 +34,7 @@ No account. You need the internet to install and update, and for what goes there
 
 ## Where is my data?
 
-In `~/hero/var`, in SQLite files. `hlab reset` removes the programs and leaves that folder alone.
+In `~/hero/var`, in SQLite files. `hlab reset` removes the apps and leaves that folder alone.
 
 ## Can I use only one library?
 
@@ -42,7 +42,7 @@ Yes. That is what [blood_lib](https://forge.ourworld.tf/blood_code/blood_lib) is
 
 ## Why a binary protocol, and not HTTP?
 
-Most calls are between programs on the same machine. A small packet over a socket costs less, and the id of a method changes when its form changes, so a mistake shows at once. Who wants JSON gets it from the router.
+Most calls are between apps on the same machine. A small packet over a socket costs less, and the id of a method changes when its form changes, so a mistake shows at once. Who wants JSON gets it from the router.
 
 ## How do I remove all of it?
 

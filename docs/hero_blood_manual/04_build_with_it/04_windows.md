@@ -11,7 +11,7 @@ cd my_app && make build
 target/my_app            # on a desktop
 ```
 
-This is a small program that greets you, with the plain `ui` toolkit of Blood. The first `make` on Linux also gets the libraries for windows, about 500 MB in `~/.local/blood-ui`.
+This is a small app that greets you, with the plain `ui` toolkit of Blood. The first `make` on Linux also gets the libraries for windows, about 500 MB in `~/.local/blood-ui`.
 
 ## Add PoraUI
 
@@ -22,7 +22,7 @@ members: ["my_app", "lib/rpcbin", "lib/command_line", "lib/ui_debug_api", "lib/u
           "lib/poraui_core", "lib/poraui_theme", "lib/poraui", "lib/poraui_scene"]
 ```
 
-And say in `my_app/package.blood` what the program uses:
+And say in `my_app/package.blood` what the app uses:
 
 ```blood
 Dep { name: "poraui.core" }
@@ -30,7 +30,7 @@ Dep { name: "poraui.theme" }
 Dep { name: "poraui" }
 ```
 
-## The whole program
+## The whole app
 
 ```blood
 namespace my_app

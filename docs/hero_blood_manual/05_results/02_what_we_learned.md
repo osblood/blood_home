@@ -11,8 +11,8 @@
 
 ## About porting
 
-- **Keep the contract, and the port can be tested.** We send the same calls to both programs and compare the answers. The proxy gets the same 306 requests as the one in Rust.
-- **Compare stored files too.** Let each program open the file of the other.
+- **Keep the contract, and the port can be tested.** We send the same calls to both apps and compare the answers. The proxy gets the same 306 requests as the one in Rust.
+- **Compare stored files too.** Let each app open the file of the other.
 - **Do not copy the old bugs, but write down where you differ.** Each port has a list of that.
 - **A different design is sometimes better than a port.** The whiteboard and the communicator got a new, shorter contract.
 

@@ -18,7 +18,7 @@ The whole manual in one file: [ebook](ebook/hero_in_blood-ebook.html) or [PDF](e
 hdocs build docs/hero_blood_manual -f ebook,pdf -o ebook --output-name hero_in_blood --strict --no-publish
 ```
 
-Two smaller books: [working on the repos](docs/blood_home_manual/01_overview.md), and [get and build programs](docs/programs_manual/01_download.md).
+Two smaller books: [working on the repos](docs/blood_home_manual/01_overview.md), and [get and build apps](docs/programs_manual/01_download.md).
 
 ## State
 

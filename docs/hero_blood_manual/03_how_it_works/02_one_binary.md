@@ -11,7 +11,7 @@ hplanner --version      # who are you
 hplanner --meta         # what do you carry
 ```
 
-`--meta` lists every file that is in the program, with its size. For `hplanner` that is its happs and the schemas of its domains, packed to 128 KB.
+`--meta` lists every file that is in the app, with its size. For `hplanner` that is its happs and the schemas of its domains, packed to 128 KB.
 
 ## Why it matters
 
@@ -24,7 +24,7 @@ hplanner --meta         # what do you carry
 
 ## How it gets in
 
-The folder `services/<name>/` in the repo is what goes in. `make gen` packs it with zstd, writes a list with a BLAKE3 hash for each file, and the compiler takes it into the program. You do nothing for it.
+The folder `services/<name>/` in the repo is what goes in. `make gen` packs it with zstd, writes a list with a BLAKE3 hash for each file, and the compiler takes it into the app. You do nothing for it.
 
 ```text
 services/<name>/

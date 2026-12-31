@@ -6,7 +6,7 @@ We could compare, because we had each service twice: in Rust, in use for a while
 
 ![Blood against Rust, how many times better](../svg/09_results.svg)
 
-> **Do not read this as "Blood is faster than Rust".** Our Rust programs are compiled to be small (`opt-level = "z"`), not fast. The Blood ones were written later, by people who knew the first version. And the machine was busy with other work. It says how *these* programs compare, and no more.
+> **Do not read this as "Blood is faster than Rust".** Our Rust apps are compiled to be small (`opt-level = "z"`), not fast. The Blood ones were written later, by people who knew the first version. And the machine was busy with other work. It says how *these* apps compare, and no more.
 
 ## The router
 
@@ -19,12 +19,12 @@ It takes a JSON call, looks who is calling, and passes it on as a binary one.
 | Answer of 64 kB, 8 connections, per second | 858 | 2,214 | **2.6×** |
 | Processor time for a call, at 64 connections | 693 µs | 95 µs | **7.3×** less |
 | Memory at rest | 184 MB | 49 MB | **3.8×** less |
-| Size of the program | 141 MB | 24 MB | **5.9×** less |
+| Size of the app | 141 MB | 24 MB | **5.9×** less |
 | Release build, from nothing | 585 s | 27 to 34 s | |
 | Processor at rest | **0%** | 1.4% | Rust better |
 | Threads | **12** | 224 | Rust better |
 
-785,412 answers were read, and none was wrong. The build times are not of equal programs: the one in Rust also holds a user interface and has about 85,000 lines, against 35,000 longer ones in Blood.
+785,412 answers were read, and none was wrong. The build times are not of equal apps: the one in Rust also holds a user interface and has about 85,000 lines, against 35,000 longer ones in Blood.
 
 ## The proxy
 
@@ -38,7 +38,7 @@ It lets web visitors in. Here processor time says most.
 | ... and how small it was packed | **3.4 kB** | 4.8 kB | Rust better |
 | 100 bytes, 8 visitors, per second | 4,910 | 12,394 | **2.5×** |
 | 100 bytes, 64 visitors, per second | 12,800 | 15,360 | **1.2×** |
-| Size of the program | 35.7 MB | 9.2 MB | **3.9×** less |
+| Size of the app | 35.7 MB | 9.2 MB | **3.9×** less |
 | Memory after the load | **32.8 MB** | 79 MB | Rust better |
 
 1,213,528 answers were read, and none was wrong. Not measured: TLS, HTTP/2, and visitors who are far away.
@@ -58,11 +58,11 @@ It lets web visitors in. Here processor time says most.
 
 | | Rust, published | Rust, glibc | Blood |
 |---|--:|--:|--:|
-| Size of the program | 107 MB | 110 MB | **23 MB** |
+| Size of the app | 107 MB | 110 MB | **23 MB** |
 | Memory after the load | **98.9 MB** | 526 MB | 165 MB |
 | Disk after the load | 51 MB | 51 MB | 153 MB, with more runs stored |
 
-A ping is the same speed: there the time goes to the way there and back, not to the program.
+A ping is the same speed: there the time goes to the way there and back, not to the app.
 
 ## Sixteen minutes without a pause
 
@@ -82,7 +82,7 @@ A ping is the same speed: there the time goes to the way there and back, not to 
 
 ## How it was measured
 
-- Release builds, in containers that differ in one program only.
+- Release builds, in containers that differ in one app only.
 - The two take turns, Rust, Blood, Blood, Rust, so other work on the machine hits both.
 - Each number is the median of four runs. Every answer is read and checked.
 - Requests per second went up and down by a factor of up to three between runs. Processor time per request is steadier.
@@ -97,4 +97,4 @@ The pages with every number, the lowest and highest of each, are written by the 
 | Proxy | [blood_proxy](https://forge.ourworld.tf/blood_code/blood_proxy), `docs/performance.md` |
 | Flows | [blood_reflex](https://forge.ourworld.tf/blood_code/blood_reflex), `docs/performance.md` and `docs/stability.md` |
 
-`make -C integration_tests/e2e performance`, in the router or the proxy, runs them again. You need the Rust program installed beside it. Did we measure something unfairly? [Tell us](../06_community/01_contribute.md).
+`make -C integration_tests/e2e performance`, in the router or the proxy, runs them again. You need the Rust app installed beside it. Did we measure something unfairly? [Tell us](../06_community/01_contribute.md).

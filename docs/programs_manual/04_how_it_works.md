@@ -5,7 +5,7 @@ flowchart LR
   You -->|push| Forge
   Forge -->|new commit| M[Build master]
   M -->|one build| B[15 builders]
-  B -->|program| S[Shared store, 3 copies]
+  B -->|app| S[Shared store, 3 copies]
   S --> M
   M -->|files| P[Proxy]
   P -->|curl or drive| You
@@ -22,7 +22,7 @@ Builds older than a week go away, except the one that a branch serves and the re
 
 | For | Book |
 |---|---|
-| every option of a download, and the interface for programs | *Hero Build Master Manual* |
+| every option of a download, and the interface for apps | *Hero Build Master Manual* |
 | how Rust is built, tested and released | *Building Hero* |
 | who runs the machines, and repairs | *Hero Build Farm: Operations* |
 | doors and addresses | *Hero Proxy Manual* |

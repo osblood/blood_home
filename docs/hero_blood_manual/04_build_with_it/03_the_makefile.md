@@ -20,8 +20,8 @@
 | You want | Command |
 |---|---|
 | does it compile, and does it work | `make test` |
-| the program, quickly built | `make build` |
-| the program installed and running | `make run` |
+| the app, quickly built | `make build` |
+| the app installed and running | `make run` |
 | what must be good before a push | `make check` |
 | another branch of the shared libraries | `make build LIB_BRANCH=<name>`. Nothing is pinned: a build takes the newest of the branch |
 

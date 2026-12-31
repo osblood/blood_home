@@ -2,7 +2,7 @@
 
 **Our first test platforms are Linux and macOS, and no others for now.** Linux means an Intel or AMD processor, macOS means a Mac with Apple Silicon. Windows, phones and other machines do not work yet. They will come very fast.
 
-There are two ways: download the programs with `hlab`, or build them on your own machine. For a desktop there is also [one package](https://github.com/osblood/blood_release/releases/latest) with all of it, for Linux and for the Mac.
+There are two ways: download the apps with `hlab`, or build them on your own machine. For a desktop there is also [one package](https://github.com/osblood/blood_release/releases/latest) with all of it, for Linux and for the Mac.
 
 | | Download | Build |
 |---|---|---|
@@ -10,7 +10,7 @@ There are two ways: download the programs with `hlab`, or build them on your own
 | Needs | `curl`, `screen` | a compiler as well |
 | Good for | trying it, servers | changing the code |
 
-Everything lives in one folder, `~/hero`: programs in `bin`, code in `code`, data in `var`. Nothing needs root.
+Everything lives in one folder, `~/hero`: apps in `bin`, code in `code`, data in `var`. Nothing needs root.
 
 ## Download
 
@@ -25,7 +25,7 @@ With `| bash -s -- core` it is another set, or some apps. With `--only-hlab` it 
 From then on you ask `hlab` itself:
 
 ```bash
-hlab service core --download          # a named set of programs, and start them
+hlab service core --download          # a named set of apps, and start them
 hlab service workstation --download   # the usual set
 hlab service hboard,hpub --download   # only these
 hlab service core --update            # of the last commit of each. Waits until it is built
@@ -33,7 +33,7 @@ hlab service core status              # also start, stop and restart
 ```
 
 - `hero_proc` and `hero_router` come along when they are not here.
-- Each program comes packed, is checked by its SHA-256, and is put in place in one step. One that you already have is not sent again.
+- Each app comes packed, is checked by its SHA-256, and is put in place in one step. One that you already have is not sent again.
 - A service that ran is started again, with its data as it was.
 - **A window needs the libraries of a desktop.** `hlab` says which are missing, and gives the `apt-get` line. `hoffice` is service and window in one, so it does not run without them.
 
@@ -103,7 +103,7 @@ bash ~/hero/code/blood_lab/scripts/hlab_build.sh [OPTIONS] [SET | APP...]
 | `workstation` | core, and `hcommunicator`, `hplanner`, `hbiz`, `hboard`, `hpub` |
 | `developer` | workstation, and `hoschema`, `hbuildmaster`, `ui_tools`, `skills`, `hreflex`, `hrouter`, `hproxy` |
 
-In a new install `hero_reflex` is the Blood program `hreflex`, under the name that the others ask for. A Rust `hero_reflex` that is already here stays. Only `hero_router`, and `hero_proc` under it, come from Rust.
+In a new install `hero_reflex` is the Blood app `hreflex`, under the name that the others ask for. A Rust `hero_reflex` that is already here stays. Only `hero_router`, and `hero_proc` under it, come from Rust.
 
 ## From then on
 
@@ -118,9 +118,9 @@ hlab reset --yes          # does it
 
 The same can be done with the mouse: run `hlab --start` once, and open `hlab_ui`, or **Blood Lab** in the Navigator. Builds and downloads go on there when you close the window.
 
-- `hlab install` starts the services. One that runs is started again when its program is new.
+- `hlab install` starts the services. One that runs is started again when its app is new.
 - `hlab update` starts nothing that did not run.
-- `hlab reset` stops the services and removes the programs. **Your data and the code stay**, so `hlab install` brings everything back as it was.
+- `hlab reset` stops the services and removes the apps. **Your data and the code stay**, so `hlab install` brings everything back as it was.
 - Each of them takes `--dry-run`, and names of sets or apps.
 
 ## When it stops

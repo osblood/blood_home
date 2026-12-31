@@ -82,7 +82,7 @@ The first line says all that it may touch: the database, the place of the rows, 
 ```text
 <repo>/
 ├── hero_repo.toml, workspace.blood, package.lock, Makefile
-├── services/<name>/           the contract: what goes in the program
+├── services/<name>/           the contract: what goes in the app
 │   ├── service.otoml
 │   ├── oschemas/<domain>/     what can be called
 │   └── happs/, flows/         the screens and the flows, if any
@@ -92,7 +92,7 @@ The first line says all that it may touch: the database, the place of the rows, 
 │   ├── <domain>_rules.blood   yours: what a row must obey
 │   ├── gen/                   made by oschema, not in Git
 │   └── stamp.blood            made by make, not in Git
-├── ui/                        the window, optional: a program of its own
+├── ui/                        the window, optional: an app of its own
 ├── lib.mk                     where the shared libraries come from: the newest of the branch
 └── integration_test/run.sh
 ```

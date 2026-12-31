@@ -1,6 +1,6 @@
 # What Blood OS Is
 
-**Blood OS is a set of programs that together make a place to work, on a machine of your own.** It is not an operating system in the old sense: it runs on Linux or macOS, in your home folder, without root.
+**Blood OS is a set of apps that together make a place to work, on a machine of your own.** It is not an operating system in the old sense: it runs on Linux or macOS, in your home folder, without root.
 
 ## Where it runs today
 
@@ -8,17 +8,17 @@
 
 ## What you get
 
-You get a planner, whiteboards, an office suite, mail and chat, a business register, a store for repositories, a maker of books, and an agent. People use them in windows. Agents and scripts call the same programs, with the same methods.
+You get a planner, whiteboards, an office suite, mail and chat, a business register, a store for repositories, a maker of books, and an agent. People use them in windows. Agents and scripts call the same apps, with the same methods.
 
-![The programs of Blood OS](../svg/02_the_programs.svg)
+![The apps of Blood OS](../svg/02_the_programs.svg)
 
 ## A few words you will meet
 
 | Word | Meaning |
 |---|---|
 | **a Hero** | one install, on one machine, of one person or team |
-| **a service** | a program that keeps data and answers calls, such as `hplanner` |
-| **a window** | a program that shows a service, such as `hplanner_ui` |
+| **a service** | an app that keeps data and answers calls, such as `hplanner` |
+| **a window** | an app that shows a service, such as `hplanner_ui` |
 | **the router** | the one door for calls. It knows who calls and what they may do |
 | **a happ** | a screen that a service carries with it, and the Navigator shows |
 | **a flow** | a small script with steps, checked before it runs |
@@ -37,4 +37,4 @@ The full list is in the [glossary](../06_community/04_glossary.md).
 
 Most services here keep the contract of the Hero service in Rust: the same methods, the same ids, the same stored files. So the two can run beside each other, and we can compare them on the same work. Whiteboards, mail and the agent have a contract of their own.
 
-Two programs of a Blood OS install are the Rust ones: `hero_router`, and `hero_proc`, which keeps the others running. There is a router, a keeper of services and a proxy in Blood too: `hrouter`, `hproc` and `hproxy`. They already do the work on machines of our own, but an install does not bring them yet.
+Two apps of a Blood OS install are the Rust ones: `hero_router`, and `hero_proc`, which keeps the others running. There is a router, a keeper of services and a proxy in Blood too: `hrouter`, `hproc` and `hproxy`. They already do the work on machines of our own, but an install does not bring them yet.

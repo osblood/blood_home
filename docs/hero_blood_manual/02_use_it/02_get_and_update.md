@@ -1,8 +1,8 @@
-# Get One Program, Keep It New
+# Get One App, Keep It New
 
 **You do not need all of it.** One service, with what it stands on, is enough to begin.
 
-## One program
+## One app
 
 ```bash
 hlab service hplanner --download    # ready to run
@@ -33,10 +33,10 @@ hlab update
 
 It brings `hlab` up to date first. Then it gets the newest code of every app that you installed, builds those with something new, and starts their services again when they ran. Your own commits are not lost: a repo that cannot simply go forward stays as it is, and `hlab` says so.
 
-## Which programs are ready
+## Which apps are ready
 
 ```bash
 curl https://herobuilds.gent02.grid.tf/packed/blood_code/blood_planner/development/intel
 ```
 
-That lists the programs of one repo, each with its hash. More about it is in the book *Get and Build Programs*, in this same repo.
+That lists the apps of one repo, each with its hash. More about it is in the book *Get and Build Apps*, in this same repo.

@@ -21,6 +21,6 @@
 <text x="554" y="200" font-size="13" fill="#d8d5cf">--debug: a test can see and use it</text>
 <line x1="540" y1="140" x2="424" y2="140" stroke="#ff4258" stroke-width="2" marker-end="url(#a)"/>
 <text x="481" y="128" font-size="13" fill="#f4f2ee" text-anchor="middle">calls</text>
-<text x="20" y="284" font-size="13" fill="#94918b">Two programs, one repo. hero_router, scripts, agents and other Heroes call the same</text>
+<text x="20" y="284" font-size="13" fill="#94918b">Two apps, one repo. hero_router, scripts, agents and other Heroes call the same</text>
 <text x="20" y="304" font-size="13" fill="#94918b">service, with the same methods as the window.</text>
 </svg>

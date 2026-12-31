@@ -60,7 +60,7 @@ You now have a website in one file and a PDF, made from Markdown. This manual is
 
 | You want | Do this |
 |---|---|
-| the usual set of programs | `hlab service workstation --download` |
+| the usual set of apps | `hlab service workstation --download` |
 | a look at a whiteboard, on a desktop | `hboard_ui` |
 | everything gone again | `hlab reset --yes`. Your data stays in `~/hero/var` |
 | to write your own | [Your First Service](../04_build_with_it/02_your_first_service.md) |

@@ -6,14 +6,14 @@
 
 There are two ways in:
 
-- **Binary**, straight to `rpc_bin.sock`, for programs in Blood or Rust with a generated client. The windows and the command lines do this.
+- **Binary**, straight to `rpc_bin.sock`, for apps in Blood or Rust with a generated client. The windows and the command lines do this.
 - **JSON**, through `hero_router`, for all else. The router asks the service for its definitions once, and turns each call into a binary one.
 
 A Blood service has no web server and no JSON inside. That keeps it small, and there is one place that guards the door.
 
 ## Where the sockets are
 
-A socket here is a file that a program listens on. All of them have the same form:
+A socket here is a file that an app listens on. All of them have the same form:
 
 ```text
 $PATH_SOCKETS/<location>/<service>/<role>.sock
@@ -39,11 +39,11 @@ curl -s --unix-socket $S http://localhost/local/blood_whiteboard/api/system/rpc 
 
 - **The domain is in the address, not in the method.** `health` is right. `system.health` gives `unknown method system.system.health`.
 - The domains of the whiteboard are `board`, `canvas`, `session`, `share`, `system`, `talk` and `users`.
-- The name in the address is that of the service (`blood_whiteboard`), not of the program (`hboard`).
+- The name in the address is that of the service (`blood_whiteboard`), not of the app (`hboard`).
 
 ## What can I call?
 
-Each program carries its own description, in OpenRPC, made from its schemas:
+Each app carries its own description, in OpenRPC, made from its schemas:
 
 ```bash
 curl -s --unix-socket $S http://localhost/api/catalog/rpc -H 'content-type: application/json' \

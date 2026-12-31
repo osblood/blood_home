@@ -19,7 +19,7 @@ blood test
 ```
 
 - Every repo names the version of Blood it needs in `workspace.blood`. Move to a new version on purpose: versions break old code.
-- `lab build` does not build Blood. The build farm does: see the book *Get and Build Programs*. Run the checks above before a push.
+- `lab build` does not build Blood. The build farm does: see the book *Get and Build Apps*. Run the checks above before a push.
 
 ## Update a contract
 

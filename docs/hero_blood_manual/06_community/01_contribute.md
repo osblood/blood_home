@@ -26,7 +26,7 @@ Is it a fault in Blood or in PoraUI? Then report it there, with a small example.
 
 1. What you did, as commands that somebody can copy.
 2. What you saw, and what you had expected.
-3. `<program> --version`, and your system.
+3. `<app> --version`, and your system.
 
 Take names, addresses and keys out of it. The Forge is public.
 

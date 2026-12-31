@@ -8,7 +8,7 @@
 
 For more than a year we had been working on Hero OS, a set of services that people and agents use together: projects, mail, documents, repositories, automation. It is written in Rust. Rust is a fine language, and Hero OS runs on it today.
 
-Then we found [Blood](https://blood-lang.org). A program says in its own code what it needs: this function reads files, that one uses the network, this one can fail in two ways. It compiles in seconds, and what comes out is one small file. We decided to port parts of Hero OS to it, and to see how far it goes.
+Then we found [Blood](https://blood-lang.org). An app says in its own code what it needs: this function reads files, that one uses the network, this one can fail in two ways. It compiles in seconds, and what comes out is one small file. We decided to port parts of Hero OS to it, and to see how far it goes.
 
 This manual is about what came of it: **Blood OS, parts of Hero OS written again in Blood.**
 
@@ -20,7 +20,7 @@ This manual is about what came of it: **Blood OS, parts of Hero OS written again
 | Failures are in the type | `fails { ... }` says how a call can go wrong, and the compiler asks what you do about it |
 | Tests need no mocks library | a test gives a function another file system or another clock, in one line |
 | It compiles fast | our router: 27 to 34 seconds for a release from nothing. The one in Rust takes 585, and has more code in it |
-| One program at the end | no runtime to install. Ours are between 4 and 24 MB |
+| One app at the end | no runtime to install. Ours are between 4 and 24 MB |
 | It is made for agents too | a new project comes with an `AGENTS.md`, and the errors say what to do. We keep a [repo of skills](https://forge.ourworld.tf/blood_code/blood_skills) beside it |
 
 ## What we want

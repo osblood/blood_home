@@ -1,6 +1,6 @@
-# Download a Program
+# Download an App
 
-Every program of Hero is ready to download, those in Rust and those in Blood. You need `curl` and `zstd`, and no account.
+Every app of Hero is ready to download, those in Rust and those in Blood. You need `curl` and `zstd`, and no account.
 
 ```bash
 curl -fsSL https://herobuilds.gent02.grid.tf/packed/blood_code/blood_planner/development/intel/hplanner \
@@ -10,16 +10,16 @@ curl -fsSL https://herobuilds.gent02.grid.tf/packed/blood_code/blood_planner/dev
 The address says what you get:
 
 ```text
-/packed/<owner>/<repo>/<branch>/<computer>/<program>
+/packed/<owner>/<repo>/<branch>/<computer>/<app>
 ```
 
 | Part | What to fill in |
 |---|---|
 | owner | `lhumina_code` for Rust, `blood_code` for Blood |
 | branch | the level: `development` is the newest, `integration` is tested together, `main` is released |
-| computer | `intel` or `arm`, both Linux. Blood programs are there for `intel` only |
+| computer | `intel` or `arm`, both Linux. Blood apps are there for `intel` only |
 
-## Which programs are there
+## Which apps are there
 
 Leave out the last part:
 
@@ -29,8 +29,8 @@ curl https://herobuilds.gent02.grid.tf/packed/lhumina_code/hero_router/developme
 
 ## Good to know
 
-- You get the last build that worked. A push that does not build never takes a program away.
+- You get the last build that worked. A push that does not build never takes an app away.
 - `?head=true` waits for a build of the newest commit. `?commit=<40 characters>` gives exactly that commit.
 - `?hash=true` answers only the hash, to see if yours is still the newest.
-- A program in Blood runs on Ubuntu and Debian, not on Alpine.
+- An app in Blood runs on Ubuntu and Debian, not on Alpine.
 - With `lab` on your computer you do not need this: `lab service <name> --download --restart`.

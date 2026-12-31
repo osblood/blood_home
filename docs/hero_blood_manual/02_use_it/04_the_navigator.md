@@ -40,7 +40,7 @@ A folder with two or more numbered flows also has *Run all in order*. It stops a
 ```text
 <repo>/
 ├── services/<service>/
-│   ├── happs2/<happ>/           screens for hnav; they go in the program
+│   ├── happs2/<happ>/           screens for hnav; they go in the app
 │   └── flows/<flow>/            one operation of this service
 ├── flows/<task>/                several steps that belong together
 │   ├── README.md                its first title is the name in the list
@@ -66,4 +66,4 @@ It names the file and line of each fault, and the exit code is 1 when something 
 
 ## More
 
-The whole text, with where values come from, how flows call each other, and what to do when something does not work, is in the repo of the program: `blood_navigator/docs/blood_navigator_specs/09_start_from_a_folder.md`.
+The whole text, with where values come from, how flows call each other, and what to do when something does not work, is in the repo of the app: `blood_navigator/docs/blood_navigator_specs/09_start_from_a_folder.md`.
