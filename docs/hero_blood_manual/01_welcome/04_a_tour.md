@@ -29,7 +29,7 @@
 |---|---|
 | **`hfoundry`** | Peer-to-peer code management: repositories, issues and boards that go from Hero to Hero, with their whole history |
 | **`hcode`** | A workbench: files, changes, jobs, logs and skills |
-| **`blood_buildmaster`** | Builds programs and books, keeps the logs, and can try the result in a clean container |
+| **`hbuildmaster`** | Builds programs and books, keeps the logs, and can try the result in a clean container |
 | **`hoschema`** | Turns a schema into Blood code |
 
 ## Agents and flows

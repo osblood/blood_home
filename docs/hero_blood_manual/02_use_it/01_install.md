@@ -101,7 +101,7 @@ bash ~/hero/code/blood_lab/scripts/hlab_build.sh [OPTIONS] [SET | APP...]
 | `minimal` | `hero_router` |
 | `core` | minimal, and `hero_reflex`, `hfoundry`, `hcode`, `hdocs`, `hoffice`, `hagent`, `hnav` |
 | `workstation` | core, and `hcommunicator`, `hplanner`, `hbiz`, `hboard`, `hpub` |
-| `developer` | workstation, and `hoschema`, `blood_buildmaster`, `ui_tools`, `skills`, `hreflex`, `hrouter`, `hproxy` |
+| `developer` | workstation, and `hoschema`, `hbuildmaster`, `ui_tools`, `skills`, `hreflex`, `hrouter`, `hproxy` |
 
 In a new install `hero_reflex` is the Blood program `hreflex`, under the name that the others ask for. A Rust `hero_reflex` that is already here stays. Only `hero_router`, and `hero_proc` under it, come from Rust.
 
