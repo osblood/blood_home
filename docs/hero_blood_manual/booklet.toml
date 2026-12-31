@@ -32,6 +32,6 @@ keep_headings_with_next    = true
 avoid_break_inside_tables  = true
 avoid_break_inside_figures = true
 
-# The style of the ebook is in title/title.md: the look of a dark template does not reach it otherwise.
+# The style of the ebook, light and dark, is in title/title.md. Other manuals take their look from this book (hdocs build --style-from).
 [ebook]
 embeds = true
