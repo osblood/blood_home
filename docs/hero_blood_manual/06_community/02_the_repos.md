@@ -31,6 +31,7 @@
 | Repo | Programs | What it is |
 |---|---|---|
 | [blood_lab](https://forge.ourworld.tf/blood_code/blood_lab) | `hlab`, `hlab_ui` | Installs, builds and updates the rest |
+| [blood_builder](https://forge.ourworld.tf/blood_code/blood_builder) | `hbuilder` | One builder of the farm: Rust and Blood repositories |
 | [blood_buildmaster](https://forge.ourworld.tf/blood_code/blood_buildmaster) | `blood_buildmaster` | Builds programs and books |
 | [blood_oschema](https://forge.ourworld.tf/blood_code/blood_oschema) | `hoschema` | Schemas to Blood code |
 | [blood_lib](https://forge.ourworld.tf/blood_code/blood_lib) | none | The shared libraries |
