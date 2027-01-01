@@ -1,6 +1,6 @@
 # The Repos
 
-**All code is public, at [forge.ourworld.tf/blood_code](https://forge.ourworld.tf/blood_code).** Each repo is one thing: a service, a tool or a library. On your machine they lie beside each other in `~/hero/code`.
+**Almost all code is public, at [forge.ourworld.tf/blood_code](https://forge.ourworld.tf/blood_code).** Of our newest apps you can get the program, and not the code yet: see the end of this page. Each repo is one thing: a service, a tool or a library. On your machine they lie beside each other in `~/hero/code`.
 
 ## Services
 
@@ -34,7 +34,6 @@
 | Repo | Apps | What it is |
 |---|---|---|
 | [blood_lab](https://forge.ourworld.tf/blood_code/blood_lab) | `hlab`, `hlab_ui` | Installs, builds and updates the rest |
-| [blood_builder](https://forge.ourworld.tf/blood_code/blood_builder) | `hbuilder` | One builder of the farm: Rust and Blood repositories |
 | [blood_buildmaster](https://forge.ourworld.tf/blood_code/blood_buildmaster) | `hbuildmaster` | Builds apps and books |
 | [blood_oschema](https://forge.ourworld.tf/blood_code/blood_oschema) | `hoschema` | Schemas to Blood code |
 | [blood_lib](https://forge.ourworld.tf/blood_code/blood_lib) | none | The shared libraries |
@@ -63,3 +62,16 @@ Libraries that you can use without the rest of Blood OS:
 ## Names
 
 An app that you run has a short name with **`h`** in front. A window has `_ui` behind it. The socket and the data keep the long name of the service, such as `blood_whiteboard`, because other Heroes know it by that name. `hlab apps list` shows both.
+
+## The program, and not the code yet
+
+These are new. [Install them with one line](../02_use_it/01_install.md), as all others.
+
+| App | What it is | Manual |
+|---|---|---|
+| `hmeet` | Meetings: talk and show your screen | [videoconf](https://publisher.twin.tf/osblood/videoconf/) |
+| `hacp` | One place to start and follow your coding agents | [acp](https://publisher.twin.tf/osblood/acp/) |
+| `haibroker` | One place for all your AI models, with limits and costs | [aibroker](https://publisher.twin.tf/osblood/aibroker/) |
+| `hledger` | A book that several Heroes keep together. For Linux only | [ledger](https://publisher.twin.tf/osblood/ledger/) |
+| `hbuilder` | One builder of the farm | [builder](https://publisher.twin.tf/osblood/builder/) |
+| `bloodscript` | A small language for rules in an app. It cannot be installed yet | [bloodscript](https://publisher.twin.tf/osblood/bloodscript/) |
