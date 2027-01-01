@@ -51,10 +51,10 @@
 | App | What you do with it |
 |---|---|
 | **`hnav`** | The Navigator: one window for the screens of all services, on this Hero and others |
-| **`hlab`** | Installs, builds, updates and starts the rest |
+| **`hlab`** | Installs, builds, updates and starts 22 of the apps. The newest ones are not on its list yet |
 | **`hproxy`** | The way in from the web: gives a name to a service or a folder, and lets visitors in. It serves our own sites |
 | **`hrouter`** | The router in Blood. It was developed in Rust first, and does the work on one of our own Heroes |
-| **`hproc`** | Keeps services running, does jobs, and holds the logs. It was developed in Rust first, and does the work on our own Heroes. A new install still brings the one in Rust |
+| **`hproc`** | Keeps services running, does jobs, and holds the logs. It was developed in Rust first, and does the work on our own Heroes. A new install brings this one; a Hero that has the one in Rust keeps it |
 
 ![The Navigator](../images/hnav.png)
 

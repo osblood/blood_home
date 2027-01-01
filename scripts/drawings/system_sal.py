@@ -1,0 +1,16 @@
+from manual_draw import Drawing
+d = Drawing("blood_system_sal/docs/blood_system_sal_manual/svg/parts.svg", 960, 560, "Services, agents and a window ask hsal. It checks who asks and which folder, and then works on your machine with its own code, the tools of the system, a container engine or SSH")
+d.head(20, 20, "WHO ASKS")
+d.box(20, 54, 290, 62, "Services of your Hero", ["straight, over a socket"]); d.box(335, 54, 290, 62, "Apps, agents and flows", ["as any service"]); d.box(650, 54, 290, 62, "You, in the window", ["System, in the Navigator"])
+d.line((480, 116), (480, 146)); d.line((795, 116), (795, 146)); d.line((165, 116), (165, 222))
+d.box(335, 148, 605, 42, "The router: says who asks")
+d.line((480, 190), (480, 222))
+d.box(20, 224, 580, 122, "hsal", ["lets in this Hero and its administrators only", "looks whether the folder is allowed", "does the work, or gives you a number for long work", "a command gets its words as they are, without a shell"], True)
+d.line((600, 285), (658, 285))
+d.box(660, 224, 280, 122, "One file on your disk", ["settings that you changed", "its log", "work that failed, or that", "you wanted to keep"])
+d.head(20, 374, "WHAT IT WORKS WITH")
+for x in (212, 362, 560): d.line((x, 346), *([(x, 410)] if x != 560 else [(560, 378), (597, 378), (597, 410)]))
+d.line((580, 346), (580, 362), (832, 362), (832, 410))
+for x, t, a, b in ((20, "By itself", "files, archives,", "processes"), (255, "Tools", "git, curl, ip, and the", "package manager"), (490, "Containers", "Docker or Podman,", "over their socket"), (725, "Other machines", "over SSH. Never", "really tried yet")):
+    d.box(x, 412, 215, 82, t, [a, b])
+d.text(480, 530, "What can take long is done by workers, so that you do not have to wait.", 14, middle=True); d.save()

@@ -2,36 +2,24 @@
 
 **Our first test platforms are Linux and macOS, and no others for now.** Linux means an Intel or AMD processor (`x86_64`), macOS means a Mac with Apple Silicon (`arm64`). Windows, phones and other machines do not work yet. They will come very fast.
 
-## 1-Line Binary Installer (macOS Apple Silicon & Linux x86_64)
+## One Line, for Linux and the Mac
 
-For a local desktop, install the prebuilt release in one line:
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/osblood/blood_release/development/get.sh | sh
-heroblood
-```
-
-The installer fetches the latest release from [GitHub Releases](https://github.com/osblood/blood_release/releases/latest), verifies SHA256 checksums, and installs Blood Navigator (`heroblood`) with core basics, 26 native offline manuals in **Books**, and offline voice (pass `BLOOD_VARIANT=lite` for a smaller download, or `BLOOD_PORTABLE=1` on Linux to install into `~/.local/opt/hero-blood` without `sudo`).
-
-Direct packages are also available on [GitHub Releases](https://github.com/osblood/blood_release/releases/latest):
-
-- **macOS (Apple Silicon):** `.dmg` (drag `Hero Blood.app` to Applications; unsigned pre-alpha builds need Right-click -> Open on first launch) or `.zip` / `.tar.gz`.
-- **Linux (`x86_64`):** `.deb` (`sudo apt install ./hero-blood_*_amd64.deb`) or portable `.tar.gz`.
-
-From the command line (or inside **Marketplace** in Blood Navigator), install any of the 19 apps file-per-file:
+**Every app is ready to download. Our own build machines build it from its newest commit, within minutes.** This needs only `curl`, and no account:
 
 ```bash
-heroblood list-apps
-heroblood install <app>
+curl -fsSL https://builds.twin.tf/latest/install.sh | sh                          # which apps there are
+curl -fsSL https://builds.twin.tf/latest/install.sh | sh -s -- hnav hplanner      # get these, or bring them up to date
 ```
+
+They go to `~/hero/bin`, each checked by its checksum. The files themselves are at [builds.twin.tf/latest/development](https://builds.twin.tf/latest/development/), in the folders `linux-x86_64` and `macos-arm64`. This line only brings the files: start a service with its own `--start`, and a window by its name. On Linux a window needs the libraries of a desktop. More is in the book *Get and Build Apps*, in the same repo as this one.
 
 ## Install or Build with `hlab`
 
-There are two ways with `hlab`: download the apps on Linux, or build them on your own machine.
+There are two ways with `hlab`: download the apps, or build them on your own machine.
 
 | | Download | Build |
 |---|---|---|
-| Works on | Linux on Intel and AMD, with Ubuntu or Debian | the same, and a Mac with Apple Silicon and macOS 15 |
+| Works on | Linux on Intel and AMD, with Ubuntu or Debian, and a Mac with Apple Silicon | the same; a Mac needs macOS 15 |
 | Needs | `curl`, `screen` | a compiler as well |
 | Good for | trying it, servers | changing the code |
 
@@ -96,7 +84,7 @@ bash ~/hero/code/blood_lab/scripts/hlab_build.sh [OPTIONS] [SET | APP...]
 
 | Option | Does |
 |---|---|
-| `--build` | builds here. Without it the script downloads. On a Mac it always builds |
+| `--build` | builds here. Without it the script downloads. |
 | `--dry-run` | prints what it would do, changes nothing |
 | `--only-hlab` | stops when `hlab` is there |
 | `--branch NAME` | uses another branch than `development` for hlab |
@@ -108,7 +96,7 @@ bash ~/hero/code/blood_lab/scripts/hlab_build.sh [OPTIONS] [SET | APP...]
 
 | Variable | Default |
 |---|---|
-| `HERO_BUILD_FARM_URL` | `https://herobuilds.gent02.grid.tf` |
+| `HERO_BUILDS_URL` | `https://builds.twin.tf` |
 | `FORGE_KEY` | none: the login that is here, if any |
 | `FORGE_URL` | `https://forge.ourworld.tf` |
 | `HLAB_REF` | `development` |
@@ -123,12 +111,12 @@ bash ~/hero/code/blood_lab/scripts/hlab_build.sh [OPTIONS] [SET | APP...]
 
 | Set | Has |
 |---|---|
-| `minimal` | `hero_router` |
-| `core` | minimal, and `hero_reflex`, `hfoundry`, `hcode`, `hdocs`, `hoffice`, `hagent`, `hnav` |
+| `minimal` | `hrouter` |
+| `core` | minimal, and `hreflex`, `hfoundry`, `hcode`, `hdocs`, `hoffice`, `hagent`, `hnav` |
 | `workstation` | core, and `hcommunicator`, `hplanner`, `hbiz`, `hboard`, `hpub` |
-| `developer` | workstation, and `hoschema`, `hbuildmaster`, `ui_tools`, `skills`, `hreflex`, `hrouter`, `hproxy` |
+| `developer` | workstation, and `hoschema`, `hbuildmaster`, `ui_tools`, `skills`, `hproc`, `hsal`, `hindex`, `hembed`, `hproxy`, `hbuilder` |
 
-In a new install `hero_reflex` is the Blood app `hreflex`, under the name that the others ask for. A Rust `hero_reflex` that is already here stays. Only `hero_router`, and `hero_proc` under it, come from Rust.
+In a new install `hreflex` answers as the service `hero_reflex`, the name that the others ask for. A Rust `hero_reflex` that is already here stays. It is the same with `hrouter` and the Rust `hero_router`, and with `hproc`, which keeps the services running, and the Rust `hero_proc`. In `developer`, the last six are installed and not started.
 
 ## From then on
 

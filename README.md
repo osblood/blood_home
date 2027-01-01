@@ -20,6 +20,17 @@ hdocs build docs/hero_blood_manual -f ebook,pdf -o ebook --output-name hero_in_b
 
 Two smaller books: [working on the repos](docs/blood_home_manual/01_overview.md), and [get and build apps](docs/programs_manual/01_download.md).
 
+## Get an app
+
+Every app is built from its newest commit, for Linux and for a Mac with Apple Silicon:
+
+```bash
+curl -fsSL https://builds.twin.tf/latest/install.sh | sh                 # which there are
+curl -fsSL https://builds.twin.tf/latest/install.sh | sh -s -- hnav      # get one, or bring it up to date
+```
+
+Or look around at [builds.twin.tf](https://builds.twin.tf/latest/development/). More: [Download an App](docs/programs_manual/01_download.md).
+
 ## State
 
 **Our first test platforms are Linux and macOS, and no others for now.** Linux means an Intel or AMD processor, macOS means a Mac with Apple Silicon. Windows, phones and other machines do not work yet. They will come very fast.

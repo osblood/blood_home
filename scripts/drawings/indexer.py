@@ -1,0 +1,13 @@
+from manual_draw import Drawing
+d = Drawing("blood_indexer/docs/blood_indexer_manual/svg/parts.svg", 960, 540, "Apps, agents and a window ask hindex through the router. New texts wait in memory until a commit puts them on the disk, where a search finds them")
+d.head(20, 20, "WHO ASKS")
+d.box(20, 54, 290, 62, "Apps and services", ["put texts in, and search"]); d.box(335, 54, 290, 62, "Agents and flows", ["call it as any service"]); d.box(650, 54, 290, 62, "You, in the window", ["Indexer, in the Navigator"])
+for x in (165, 480, 795): d.line((x, 116), (x, 146))
+d.box(20, 148, 920, 42, "The router: passes the call on, and says who asks")
+d.line((480, 190), (480, 222))
+d.box(20, 224, 920, 82, "hindex", ["cuts each text into words, and writes down where each word stands", "for a question: finds the texts, and puts the best on top"], True)
+d.line((200, 306), (200, 372)); d.line((668, 372), (668, 308))
+d.text(212, 345, "a new text"); d.text(680, 345, "a search reads here")
+d.box(20, 374, 360, 82, "In memory", ["what was added, and is not found yet", "a crash loses it"])
+d.line((380, 415), (558, 415)); d.text(469, 404, "commit", 14, middle=True)
+d.box(560, 374, 380, 122, "On your disk: a folder for each index", ["the words, and where they stand", "the texts themselves", "numbers and dates, to sort by", "in ~/hero/var/blood_indexer"]); d.save()

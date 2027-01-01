@@ -1,0 +1,11 @@
+from manual_draw import Drawing
+d = Drawing("blood_embedder/docs/blood_embedder_manual/svg/parts.svg", 960, 520, "Services, a window and apps made for OpenAI send a text to hembed. It reads AI models from your disk and gives numbers back")
+d.head(20, 20, "WHO ASKS")
+d.box(20, 54, 290, 62, "The command hembed", ["and services, over a socket"]); d.box(335, 54, 290, 62, "Agents and the window", ["Embedder, in the Navigator"]); d.box(650, 54, 290, 62, "Apps made for OpenAI", ["over the web"])
+d.line((480, 116), (480, 146)); d.line((795, 116), (795, 146))
+d.box(335, 148, 290, 62, "The router", ["knows who asks"]); d.box(650, 148, 290, 62, "hproxy", ["only when you open a door"])
+d.line((165, 116), (165, 244)); d.line((480, 210), (480, 244)); d.line((795, 210), (795, 244))
+d.box(20, 246, 920, 82, "hembed", ["a text comes in, and a row of numbers goes back to who asked", "it runs the AI models itself, and does not keep your text"], True)
+d.line((165, 378), (165, 330)); d.line((480, 328), (480, 378)); d.line((795, 378), (795, 330))
+d.box(20, 380, 290, 82, "Ten models on your disk", ["about 3 GB", "read when they are needed"]); d.box(335, 380, 290, 82, "The database hero_db", ["how much was used", "not your texts"]); d.box(650, 380, 290, 82, "The internet", ["only to fetch the models,", "at the first start"])
+d.text(480, 498, "Who asked keeps the numbers, for instance in hdb, and searches in them there.", 14, middle=True); d.save()

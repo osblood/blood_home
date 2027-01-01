@@ -2,29 +2,26 @@
 
 **Our first test platforms are Linux and macOS, and no others for now.** Linux means an Intel or AMD processor (`x86_64`), macOS means a Mac with Apple Silicon (`arm64`). Windows, phones and other machines do not work yet. They will come very fast.
 
-## Fastest Way: 1-Line Installer (macOS Apple Silicon & Linux x86_64)
+## The Fastest Way, on Linux and the Mac
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/osblood/blood_release/development/get.sh | sh
-heroblood
+curl -fsSL https://builds.twin.tf/latest/install.sh | sh -s -- hnav
+export PATH=$HOME/hero/bin:$PATH
+hnav
 ```
 
-This downloads the latest dual-platform release from [GitHub Releases](https://github.com/osblood/blood_release/releases/latest) and verifies its SHA256 checksum. Standard includes 26 native offline manuals in **Books** and offline voice (or pass `BLOOD_VARIANT=lite` for a smaller download).
+This gets the Navigator, the window to all the rest, and checks it by its checksum. You need only `curl`. Put other names behind it for other apps, or none for a list. Our own build machines build each change within minutes, so the same line again brings you up to date. More in [Install](../02_use_it/01_install.md).
 
-Once Blood Navigator opens, install any of the 19 apps file-per-file from **Marketplace** or on the command line with `heroblood install <app>`. Direct `.dmg` (macOS Apple Silicon) and `.deb` / `.tar.gz` (Linux) downloads are also on the [GitHub Releases](https://github.com/osblood/blood_release/releases/latest) page.
-
-## Install from Source / Server (`hlab`)
+## On a Server, with `hlab`
 
 **From an empty Ubuntu to a running service, in less than a minute.** We ran these lines on 30 December 2026 in a new container with Ubuntu 24.04. The download and start took 17 seconds.
-
-The lines below are for Linux servers or building from source. For a desktop package, see the 1-line installer above or [Install](../02_use_it/01_install.md).
 
 ## 1. Get the tool
 
 ```bash
 sudo apt-get install -y curl screen ca-certificates
 
-curl -sSfL "https://forge.ourworld.tf/api/v1/repos/blood_code/blood_lab/raw/scripts/hlab_build.sh?ref=development" | bash -s -- --only-hlab
+curl -fsSL https://builds.twin.tf/latest/install.sh | sh -s -- hlab
 export PATH=$HOME/hero/bin:$PATH
 ```
 

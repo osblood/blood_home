@@ -1,0 +1,13 @@
+from manual_draw import Drawing
+d = Drawing("blood_voice/docs/blood_voice_manual/svg/parts.svg", 960, 540, "A window, a command with a service, and a small command for speech use the same two engines. The models and the files are on your own disk")
+d.head(20, 20, "WHO USES IT")
+d.box(20, 54, 290, 62, "You, at the microphone", ["or with a recording"]); d.box(335, 54, 290, 62, "A command, an app, a Hero", ["the last two by your router"]); d.box(650, 54, 290, 62, "You, with an English text", ["at the command line"])
+for x in (165, 480, 795): d.line((x, 116), (x, 176))
+d.head(20, 138, "THE PROGRAMS")
+d.box(20, 178, 290, 62, "hvoice_ui", ["the window"], True); d.box(335, 178, 290, 62, "hvoice", ["the command, and the service"], True); d.box(650, 178, 290, 62, "htts", ["only makes speech"], True)
+d.line((165, 240), (165, 302)); d.line((410, 240), (410, 302)); d.line((550, 240), (550, 302)); d.line((795, 240), (795, 302))
+d.head(20, 262, "INSIDE THEM")
+d.box(20, 304, 450, 82, "Speech to text", ["finds the speech, the words, the paragraphs", "ten languages"]); d.box(490, 304, 450, 82, "Text to speech", ["makes a WAV file", "English"])
+d.line((245, 386), (245, 426)); d.line((715, 386), (715, 426))
+d.box(20, 428, 920, 62, "Your own disk", ["the models, and for the service also the recordings, texts and speech"])
+d.text(480, 520, "No part of this asks a server on the internet.", 14, middle=True); d.save()

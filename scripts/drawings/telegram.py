@@ -1,0 +1,12 @@
+from manual_draw import Drawing
+d = Drawing("blood_communicator/docs/blood_communicator_telegram_manual/svg/parts.svg", 960, 400, "A message goes from the writer to Telegram, and from Telegram straight to your Hero, which is signed in as a device of yours. An answer goes the same way back")
+d.head(20, 20, "SOMEBODY"); d.head(260, 20, "TELEGRAM HAS IT"); d.head(530, 20, "YOUR HERO")
+d.box(20, 64, 190, 102, "Ann", ["writes to you in", "the Telegram app,", "as always"])
+d.box(260, 64, 220, 102, "Telegram", ["gets every message", "and keeps it, also", "photos and files"])
+d.box(530, 64, 410, 102, "hcommunicator", ["signed in as a device of yours", "asks for news every 15 seconds", "sends what you write, in your name"], True)
+d.line((210, 96), (258, 96)); d.line((480, 96), (528, 96)); d.line((530, 136), (482, 136)); d.line((260, 136), (212, 136))
+for x in (620, 850): d.line((x, 166), (x, 214))
+d.box(530, 216, 190, 82, "hchat", ["you read and", "answer, in text"]); d.box(740, 216, 200, 82, "Your disk", ["the text; the key", "is with the router"])
+d.box(20, 216, 460, 82, "No other company and no server of ours", ["Your Hero talks straight to Telegram.", "Telegram has all of it, as it does now."])
+d.text(480, 352, "The secure line was tried with the real servers of Telegram.", 14, middle=True)
+d.text(480, 376, "Signing in, reading and sending: only in tests.", 14, middle=True); d.save()
