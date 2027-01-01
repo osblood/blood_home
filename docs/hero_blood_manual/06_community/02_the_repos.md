@@ -13,7 +13,7 @@
 | [blood_office](https://forge.ourworld.tf/blood_code/blood_office) | `hoffice` | Word, Excel and PowerPoint files |
 | [blood_foundry](https://forge.ourworld.tf/blood_code/blood_foundry) | `hfoundry`, `hfoundry_ui` | Repositories with their whole history in one file |
 | [blood_code](https://forge.ourworld.tf/blood_code/blood_code) | `hcode`, `hcode_ui` | Repos, files, changes, jobs and skills |
-| [blood_doc_generator](https://forge.ourworld.tf/blood_code/blood_doc_generator) | `hdocs`, `hdocs_ui` | Books from folders of Markdown |
+| [blood_doc_generator](https://forge.ourworld.tf/blood_code/blood_doc_generator) | `hdocs` | Books from folders of Markdown |
 | [blood_publisher](https://forge.ourworld.tf/blood_code/blood_publisher) | `hpub` | Books as web pages |
 | [blood_agent](https://forge.ourworld.tf/blood_code/blood_agent) | `hagent` | The agent |
 
