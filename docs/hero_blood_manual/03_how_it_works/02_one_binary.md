@@ -30,7 +30,7 @@ The folder `services/<name>/` in the repo is what goes in. `make gen` packs it w
 services/<name>/
 ├── service.otoml          who it is
 ├── oschemas/<domain>/     what can be called, and what is stored
-├── happs/, happs2/        its screens
+├── happs2/                its screens
 └── flows/                 its flows
 ```
 

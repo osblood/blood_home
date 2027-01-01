@@ -85,7 +85,7 @@ The first line says all that it may touch: the database, the place of the rows, 
 ├── services/<name>/           the contract: what goes in the app
 │   ├── service.otoml
 │   ├── oschemas/<domain>/     what can be called
-│   └── happs/, flows/         the screens and the flows, if any
+│   └── happs2/, flows/        the screens and the flows, if any
 ├── server/                    the one Blood package, with a main
 │   ├── main.blood             yours: wiring and the service's own commands
 │   ├── <domain>_live.blood    yours: the methods
