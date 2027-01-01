@@ -119,7 +119,7 @@ bash ~/hero/code/blood_lab/scripts/hlab_build.sh [OPTIONS] [SET | APP...]
 
 | Variable | Default |
 |---|---|
-| `HERO_BUILD_FARM_URL` | `https://herobuilds.gent02.grid.tf` |
+| `HERO_BUILDS_URL` | `https://builds.twin.tf` |
 | `FORGE_KEY` | none: the login that is here, if any |
 | `FORGE_URL` | `https://forge.ourworld.tf` |
 | `HLAB_REF` | `development` |
