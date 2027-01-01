@@ -124,11 +124,11 @@ bash ~/hero/code/blood_lab/scripts/hlab_build.sh [OPTIONS] [SET | APP...]
 | Set | Has |
 |---|---|
 | `minimal` | `hero_router` |
-| `core` | minimal, and `hero_reflex`, `hfoundry`, `hcode`, `hdocs`, `hoffice`, `hagent`, `hnav` |
+| `core` | minimal, and `hreflex`, `hfoundry`, `hcode`, `hdocs`, `hoffice`, `hagent`, `hnav` |
 | `workstation` | core, and `hcommunicator`, `hplanner`, `hbiz`, `hboard`, `hpub` |
-| `developer` | workstation, and `hoschema`, `hbuildmaster`, `ui_tools`, `skills`, `hreflex`, `hrouter`, `hproxy` |
+| `developer` | workstation, and `hoschema`, `hbuildmaster`, `ui_tools`, `skills`, `hrouter`, `hproxy` |
 
-In a new install `hero_reflex` is the Blood app `hreflex`, under the name that the others ask for. A Rust `hero_reflex` that is already here stays. Only `hero_router`, and `hero_proc` under it, come from Rust.
+In a new install `hreflex` answers as the service `hero_reflex`, the name that the others ask for. A Rust `hero_reflex` that is already here stays. Only `hero_router`, and `hero_proc` under it, come from Rust.
 
 ## From then on
 
