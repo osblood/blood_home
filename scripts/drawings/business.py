@@ -1,10 +1,10 @@
 from manual_draw import Drawing
 S = "blood_business/docs/blood_business_manual/svg/"
 
-d = Drawing(S + "parts.svg", 960, 600, "The window, the Navigator and agents call one service. All parts of the company are in one store, so a deal, its invoice and the books are linked")
+d = Drawing(S + "parts.svg", 960, 600, "The Navigator and agents call one service. All parts of the company are in one store, so a deal, its invoice and the books are linked")
 d.head(20, 20, "WHO USES IT")
-d.box(20, 54, 290, 62, "The window: hbiz_ui", ["has a form for every method"]); d.box(335, 54, 290, 62, "The Navigator: hnav", ["the same data, in a tab"]); d.box(650, 54, 290, 62, "An agent", ["same methods, same rules"])
-for x in (265, 480, 795): d.line((x, 116), (x, 166))
+d.box(20, 54, 450, 62, "The Navigator: hnav", ["the app Business, in a window or a tab"]); d.box(490, 54, 450, 62, "An agent", ["same methods, same rules"])
+for x in (245, 715): d.line((x, 116), (x, 166))
 d.head(20, 134, "ONE SERVICE: HBIZ")
 d.frame(20, 168, 920, 262)
 d.box(40, 186, 880, 62, "Each call", ["is this person allowed? Then all of it is written, or nothing"], True)

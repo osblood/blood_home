@@ -5,7 +5,7 @@ d = Drawing(S + "parts.svg", 960, 520, "A folder of Markdown goes into one engin
 d.head(20, 20, "WHO USES IT")
 for i, (a, b) in enumerate([("You", "in a terminal"), ("hpub", "publishes books"), ("Apps and agents", "through hrouter"), ("A reader", "at the same machine")]):
     d.box(20 + i * 235, 54, 215, 62, a, [b]); d.line((127 + i * 235, 116), (127 + i * 235, 146))
-d.box(20, 148, 685, 82, "hdocs", ["the command that makes a book,", "and the service blood_doc_generator"], True); d.box(725, 148, 215, 82, "hdocs_ui", ["a window to read in,", "without a browser"], True)
+d.box(20, 148, 685, 82, "hdocs", ["the command that makes a book,", "and the service blood_doc_generator"], True); d.box(725, 148, 215, 82, "hnav", ["a window to read in,", "without a browser"], True)
 d.line((362, 230), (362, 266)); d.line((832, 230), (832, 266))
 d.box(20, 268, 920, 62, "The engine: the library docgen", ["reads the pages, runs the macros, draws charts and diagrams"], True)
 d.line((362, 396), (362, 332)); d.line((725, 330), (725, 396))

@@ -1,10 +1,10 @@
 from manual_draw import Drawing
 S = "blood_planner/docs/blood_planner_manual/svg/"
 
-d = Drawing(S + "parts.svg", 960, 560, "You, the Navigator and agents ask one service. It keeps the rows and works out what is late. Another Hero has a copy of a project that you share")
+d = Drawing(S + "parts.svg", 960, 560, "The Navigator and agents ask one service. It keeps the rows and works out what is late. Another Hero has a copy of a project that you share")
 d.head(20, 20, "WHO USES IT")
-d.box(20, 54, 190, 62, "hplanner_ui", ["a window of its own"]); d.box(225, 54, 190, 62, "The Navigator", ["the same pages"]); d.box(430, 54, 190, 62, "An agent", ["the same calls"])
-for x in (160, 320, 525): d.line((x, 116), (x, 166))
+d.box(20, 54, 290, 62, "The Navigator: hnav", ["the app Planner"]); d.box(330, 54, 290, 62, "An agent", ["the same calls"])
+for x in (165, 475): d.line((x, 116), (x, 166))
 d.head(20, 134, "YOUR HERO"); d.head(680, 134, "ANOTHER HERO")
 d.frame(20, 168, 600, 372)
 d.box(40, 186, 560, 122, "The planner: hplanner", ["projects, boards, plans, people, money, to-dos", "Works out each time that you look: what is late, what", "moves because of it, which risk has no answer, and", "what it will cost in the end"], True)
