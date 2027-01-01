@@ -28,4 +28,4 @@
 | **`rpc_bin.sock`** | the one socket of a service |
 | **service** | an app that keeps data and answers calls |
 | **session** | the proof of who calls, given by the router |
-| **window** | an app that shows a service, with `_ui` in its name |
+| **window** | an app that shows a service, with `_ui` in its name, or a happ that `hnav` shows |

@@ -141,7 +141,7 @@ hlab reset                # shows what would go: all apps but hlab
 hlab reset --yes          # does it
 ```
 
-The same can be done with the mouse: run `hlab --start` once, and open `hlab_ui`, or **Blood Lab** in the Navigator. Builds and downloads go on there when you close the window.
+The same can be done with the mouse: run `hlab --start` once, and open **Blood Lab** in the Navigator, or with `hnav --app blood_lab/lab`. Builds and downloads go on there when you close the window.
 
 - `hlab install` starts the services. One that runs is started again when its app is new.
 - `hlab update` starts nothing that did not run.

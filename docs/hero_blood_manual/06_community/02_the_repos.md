@@ -11,7 +11,7 @@
 | [blood_communicator](https://forge.ourworld.tf/blood_code/blood_communicator) | `hcommunicator`, `hmail`, `hchat`, `hcal`, `hcontacts` | Contacts, calendar, mail and messages |
 | [blood_whiteboard](https://forge.ourworld.tf/blood_code/blood_whiteboard) | `hboard`, `hboard_ui` | Whiteboards for several people |
 | [blood_office](https://forge.ourworld.tf/blood_code/blood_office) | `hoffice` | Word, Excel and PowerPoint files |
-| [blood_foundry](https://forge.ourworld.tf/blood_code/blood_foundry) | `hfoundry`, `hfoundry_ui` | Repositories with their whole history in one file |
+| [blood_foundry](https://forge.ourworld.tf/blood_code/blood_foundry) | `hfoundry` | Repositories with their whole history in one file |
 | [blood_code](https://forge.ourworld.tf/blood_code/blood_code) | `hcode`, `hcode_ui` | Repos, files, changes, jobs and skills |
 | [blood_doc_generator](https://forge.ourworld.tf/blood_code/blood_doc_generator) | `hdocs` | Books from folders of Markdown |
 | [blood_publisher](https://forge.ourworld.tf/blood_code/blood_publisher) | `hpub` | Books as web pages |
@@ -33,7 +33,7 @@
 
 | Repo | Apps | What it is |
 |---|---|---|
-| [blood_lab](https://forge.ourworld.tf/blood_code/blood_lab) | `hlab`, `hlab_ui` | Installs, builds and updates the rest |
+| [blood_lab](https://forge.ourworld.tf/blood_code/blood_lab) | `hlab` | Installs, builds and updates the rest |
 | [blood_builder](https://forge.ourworld.tf/blood_code/blood_builder) | `hbuilder` | One builder of the farm: Rust and Blood repositories |
 | [blood_buildmaster](https://forge.ourworld.tf/blood_code/blood_buildmaster) | `hbuildmaster` | Builds apps and books |
 | [blood_oschema](https://forge.ourworld.tf/blood_code/blood_oschema) | `hoschema` | Schemas to Blood code |
@@ -62,4 +62,4 @@ Libraries that you can use without the rest of Blood OS:
 
 ## Names
 
-An app that you run has a short name with **`h`** in front. A window has `_ui` behind it. The socket and the data keep the long name of the service, such as `blood_whiteboard`, because other Heroes know it by that name. `hlab apps list` shows both.
+An app that you run has a short name with **`h`** in front. A window has `_ui` behind it. Foundry and Lab have no window of their own: `hnav` shows their screens. The socket and the data keep the long name of the service, such as `blood_whiteboard`, because other Heroes know it by that name. `hlab apps list` shows both.
