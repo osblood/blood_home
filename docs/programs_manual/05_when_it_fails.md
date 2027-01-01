@@ -2,11 +2,11 @@
 
 | You see | It means | Do |
 |---|---|---|
-| 404 with a list of names, sometimes after minutes | there is no app with that name in the repo; the farm first built the newest commit to be sure | take a name from the list |
-| 404, branch not found | wrong name of the repo or branch | check the address |
-| 422 | not made for that computer | Blood: use `intel` |
-| 502 | the build failed | read its log on the page of the farm |
-| 504 | the build takes longer than 10 minutes | ask again: it goes on in the meantime |
-| nothing for a while | it waits for a build | add `wait=false` to get an answer at once |
-| `zstd: unsupported format` | the answer was a message, not an app | run `curl` with `-f`, or look at the answer |
+| `there is no NAME for macos-arm64 on development` | no app with that name for your computer | take a name from the list: the same line without names |
+| `nothing for linux-arm64 on development` | no apps are made for that computer | use Linux on Intel or AMD, or a Mac with Apple Silicon |
+| `nothing for ... on main` | nothing was promoted to that branch yet | leave `--branch` out |
+| 404 in the browser | the address is not right | begin at [the top](https://builds.twin.tf/latest/) and follow the names |
+| `command not found` after installing | `~/hero/bin` is not in your `PATH` | see [Download an App](01_download.md) |
 | `not found` when the app starts, on Alpine | a Blood app needs Ubuntu or Debian | use one of those |
+| a window does not open on Linux, and names a library | the libraries of a desktop are missing | `hlab` gives the `apt-get` line for them |
+| your push is not there after ten minutes | it waits, or it does not build | `hbuildmaster builds OWNER/REPO` |

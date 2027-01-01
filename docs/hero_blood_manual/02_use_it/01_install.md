@@ -25,6 +25,17 @@ heroblood list-apps
 heroblood install <app>
 ```
 
+## Download Single Apps, for Linux and the Mac
+
+**Every app is ready to download, built from its newest commit.** This needs only `curl`, and no account:
+
+```bash
+curl -fsSL https://builds.twin.tf/latest/install.sh | sh                          # which apps there are
+curl -fsSL https://builds.twin.tf/latest/install.sh | sh -s -- hnav hplanner      # get these, or bring them up to date
+```
+
+They go to `~/hero/bin`, each checked by its checksum. The files themselves are at [builds.twin.tf/latest/development](https://builds.twin.tf/latest/development/), in the folders `linux-x86_64` and `macos-arm64`. This line only brings the files: start a service with its own `--start`. More is in the book *Get and Build Apps*, in the same repo as this one.
+
 ## Install or Build with `hlab`
 
 There are two ways with `hlab`: download the apps on Linux, or build them on your own machine.

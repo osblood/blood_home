@@ -1,7 +1,7 @@
 title    = "Get and Build Apps"
 subtitle = "Download an app with one command, open them all as a drive, and have the farm build yours"
 author   = "Incubaid NV, Belgium"
-date     = "December 2026"
+date     = "January 2027"
 template = "blood_os"
 formats  = ["pdf", "ebook"]
 tags     = ["blood", "build", "download"]

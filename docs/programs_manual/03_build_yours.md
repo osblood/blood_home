@@ -3,7 +3,7 @@
 ## On your computer
 
 ```bash
-lab repo pull blood_code/blood_planner
+hlab repo pull blood_code/blood_planner
 cd ~/hero/code/blood_planner
 make build
 make test
@@ -12,20 +12,29 @@ make run
 
 `workspace.blood` names the version of Blood that the repo needs, and `blood` takes that one.
 
-## On the farm
+## On the build machines
 
-Push your work, then ask for the build of the newest commit. The answer comes when it is done:
+**Push your work, and that is all.** The build master looks at the Forge every minute. Each new commit on `development`, `integration` or `main` of a repo in `blood_code` is built for Linux and for the Mac, and tested on Linux. A few minutes later the address of the app gives the new one.
+
+Is your commit there already?
 
 ```bash
-curl -fsSL "https://herobuilds.gent02.grid.tf/packed/blood_code/blood_planner/development/intel/hplanner?head=true" \
-  | zstd -d -o hplanner
+curl -fsS https://builds.twin.tf/latest/development/linux-x86_64/VERSIONS | grep hplanner
 ```
 
-- A push in Rust starts its build by itself. **A push in Blood does not**: the first download after it does, or `?head=true`.
-- When a build fails, the answer gives the build. Its log is on the [page of the build farm](https://herobuilds.gent02.grid.tf/local/hero_build_master/ui/).
+On a Hero where the build master runs, or where you may use it:
 
-## What the farm needs of a repo
+```bash
+hbuildmaster builds blood_code/blood_planner    # the newest builds, and how they went
+hbuildmaster log fs01                           # the log of one
+hbuildmaster build blood_code/blood_planner     # build it now
+```
+
+- When only the tests fail, the app is there all the same: look at `hbuildmaster builds`.
+- A change in `blood_lib` does not build the apps that use it. They take it with their own next commit.
+
+## What is needed of a repo
 
 - A `Makefile` with a target `release` or `build` that puts the app in `target/`.
-- The libraries `blood_lib`, `blood_oschema` and `poraui` stand beside the repo; the farm brings them.
-- The build runs in a container with Blood 0.0.28 and 0.0.29, Rust, the window libraries and OpenSSL.
+- The libraries `blood_lib`, `blood_oschema` and `poraui` stand beside the repo; the builder brings them.
+- On Linux the build runs in a container with Blood 0.0.28 and 0.0.29, Rust, the window libraries and OpenSSL. On the Mac it runs without a container, and without the headers of OpenSSL.

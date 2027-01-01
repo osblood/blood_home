@@ -36,7 +36,7 @@ It brings `hlab` up to date first. Then it gets the newest code of every app tha
 ## Which apps are ready
 
 ```bash
-curl https://herobuilds.gent02.grid.tf/packed/blood_code/blood_planner/development/intel
+curl https://builds.twin.tf/latest/development/linux-x86_64/VERSIONS     # for a Mac: macos-arm64
 ```
 
-That lists the apps of one repo, each with its hash. More about it is in the book *Get and Build Apps*, in this same repo.
+That lists every app with its repo and the commit it was built from. A new commit is there a few minutes after the push. More about it, and how to get one without `hlab`, is in the book *Get and Build Apps*, in this same repo.
