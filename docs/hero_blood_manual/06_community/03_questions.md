@@ -2,7 +2,7 @@
 
 ## Is this the same as Hero OS?
 
-It is parts of it, written again. Hero OS is in Rust and is what runs today. Blood OS keeps most of its contracts, so the two can work together.
+Hero OS is all our apps together. We developed it in Rust. Blood OS is Hero OS in the language Blood: a large part of it is ported, and it keeps most of the contracts, so the two can work together.
 
 ## Will you leave Rust?
 

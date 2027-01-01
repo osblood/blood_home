@@ -6,7 +6,7 @@
 
 **We saw Blood, and we were in love on day one.**
 
-For more than a year we had been working on Hero OS, a set of services that people and agents use together: projects, mail, documents, repositories, automation. It is written in Rust. Rust is a fine language, and Hero OS runs on it today.
+For more than a year we had been working on Hero OS. That is all our apps together, as one place to work for people and agents: projects, mail, documents, repositories, automation. It is written in Rust. Rust is a fine language, and Hero OS runs on it today.
 
 Then we found [Blood](https://blood-lang.org). An app says in its own code what it needs: this function reads files, that one uses the network, this one can fail in two ways. It compiles in seconds, and what comes out is one small file. We decided to port parts of Hero OS to it, and to see how far it goes.
 

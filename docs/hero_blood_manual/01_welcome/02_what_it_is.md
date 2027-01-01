@@ -1,6 +1,23 @@
-# What Blood OS Is
+# What Hero OS and Blood OS Are
 
-**Blood OS is a set of apps that together make a place to work, on a machine of your own.** It is not an operating system in the old sense: it runs on Linux or macOS, in your home folder, without root.
+**Hero OS is all our apps together: one place to work for people and agents, on a machine that is yours. Blood OS is Hero OS in the language Blood.** It is not an operating system in the old sense: it runs on Linux or macOS, in your home folder, without root.
+
+| Name | What it is |
+|---|---|
+| **Hero OS** | all the apps together |
+| **a Hero** | one machine, or one account on it, with Hero OS on it. It works for one person or one team |
+| **Blood OS** | Hero OS, written in Blood. This manual is about it |
+
+## What makes it different
+
+**Your Hero is your double on the network.** What you have and do is in one place, and your agents work there. The world comes to it, in place of you going to ten companies.
+
+- **Heroes talk with each other**, straight, over the network Mycelium. Each has a key, and that key is its address. At home, rented or hosted makes no difference.
+- **Agents live with your data.** They use the same apps as you, with the rights that you give, and ask before something leaves.
+- **Any AI model.** The router knows them. Change one, and all else stays.
+- **Your old accounts come along.** Gmail, WhatsApp and Telegram are coming soon.
+
+See it move: [the page of Hero OS](https://bloodos.twin.tf/hero-os/).
 
 ## Where it runs today
 

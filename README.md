@@ -1,6 +1,6 @@
 # Blood OS: home
 
-**Parts of Hero OS, written again in the language [Blood](https://blood-lang.org).** A planner, whiteboards, an office suite, mail, a store for repositories, a maker of books, an agent, and the router and proxy that hold them together.
+**Hero OS is all our apps together: one place to work for people and agents, on a machine that is yours. Blood OS is Hero OS in the language [Blood](https://blood-lang.org).** A planner, whiteboards, an office suite, mail, a store for repositories, a maker of books, an agent, and the router and proxy that hold them together.
 
 Website: [bloodos.twin.tf](https://bloodos.twin.tf/). This repo has what concerns all of them: the manual, plans and issues.
 

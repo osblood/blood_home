@@ -1,6 +1,6 @@
 # Where It Stands
 
-**Blood OS is a research project that we use ourselves. It is pre-alpha.** Things change every day, and some are missing. This page is from 31 December 2026.
+**Blood OS is a research project that we use ourselves. It is pre-alpha.** Things change every day, and some are missing. This page is from 1 January 2027.
 
 ## What is in use
 
@@ -22,7 +22,7 @@
 | proxy | serves pages and passes calls. It serves five of our own sites, with `https` |
 | `hproc`, which keeps services running | all methods are there, and compared with the one in Rust. It does the work on both our Heroes. A new install still brings `hero_proc`, the one in Rust |
 | `hindex`, search for words | all of it is there, and compared with the one in Rust |
-| `hembed`, texts as numbers | all methods and models are there, and compared with the one in Rust. Needs Linux |
+| `hembed`, texts as numbers | all methods and models are there, and compared with the one in Rust on Linux. On a Mac it builds and passes its tests |
 
 ## What is missing
 
