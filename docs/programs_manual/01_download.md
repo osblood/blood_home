@@ -56,7 +56,7 @@ https://builds.twin.tf/latest/<branch>/<computer>/<app>
 
 - You get the last build that worked. A push that does not build never takes an app away.
 - **Many apps are two files:** the service `hplanner`, and its window `hplanner_ui`.
-- **A service runs under `hproc`, and is called through `hrouter`.** `hnav` gets and starts these two when they are missing. For a server without a screen, see [Install](../hero_blood_manual/02_use_it/01_install.md).
+- **A service runs under `hproc`, and is called through `hrouter`.** `hnav` gets and starts these two when they are missing. For a server without a screen, see *Install* in the main manual, *Blood OS*.
 - This is pre-alpha. The apps for the Mac are built by themselves like the others, but we tried few of them there.
 
 ## The apps in Rust
