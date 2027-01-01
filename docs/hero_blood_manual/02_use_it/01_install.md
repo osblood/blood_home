@@ -2,39 +2,16 @@
 
 **Our first test platforms are Linux and macOS, and no others for now.** Linux means an Intel or AMD processor (`x86_64`), macOS means a Mac with Apple Silicon (`arm64`). Windows, phones and other machines do not work yet. They will come very fast.
 
-## 1-Line Binary Installer (macOS Apple Silicon & Linux x86_64)
+## One Line, for Linux and the Mac
 
-For a local desktop, install the prebuilt release in one line:
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/osblood/blood_release/development/get.sh | sh
-heroblood
-```
-
-The installer fetches the latest release from [GitHub Releases](https://github.com/osblood/blood_release/releases/latest), verifies SHA256 checksums, and installs Blood Navigator (`heroblood`) with core basics, 26 native offline manuals in **Books**, and offline voice (pass `BLOOD_VARIANT=lite` for a smaller download, or `BLOOD_PORTABLE=1` on Linux to install into `~/.local/opt/hero-blood` without `sudo`).
-
-Direct packages are also available on [GitHub Releases](https://github.com/osblood/blood_release/releases/latest):
-
-- **macOS (Apple Silicon):** `.dmg` (drag `Hero Blood.app` to Applications; unsigned pre-alpha builds need Right-click -> Open on first launch) or `.zip` / `.tar.gz`.
-- **Linux (`x86_64`):** `.deb` (`sudo apt install ./hero-blood_*_amd64.deb`) or portable `.tar.gz`.
-
-From the command line (or inside **Marketplace** in Blood Navigator), install any of the 19 apps file-per-file:
-
-```bash
-heroblood list-apps
-heroblood install <app>
-```
-
-## Download Single Apps, for Linux and the Mac
-
-**Every app is ready to download, built from its newest commit.** This needs only `curl`, and no account:
+**Every app is ready to download. Our own build machines build it from its newest commit, within minutes.** This needs only `curl`, and no account:
 
 ```bash
 curl -fsSL https://builds.twin.tf/latest/install.sh | sh                          # which apps there are
 curl -fsSL https://builds.twin.tf/latest/install.sh | sh -s -- hnav hplanner      # get these, or bring them up to date
 ```
 
-They go to `~/hero/bin`, each checked by its checksum. The files themselves are at [builds.twin.tf/latest/development](https://builds.twin.tf/latest/development/), in the folders `linux-x86_64` and `macos-arm64`. This line only brings the files: start a service with its own `--start`. More is in the book *Get and Build Apps*, in the same repo as this one.
+They go to `~/hero/bin`, each checked by its checksum. The files themselves are at [builds.twin.tf/latest/development](https://builds.twin.tf/latest/development/), in the folders `linux-x86_64` and `macos-arm64`. This line only brings the files: start a service with its own `--start`, and a window by its name. On Linux a window needs the libraries of a desktop. More is in the book *Get and Build Apps*, in the same repo as this one.
 
 ## Install or Build with `hlab`
 

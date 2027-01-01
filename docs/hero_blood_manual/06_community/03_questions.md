@@ -26,7 +26,7 @@ Not yet. Our first test platforms are Linux and macOS, and no others for now. Mo
 
 ## And on a Mac?
 
-Yes, with Apple Silicon and macOS 15. With Linux it is one of our first two test platforms. Take the [package](https://github.com/osblood/blood_release/releases/latest), or build it. Intel Macs cannot work.
+Yes, with Apple Silicon and macOS 15. With Linux it is one of our first two test platforms. [Install it with one line](../02_use_it/01_install.md), or build it. Intel Macs cannot work.
 
 ## Do I need an account, or the internet?
 
