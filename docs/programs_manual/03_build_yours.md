@@ -22,13 +22,15 @@ Is your commit there already?
 curl -fsS https://builds.twin.tf/latest/development/linux-x86_64/VERSIONS | grep hplanner
 ```
 
-On a Hero where the build master runs, or where you may use it:
+On the Hero where the build master runs:
 
 ```bash
 hbuildmaster builds blood_code/blood_planner    # the newest builds, and how they went
 hbuildmaster log fs01                           # the log of one
 hbuildmaster build blood_code/blood_planner     # build it now
 ```
+
+From another Hero that may use it, open its app: `hnav NAME:blood_buildmaster/builds`, where NAME is what your router calls that Hero.
 
 - When only the tests fail, the app is there all the same: look at `hbuildmaster builds`.
 - A change in `blood_lib` does not build the apps that use it. They take it with their own next commit.
