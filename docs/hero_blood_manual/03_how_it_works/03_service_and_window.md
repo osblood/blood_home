@@ -11,7 +11,7 @@
 | none | the **service**: the server and the command line | `hboard`, `hplanner`, `hcode` |
 | `_ui` | the **window** only. It never starts a server | `hboard_ui`, `hcode_ui` |
 
-`hnav` is only a window. It also shows the screens that a service carries, its happs. Foundry, Lab and Planner have only those, and no `_ui` app: `hnav --app blood_foundry/foundry`, `hnav --app blood_lab/lab`, `hnav --app hero_planner/planner`.
+`hnav` is only a window. It also shows the screens that a service carries, its happs. Foundry, Lab, Planner and Business have only those, and no `_ui` app: `hnav --app blood_foundry/foundry`, `hnav --app blood_lab/lab`, `hnav --app hero_planner/planner`, `hnav --app blood_business/business`.
 
 `hoffice` is both in one: the document that you see is the one that an agent edits. The communicator has a window for each part: `hchat`, `hmail`, `hcal`, `hcontacts`.
 
