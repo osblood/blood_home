@@ -1,6 +1,6 @@
 # Getting Blood
 
-**Blood is pre-alpha, and a new version can refuse old code. So each repo names its version**, in `workspace.blood`, and `blood` picks that one itself. On 30 December 2026 most of our repos are on 0.0.28, and a few still on 0.0.26.
+**Blood is pre-alpha, and a new version can refuse old code. So each repo names its version**, in `workspace.blood`, and `blood` picks that one itself. Since 1 January 2027 all our repos are on 0.0.29.
 
 ## What you need first
 
@@ -26,8 +26,8 @@ It needs no root. It brings Blood, checked against a known SHA-256, the shared l
 
 ```bash
 curl -fsSL https://blood-lang.org/install.sh -o blood_install.sh
-sh blood_install.sh --version 0.0.28
-mkdir -p ~/.local && ln -s ~/.blood/toolchains/v0.0.28 ~/.local/blood
+sh blood_install.sh --version 0.0.29
+mkdir -p ~/.local && ln -s ~/.blood/toolchains/v0.0.29 ~/.local/blood
 export PATH=$HOME/.local/blood:$PATH
 blood --version
 ```
@@ -48,7 +48,7 @@ To learn the language, go to the source: [blood-lang.org](https://blood-lang.org
 
 ```bash
 blood toolchain list
-blood toolchain install 0.0.28
+blood toolchain install 0.0.29
 ```
 
 To move one repo to a newer version, set `toolchain` in its `workspace.blood`, read `~/.blood/default/share/migrations/UPGRADE.md`, and run all its tests. Move `blood_lib` first: the other repos take their libraries from it.
