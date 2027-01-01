@@ -1,8 +1,28 @@
 # Overview
 
-**`blood_code` holds the apps of Hero OS, written in Blood.** Hero OS is all of them together, and in Blood we call it Blood OS. The manual *Blood OS*, in this same repo, says what it is, how to install it and what we measured. This small book is for who works on the repos.
+**`blood_code`, our group on the Forge, holds the apps of Hero OS, written in Blood.** Hero OS is all of them together, and in Blood we call it Blood OS. The manual *Blood OS*, in this same repo, says what it is, how to install it and what we measured. This small book is for who works on the repos.
 
 The list of all repos, with their apps, is in one place: *The Repos* in that manual.
+
+## Why there are so many repos
+
+Each repo is one thing: a service, a tool or a library. So you can build, test and change one without the others. The price is that they have to agree on how they look and how they talk. That is what this book is about.
+
+## How it fits together
+
+<!-- mdbooklet:image width="100%" align="center" caption="From a contract to a service, and what the repos share" -->
+![The contract, hoschema, the service, and the shared repos](svg/parts.svg)
+
+1. A service begins with its **contract**: a schema that says what there is and what can be called.
+2. `hoschema` makes the types, the client and the list of methods from it. You write what the methods do.
+3. What comes out is **one file**: the server, its commands and its screens.
+4. Libraries, skills and these manuals are repos too. All lie beside each other in `~/hero/code`.
+
+## What makes it different
+
+- **Callers cannot tell Blood from Rust.** Most contracts are those of the services in Rust, so we can compare the two on the same work.
+- **All repos have the same Makefile**, with the same names for the same things.
+- **Every book begins in the same way.** See [Write a manual](03_write_a_manual.md).
 
 ## Contracts
 

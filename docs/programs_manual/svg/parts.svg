@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" role="img" aria-label="New code goes from the Forge to the build master, builders make the programs, and the proxy gives them to you">
+<defs><marker id="r" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8z" fill="#ff4258"/></marker><marker id="d" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8z" fill="#c9c3bc"/></marker></defs>
+<rect width="960" height="400" fill="#0a0a0a"/>
+<rect x="20" y="20" width="154" height="24" fill="#ff4258"/>
+<text x="28" y="37" font-size="14" fill="#0a0a0a" font-weight="600">WHO MAKES AN APP</text>
+<rect x="20" y="224" width="154" height="24" fill="#ff4258"/>
+<text x="28" y="241" font-size="14" fill="#0a0a0a" font-weight="600">WHO WANTS AN APP</text>
+<rect x="20" y="58" width="200" height="82" rx="6" fill="#161413" stroke="#3a3431" stroke-width="1.5"/>
+<text x="32" y="83" font-size="15" fill="#f4f1ee" font-weight="600">The Forge</text>
+<text x="32" y="106" font-size="13" fill="#c9c3bc">the source, and</text>
+<text x="32" y="126" font-size="13" fill="#c9c3bc">each new commit</text>
+<rect x="280" y="58" width="340" height="82" rx="6" fill="#161413" stroke="#ff4258" stroke-width="2"/>
+<text x="292" y="83" font-size="15" fill="#f4f1ee" font-weight="600">Build master: hbuildmaster</text>
+<text x="292" y="106" font-size="13" fill="#c9c3bc">what is built, and which build</text>
+<text x="292" y="126" font-size="13" fill="#c9c3bc">each branch serves</text>
+<rect x="680" y="58" width="260" height="82" rx="6" fill="#161413" stroke="#3a3431" stroke-width="1.5"/>
+<text x="692" y="83" font-size="15" fill="#f4f1ee" font-weight="600">Builders: hbuilder</text>
+<text x="692" y="106" font-size="13" fill="#c9c3bc">Linux: build and test</text>
+<text x="692" y="126" font-size="13" fill="#c9c3bc">a Mac: build</text>
+<polyline points="220,99 278,99" fill="none" stroke="#ff4258" stroke-width="2" marker-end="url(#r)"/>
+<polyline points="620,84 678,84" fill="none" stroke="#ff4258" stroke-width="2" marker-end="url(#r)"/>
+<polyline points="680,116 622,116" fill="none" stroke="#ff4258" stroke-width="2" marker-end="url(#r)"/>
+<rect x="680" y="262" width="260" height="82" rx="6" fill="#161413" stroke="#3a3431" stroke-width="1.5"/>
+<text x="692" y="287" font-size="15" fill="#f4f1ee" font-weight="600">The store</text>
+<text x="692" y="310" font-size="13" fill="#c9c3bc">the files, on more</text>
+<text x="692" y="330" font-size="13" fill="#c9c3bc">than one machine</text>
+<polyline points="560,140 560,200 810,200 810,260" fill="none" stroke="#ff4258" stroke-width="2" marker-end="url(#r)"/>
+<rect x="20" y="262" width="200" height="82" rx="6" fill="#161413" stroke="#3a3431" stroke-width="1.5"/>
+<text x="32" y="287" font-size="15" fill="#f4f1ee" font-weight="600">You</text>
+<text x="32" y="310" font-size="13" fill="#c9c3bc">curl, a browser,</text>
+<text x="32" y="330" font-size="13" fill="#c9c3bc">or a drive</text>
+<rect x="280" y="262" width="340" height="82" rx="6" fill="#161413" stroke="#ff4258" stroke-width="2"/>
+<text x="292" y="287" font-size="15" fill="#f4f1ee" font-weight="600">builds.twin.tf: hproxy</text>
+<text x="292" y="310" font-size="13" fill="#c9c3bc">web addresses that stay the same</text>
+<text x="292" y="330" font-size="13" fill="#c9c3bc">no account</text>
+<polyline points="400,140 400,260" fill="none" stroke="#ff4258" stroke-width="2" marker-end="url(#r)"/>
+<polyline points="280,303 222,303" fill="none" stroke="#ff4258" stroke-width="2" marker-end="url(#r)"/>
+</svg>

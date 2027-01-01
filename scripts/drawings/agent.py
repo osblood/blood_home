@@ -1,0 +1,15 @@
+from manual_draw import Drawing
+
+d = Drawing("blood_agent/docs/blood_agent_manual/svg/together.svg", 960, 560, "You give a task. A model says what it wants to do. The gate decides on each call and the room holds each command. What others would see waits for your yes")
+d.head(20, 20, "WHO GIVES WORK")
+d.box(20, 54, 290, 62, "You", ["in the window, or with hagent"]); d.box(335, 54, 290, 62, "A clock", ["a flow of Reflex"]); d.box(650, 54, 290, 62, "An editor, another app", ["over ACP, or a typed call"])
+for x in (230, 480, 795): d.line((x, 116), (x, 164))
+d.head(510, 126, "HAGENT"); d.frame(20, 166, 920, 124)
+d.box(40, 184, 260, 88, "A task", ["of an employee, with its", "steps and its costs"]); d.box(350, 184, 260, 88, "The gate", ["may this call be made?", "yes, no, or ask a person"], True); d.box(660, 184, 260, 88, "The room", ["for commands: no network,", "no keys, no home folder"], True)
+d.line((300, 228), (348, 228)); d.line((300, 256), (325, 256), (325, 281), (635, 281), (635, 228), (658, 228))
+d.line((390, 184), (390, 142), (270, 142), (270, 118)); d.text(276, 136, "asks you", 13)
+d.head(20, 326, "WHAT IT CALLS")
+d.box(20, 360, 290, 62, "A model, by the router", ["says what it wants to do"]); d.box(335, 360, 290, 62, "Your services", ["documents, mail, the web"]); d.box(650, 360, 290, 62, "Commands", ["tests, git, a compiler"])
+for x in (165, 480, 795): d.line((x, 290), (x, 358))
+d.head(20, 444, "ITS DATA"); d.box(20, 478, 920, 62, "One SQLite file", ["employees, tasks, questions, and a log of all that had an effect"]); d.line((325, 290), (325, 476))
+d.save()

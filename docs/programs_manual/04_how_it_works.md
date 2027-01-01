@@ -17,7 +17,7 @@ flowchart LR
 - **The store** keeps the files on more than one machine. A file that is lost at the master comes back from there.
 - **The proxy** (`hproxy`) is the door to the outside. It asks the build master for files over the binary protocol, and shows them as web addresses and as a drive.
 
-Builds older than a week go away, except those that a branch serves. They can always be made again.
+A build stays for a week. Older ones go away, except those that a branch serves, those of its newest commit, the last two good and the last two bad ones of each branch, and those that somebody asked to keep. The same commit can be built again, but then with the newest libraries.
 
 The apps in Rust are still built by an older farm, `hero_build_master`, with its own addresses.
 

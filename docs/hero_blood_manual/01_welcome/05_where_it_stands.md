@@ -16,11 +16,11 @@
 | foundry | reads and writes the same files as the one in Rust |
 | office | Word, Excel and PowerPoint. Not every feature of those formats |
 | communicator | mail, chat and calendar between Heroes. It does not replace the one in Rust: it has another contract |
-| agent | answers, reads, and writes after your yes. A coder can work beside you in a folder |
+| agent | answers, reads, and writes after your yes. A coder can work beside you in a folder, and solve a small issue alone up to the question to you. It never made a pull request on a real Forge yet |
 | reflex | runs one of our Heroes |
-| router | all 21 domains are there, and it is measured and tested. It does the work on one of our own Heroes; the others run the router in Rust |
+| router | all 22 domains are there, and it is measured and tested. It does the work on two of our own accounts since 30 December 2026 |
 | proxy | serves pages and passes calls. It serves five of our own sites, with `https` |
-| `hproc`, which keeps services running | all methods are there, and compared with the one in Rust. It does the work on both our Heroes. A new install still brings `hero_proc`, the one in Rust |
+| `hproc`, which keeps services running | all methods are there, and compared with the one in Rust. It does the work on both our Heroes. A new install brings it, unless `hero_proc`, the one in Rust, runs there already |
 | `hindex`, search for words | all of it is there, and compared with the one in Rust |
 | `hembed`, texts as numbers | all methods and models are there, and compared with the one in Rust on Linux. On a Mac it builds and passes its tests |
 

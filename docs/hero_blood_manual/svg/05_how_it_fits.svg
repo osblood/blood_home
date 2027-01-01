@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" role="img" aria-label="People, agents, the web and other Heroes come in through the router, which passes each call to one of the services. Each service keeps its own data on your machine">
+<defs><marker id="r" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8z" fill="#ff4258"/></marker><marker id="d" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8z" fill="#c9c3bc"/></marker></defs>
+<rect width="960" height="600" fill="#0a0a0a"/>
+<rect x="20" y="20" width="119" height="24" fill="#ff4258"/>
+<text x="28" y="37" font-size="14" fill="#0a0a0a" font-weight="600">WHO COMES IN</text>
+<rect x="20" y="54" width="215" height="62" rx="6" fill="#161413" stroke="#3a3431" stroke-width="1.5"/>
+<text x="32" y="79" font-size="15" fill="#f4f1ee" font-weight="600">You</text>
+<text x="32" y="102" font-size="13" fill="#c9c3bc">windows</text>
+<polyline points="127,116 127,148" fill="none" stroke="#ff4258" stroke-width="2" marker-end="url(#r)"/>
+<rect x="255" y="54" width="215" height="62" rx="6" fill="#161413" stroke="#3a3431" stroke-width="1.5"/>
+<text x="267" y="79" font-size="15" fill="#f4f1ee" font-weight="600">Your agents</text>
+<text x="267" y="102" font-size="13" fill="#c9c3bc">they ask first</text>
+<polyline points="362,116 362,148" fill="none" stroke="#ff4258" stroke-width="2" marker-end="url(#r)"/>
+<rect x="490" y="54" width="215" height="62" rx="6" fill="#161413" stroke="#3a3431" stroke-width="1.5"/>
+<text x="502" y="79" font-size="15" fill="#f4f1ee" font-weight="600">The web</text>
+<text x="502" y="102" font-size="13" fill="#c9c3bc">through hproxy</text>
+<polyline points="597,116 597,148" fill="none" stroke="#ff4258" stroke-width="2" marker-end="url(#r)"/>
+<rect x="725" y="54" width="215" height="62" rx="6" fill="#161413" stroke="#3a3431" stroke-width="1.5"/>
+<text x="737" y="79" font-size="15" fill="#f4f1ee" font-weight="600">Other Heroes</text>
+<text x="737" y="102" font-size="13" fill="#c9c3bc">over Mycelium</text>
+<polyline points="832,116 832,148" fill="none" stroke="#ff4258" stroke-width="2" marker-end="url(#r)"/>
+<rect x="20" y="150" width="920" height="62" rx="6" fill="#161413" stroke="#ff4258" stroke-width="2"/>
+<text x="32" y="175" font-size="15" fill="#f4f1ee" font-weight="600">The router: hrouter</text>
+<text x="32" y="198" font-size="13" fill="#c9c3bc">who calls, what they may do, and where it goes. One door for all</text>
+<polyline points="480,212 480,260" fill="none" stroke="#ff4258" stroke-width="2" marker-end="url(#r)"/>
+<rect x="20" y="232" width="248" height="24" fill="#ff4258"/>
+<text x="28" y="249" font-size="14" fill="#0a0a0a" font-weight="600">THE SERVICES, ONE FILE EACH</text>
+<rect x="20" y="262" width="920" height="176" rx="10" fill="none" stroke="#ff4258" stroke-width="2"/>
+<rect x="40" y="280" width="280" height="82" rx="6" fill="#161413" stroke="#3a3431" stroke-width="1.5"/>
+<text x="52" y="305" font-size="15" fill="#f4f1ee" font-weight="600">To work with</text>
+<text x="52" y="328" font-size="13" fill="#c9c3bc">mail, chat, calendar</text>
+<text x="52" y="348" font-size="13" fill="#c9c3bc">projects, documents</text>
+<rect x="340" y="280" width="280" height="82" rx="6" fill="#161413" stroke="#3a3431" stroke-width="1.5"/>
+<text x="352" y="305" font-size="15" fill="#f4f1ee" font-weight="600">To create with</text>
+<text x="352" y="328" font-size="13" fill="#c9c3bc">photos, drawings</text>
+<text x="352" y="348" font-size="13" fill="#c9c3bc">3D, film, music</text>
+<rect x="640" y="280" width="280" height="82" rx="6" fill="#161413" stroke="#3a3431" stroke-width="1.5"/>
+<text x="652" y="305" font-size="15" fill="#f4f1ee" font-weight="600">Underneath</text>
+<text x="652" y="328" font-size="13" fill="#c9c3bc">data, search, flows</text>
+<text x="652" y="348" font-size="13" fill="#c9c3bc">agents, repositories</text>
+<rect x="40" y="376" width="880" height="46" rx="6" fill="#161413" stroke="#ff4258" stroke-width="2"/>
+<text x="52" y="401" font-size="15" fill="#f4f1ee" font-weight="600">hproc starts them, and starts them again when one stops</text>
+<polyline points="480,438 480,462" fill="none" stroke="#ff4258" stroke-width="2" marker-end="url(#r)"/>
+<rect x="20" y="464" width="920" height="62" rx="6" fill="#161413" stroke="#3a3431" stroke-width="1.5"/>
+<text x="32" y="489" font-size="15" fill="#f4f1ee" font-weight="600">Your data</text>
+<text x="32" y="512" font-size="13" fill="#c9c3bc">files in your home folder: a database for each service, and repositories</text>
+<text x="480" y="566" font-size="14" fill="#c9c3bc" text-anchor="middle">All of this is on one machine that is yours: Linux or a Mac</text>
+</svg>

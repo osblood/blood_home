@@ -20,14 +20,14 @@ This manual is about what came of it: **Blood OS, parts of Hero OS written again
 | Failures are in the type | `fails { ... }` says how a call can go wrong, and the compiler asks what you do about it |
 | Tests need no mocks library | a test gives a function another file system or another clock, in one line |
 | It compiles fast | our router: 27 to 34 seconds for a release from nothing. The one in Rust takes 585, and has more code in it |
-| One app at the end | no runtime to install. Ours are between 4 and 24 MB |
+| One app at the end | no runtime to install. Ours are a few MB, and the largest service, the router, is 26 MB |
 | It is made for agents too | a new project comes with an `AGENTS.md`, and the errors say what to do. We keep a [repo of skills](https://forge.ourworld.tf/blood_code/blood_skills) beside it |
 
 ## What we want
 
 - **Show what we made**, also the parts that are not finished.
 - **Measure, and say it as it is.** Where Rust is better, it is [in the same table](../05_results/01_blood_and_rust.md).
-- **Give something back.** All of it is open, under Apache 2.0. Take a library, a service, or only an idea.
+- **Give something back.** Almost all of it is open, under Apache 2.0. Of our newest apps there is only the program so far. Take a library, a service, or only an idea.
 
 ## Who made what
 

@@ -111,12 +111,12 @@ bash ~/hero/code/blood_lab/scripts/hlab_build.sh [OPTIONS] [SET | APP...]
 
 | Set | Has |
 |---|---|
-| `minimal` | `hero_router` |
+| `minimal` | `hrouter` |
 | `core` | minimal, and `hreflex`, `hfoundry`, `hcode`, `hdocs`, `hoffice`, `hagent`, `hnav` |
 | `workstation` | core, and `hcommunicator`, `hplanner`, `hbiz`, `hboard`, `hpub` |
-| `developer` | workstation, and `hoschema`, `hbuildmaster`, `ui_tools`, `skills`, `hrouter`, `hproxy` |
+| `developer` | workstation, and `hoschema`, `hbuildmaster`, `ui_tools`, `skills`, `hproc`, `hsal`, `hindex`, `hembed`, `hproxy`, `hbuilder` |
 
-In a new install `hreflex` answers as the service `hero_reflex`, the name that the others ask for. A Rust `hero_reflex` that is already here stays. Only `hero_router`, and `hero_proc` under it, come from Rust.
+In a new install `hreflex` answers as the service `hero_reflex`, the name that the others ask for. A Rust `hero_reflex` that is already here stays. It is the same with `hrouter` and the Rust `hero_router`, and with `hproc`, which keeps the services running, and the Rust `hero_proc`. In `developer`, the last six are installed and not started.
 
 ## From then on
 

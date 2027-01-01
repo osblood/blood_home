@@ -20,6 +20,32 @@ Is `~/hero/bin` not in your `PATH` yet? Then add this line to `~/.bashrc` or `~/
 export PATH=$HOME/hero/bin:$PATH
 ```
 
+## Why it is there
+
+To build an app you need its source, the language Blood at the right version, and time. Most people only want to use it. So each push to our source is built by machines of ours, and what comes out is put at an address that stays the same.
+
+| You can | Read |
+|---|---|
+| get one app, or bring all of yours up to date | this page |
+| look around in a browser, or open it all as a drive | [Look around](02_as_a_drive.md) |
+| have your own app built there | [Build yours](03_build_yours.md) |
+| see why something did not come | [When it fails](05_when_it_fails.md) |
+
+## How it fits together
+
+<!-- mdbooklet:image width="100%" align="center" caption="From a new commit to a file on your computer" -->
+![The Forge, the build master, the builders, the store and the proxy](svg/parts.svg)
+
+The build master sees a new commit and gives it to the builders, one for each kind of computer. On Linux they also run its tests. What works becomes the newest at its address. You ask for that address, and get the file. More in [How it works](04_how_it_works.md).
+
+## What makes it different
+
+- **No account, and no program to install first.** `curl` is enough.
+- **One address for the newest**, for each app and each kind of computer.
+- **A build that fails takes nothing away.** You keep getting the last one that worked.
+- **Each file has its checksum and its commit**, so you can see what you have and where it came from.
+- **It is made with our own apps**: the build master, the builders and the proxy are in Blood too.
+
 ## For which computers
 
 | Computer | Its name here |

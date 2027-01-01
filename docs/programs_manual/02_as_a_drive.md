@@ -13,4 +13,4 @@ curl https://builds.twin.tf/blood_code/blood_planner/development/linux-x86_64/
 - A download that broke off goes on with `curl -C - -O <address>`.
 - To fetch an app only when it changed: `curl --etag-save hplanner.tag --etag-compare hplanner.tag -fsSLO <address>`.
 
-**Apps of a repo that is not public are not there.** You see those in the app of the build master, when you may use it.
+**Apps of a repo that is not public are not there, unless we opened them for download.** Then you get the program, and not the source. The others you see in the app of the build master, when you may use it.

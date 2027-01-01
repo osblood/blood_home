@@ -8,6 +8,25 @@
 | **a Hero** | one machine, or one account on it, with Hero OS on it. It works for one person or one team |
 | **Blood OS** | Hero OS, written in Blood. This manual is about it |
 
+## Why we have it
+
+Your mail is at one company, your chats at another, your plans at a third, and now your AI at a fourth. Each keeps a piece of you, and you carry things from one to the other. When one stops or doubles its price, you have a problem. And an AI that sees only what you paste can do little for you.
+
+So we wanted one place that is yours, where all of it is together, and where agents can work with it under your rules.
+
+## How it fits together
+
+<!-- mdbooklet:image width="100%" align="center" caption="Everything comes in by one door, and your data stays on your machine" -->
+![Who comes in, the router, the services and your data](../svg/05_how_it_fits.svg)
+
+1. **You, an agent, a website and another Hero use the same methods.** What you can click, an agent can call.
+2. **The router is the one door.** It knows who calls and what they may do.
+3. **Each service is one file**, with its server, its commands and its screens. It does one thing and keeps its own data.
+4. **`hproc` keeps them running**, and starts one again when it stops.
+5. **The data is in files in your home folder.** So you can copy it, and move to another machine.
+
+More in [How a call travels](../03_how_it_works/01_how_a_call_travels.md).
+
 ## What makes it different
 
 **Your Hero is your double on the network.** What you have and do is in one place, and your agents work there. The world comes to it, in place of you going to ten companies.
@@ -54,4 +73,4 @@ The full list is in the [glossary](../06_community/04_glossary.md).
 
 Most services here keep the contract of the Hero service in Rust: the same methods, the same ids, the same stored files. So the two can run beside each other, and we can compare them on the same work. Whiteboards, mail and the agent have a contract of their own.
 
-Two apps of a Blood OS install are the Rust ones: `hero_router`, and `hero_proc`, which keeps the others running. There is a router, a keeper of services and a proxy in Blood too: `hrouter`, `hproc` and `hproxy`. They already do the work on machines of our own, but an install does not bring them yet.
+Underneath there is a choice too. A new install brings the router and the keeper of services in Blood, `hrouter` and `hproc`. Where the Rust ones run already, `hero_router` and `hero_proc`, they stay.
