@@ -27,7 +27,7 @@ export PATH=$HOME/hero/bin:$PATH
 | Linux on Intel or AMD: Ubuntu and Debian, not Alpine | `linux-x86_64` |
 | a Mac with Apple Silicon | `macos-arm64` |
 
-There is nothing yet for Linux on ARM, and nothing for an Intel Mac or Windows. `hmycelium` is there for Linux only.
+There is nothing yet for Linux on ARM, and nothing for an Intel Mac or Windows.
 
 ## One file, by its address
 

@@ -37,4 +37,4 @@ hbuildmaster build blood_code/blood_planner     # build it now
 
 - A `Makefile` with a target `release` or `build` that puts the app in `target/`.
 - The libraries `blood_lib`, `blood_oschema` and `poraui` stand beside the repo; the builder brings them.
-- On Linux the build runs in a container with Blood 0.0.28 and 0.0.29, Rust, the window libraries and OpenSSL. On the Mac it runs without a container, and without the headers of OpenSSL.
+- On Linux the build runs in a container with Blood 0.0.28 and 0.0.29, Rust, the window libraries and OpenSSL. On the Mac it runs without a container. A repo that needs OpenSSL there takes the one of Homebrew in its `repo.mk`, as `blood_mycelium` does.
