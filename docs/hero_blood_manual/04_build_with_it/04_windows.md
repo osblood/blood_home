@@ -96,4 +96,4 @@ The same tools work for an agent: it can take a picture, read what is on the scr
 - Call it from another task, never from `draw`: a window that waits is a window that hangs. `ui_debug.run_with` has a place for answers that come in later.
 - Keep nothing in the window that you want to have tomorrow. That belongs in the service.
 
-Examples to read: `blood_whiteboard/ui` and `blood_planner/ui`. They still use the older name of PoraUI in their code, `hero`.
+An example to read: `blood_whiteboard/ui`. It still uses the older name of PoraUI in its code, `hero`.

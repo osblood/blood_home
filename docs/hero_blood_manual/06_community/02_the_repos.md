@@ -6,7 +6,7 @@
 
 | Repo | Apps | What it is |
 |---|---|---|
-| [blood_planner](https://forge.ourworld.tf/blood_code/blood_planner) | `hplanner`, `hplanner_ui` | Projects, boards, plans, money and time |
+| [blood_planner](https://forge.ourworld.tf/blood_code/blood_planner) | `hplanner` | Projects, boards, plans, money and time |
 | [blood_business](https://forge.ourworld.tf/blood_code/blood_business) | `hbiz`, `hbiz_ui` | Customers, deals, contracts, invoices, books and people |
 | [blood_communicator](https://forge.ourworld.tf/blood_code/blood_communicator) | `hcommunicator`, `hmail`, `hchat`, `hcal`, `hcontacts` | Contacts, calendar, mail and messages |
 | [blood_whiteboard](https://forge.ourworld.tf/blood_code/blood_whiteboard) | `hboard`, `hboard_ui` | Whiteboards for several people |
@@ -62,4 +62,4 @@ Libraries that you can use without the rest of Blood OS:
 
 ## Names
 
-An app that you run has a short name with **`h`** in front. A window has `_ui` behind it. Foundry and Lab have no window of their own: `hnav` shows their screens. The socket and the data keep the long name of the service, such as `blood_whiteboard`, because other Heroes know it by that name. `hlab apps list` shows both.
+An app that you run has a short name with **`h`** in front. A window has `_ui` behind it. Foundry, Lab and Planner have no window of their own: `hnav` shows their screens. The socket and the data keep the long name of the service, such as `blood_whiteboard`, because other Heroes know it by that name. `hlab apps list` shows both.

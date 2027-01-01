@@ -35,7 +35,7 @@ You get a planner, whiteboards, an office suite, mail and chat, a business regis
 |---|---|
 | **a Hero** | one install, on one machine, of one person or team |
 | **a service** | an app that keeps data and answers calls, such as `hplanner` |
-| **a window** | an app that shows a service, such as `hplanner_ui` |
+| **a window** | an app that shows a service, such as `hchat` |
 | **the router** | the one door for calls. It knows who calls and what they may do |
 | **a happ** | a screen that a service carries with it, and the Navigator shows |
 | **a flow** | a small script with steps, checked before it runs |
