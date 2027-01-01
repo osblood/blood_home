@@ -1214,7 +1214,7 @@ html,body{-webkit-font-smoothing:antialiased}
 <li><strong>No security review.</strong> Blood itself says that its cryptography and TLS are unaudited. Do not put this on the open internet with data that matters.</li>
 <li><strong>The proxy never renewed a real certificate yet.</strong> Asking Let&#39;s Encrypt for one was tried with their test service only. It speaks TLS 1.3 and HTTP/1.1, nothing older or newer.</li>
 <li><strong>Other platforms than Linux and macOS.</strong> These two are our first test platforms. Windows, phones and other machines do not work yet, and will come very fast. Intel Macs cannot work: there is no Blood for them.</li>
-<li><strong>What <code>hlab</code> downloads is for Linux on Intel and AMD only.</strong> It runs on Ubuntu and Debian, not on Alpine. For a Mac there is a <a href="https://github.com/osblood/blood_release/releases/latest" target="_blank" rel="noopener noreferrer">package</a>, and every app <a href="#page-6">as a single file</a>.</li>
+<li><strong>What <code>hlab</code> downloads is for Linux on Intel and AMD, and for a Mac with Apple Silicon.</strong> On Linux it runs on Ubuntu and Debian, not on Alpine. On a Mac the download by <code>hlab</code> is new, and not tried much yet. For a Mac there is also a <a href="https://github.com/osblood/blood_release/releases/latest" target="_blank" rel="noopener noreferrer">package</a>, and every app <a href="#page-6">as a single file</a>.</li>
 <li><strong>Rights by group</strong> are not there: a named right works only for admins.</li>
 </ul>
 <h2 id="sec-31">What we promise</h2>
@@ -1243,7 +1243,7 @@ html,body{-webkit-font-smoothing:antialiased}
 <span class="hl" style="--l:#323232;--d:#c0c5ce">curl </span><span class="hl" style="--l:#323232;--d:#c0c5ce">-</span><span class="hl" style="--l:#323232;--d:#c0c5ce">fsSL https</span><span class="hl" style="--l:#323232;--d:#c0c5ce">:</span><span class="hl" style="--l:#323232;--d:#c0c5ce">//</span><span class="hl" style="--l:#323232;--d:#c0c5ce">builds</span><span class="hl" style="--l:#323232;--d:#c0c5ce">.</span><span class="hl" style="--l:#63a35c;--d:#bf616a">twin</span><span class="hl" style="--l:#323232;--d:#c0c5ce">.</span><span class="hl" style="--l:#63a35c;--d:#bf616a">tf</span><span class="hl" style="--l:#323232;--d:#c0c5ce">/</span><span class="hl" style="--l:#323232;--d:#c0c5ce">latest</span><span class="hl" style="--l:#323232;--d:#c0c5ce">/</span><span class="hl" style="--l:#323232;--d:#c0c5ce">install</span><span class="hl" style="--l:#323232;--d:#c0c5ce">.</span><span class="hl" style="--l:#63a35c;--d:#bf616a">sh </span><span class="hl" style="--l:#323232;--d:#c0c5ce">| </span><span class="hl" style="--l:#323232;--d:#c0c5ce">sh </span><span class="hl" style="--l:#323232;--d:#c0c5ce">-</span><span class="hl" style="--l:#323232;--d:#c0c5ce">s </span><span class="hl" style="--l:#323232;--d:#c0c5ce">-- </span><span class="hl" style="--l:#323232;--d:#c0c5ce">hnav hplanner      </span><span class="hl" style="--l:#969896;--d:#65737e"># get these, or bring them up to date</span></code></pre>
 <p>They go to <code>~/hero/bin</code>, each checked by its checksum. The files themselves are at <a href="https://builds.twin.tf/latest/development/" target="_blank" rel="noopener noreferrer">builds.twin.tf/latest/development</a>, in the folders <code>linux-x86_64</code> and <code>macos-arm64</code>. This line only brings the files: start a service with its own <code>--start</code>. More is in the book <em>Get and Build Apps</em>, in the same repo as this one.</p>
 <h2 id="sec-35">Install or Build with <code>hlab</code></h2>
-<p>There are two ways with <code>hlab</code>: download the apps on Linux, or build them on your own machine.</p>
+<p>There are two ways with <code>hlab</code>: download the apps, or build them on your own machine.</p>
 <div class="mdbooklet-table-scroll"><table>
 <thead>
 <tr>
@@ -1255,8 +1255,8 @@ html,body{-webkit-font-smoothing:antialiased}
 <tbody>
 <tr>
 <td>Works on</td>
-<td>Linux on Intel and AMD, with Ubuntu or Debian</td>
-<td>the same, and a Mac with Apple Silicon and macOS 15</td>
+<td>Linux on Intel and AMD, with Ubuntu or Debian, and a Mac with Apple Silicon</td>
+<td>the same; a Mac needs macOS 15</td>
 </tr>
 <tr>
 <td>Needs</td>
@@ -1334,7 +1334,7 @@ html,body{-webkit-font-smoothing:antialiased}
 <tbody>
 <tr>
 <td><code>--build</code></td>
-<td>builds here. Without it the script downloads. On a Mac it always builds</td>
+<td>builds here. Without it the script downloads.</td>
 </tr>
 <tr>
 <td><code>--dry-run</code></td>
@@ -1372,8 +1372,8 @@ html,body{-webkit-font-smoothing:antialiased}
 </thead>
 <tbody>
 <tr>
-<td><code>HERO_BUILD_FARM_URL</code></td>
-<td><code>https://herobuilds.gent02.grid.tf</code></td>
+<td><code>HERO_BUILDS_URL</code></td>
+<td><code>https://builds.twin.tf</code></td>
 </tr>
 <tr>
 <td><code>FORGE_KEY</code></td>

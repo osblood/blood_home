@@ -38,11 +38,11 @@ They go to `~/hero/bin`, each checked by its checksum. The files themselves are 
 
 ## Install or Build with `hlab`
 
-There are two ways with `hlab`: download the apps on Linux, or build them on your own machine.
+There are two ways with `hlab`: download the apps, or build them on your own machine.
 
 | | Download | Build |
 |---|---|---|
-| Works on | Linux on Intel and AMD, with Ubuntu or Debian | the same, and a Mac with Apple Silicon and macOS 15 |
+| Works on | Linux on Intel and AMD, with Ubuntu or Debian, and a Mac with Apple Silicon | the same; a Mac needs macOS 15 |
 | Needs | `curl`, `screen` | a compiler as well |
 | Good for | trying it, servers | changing the code |
 
@@ -107,7 +107,7 @@ bash ~/hero/code/blood_lab/scripts/hlab_build.sh [OPTIONS] [SET | APP...]
 
 | Option | Does |
 |---|---|
-| `--build` | builds here. Without it the script downloads. On a Mac it always builds |
+| `--build` | builds here. Without it the script downloads. |
 | `--dry-run` | prints what it would do, changes nothing |
 | `--only-hlab` | stops when `hlab` is there |
 | `--branch NAME` | uses another branch than `development` for hlab |
