@@ -69,7 +69,7 @@ These are new. [Install them with one line](../02_use_it/01_install.md), as all 
 
 | App | What it is | Manual |
 |---|---|---|
-| `hmeet` | Meetings: talk and show your screen | [videoconf](https://publisher.twin.tf/osblood/videoconf/) |
+| `hmeet` | Meetings: talk and show your screen | [meet](https://publisher.twin.tf/osblood/meet/) |
 | `hacp` | One place to start and follow your coding agents | [acp](https://publisher.twin.tf/osblood/acp/) |
 | `haibroker` | One place for all your AI models, with limits and costs | [aibroker](https://publisher.twin.tf/osblood/aibroker/) |
 | `hledger` | A blockchain for a group that knows its members. A prototype | [ledger](https://publisher.twin.tf/osblood/ledger/) |

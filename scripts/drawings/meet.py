@@ -1,5 +1,5 @@
 from manual_draw import Drawing
-d = Drawing("blood_videoconf/docs/blood_videoconf_manual/svg/parts.svg", 960, 540, "Each person runs hmeet. Sound, camera and screen go directly when there is a way, or sealed over the nodes of Mycelium when both switch that on")
+d = Drawing("blood_meet/docs/blood_meet_manual/svg/parts.svg", 960, 540, "Each person runs hmeet. Sound, camera and screen go directly when there is a way, or sealed over the nodes of Mycelium when both switch that on")
 d.head(20, 20, "YOU"); d.head(660, 20, "THE OTHER ONE")
 for x, who in ((20, "Your computer"), (660, "Their computer")):
     d.box(x, 54, 280, 82, who, ["microphone and speaker", "camera on a Mac, and screen"])
@@ -14,7 +14,7 @@ d.box(20, 368, 280, 82, "On your disk", ["your key", "your contacts"]); d.box(66
 d.box(350, 368, 260, 82, "What is not there", ["a meeting server", "a list of people"])
 d.text(480, 502, "Two people in a call, for now.", 14, middle=True); d.save()
 
-S = "blood_videoconf/docs/blood_videoconf_manual/svg/"
+S = "blood_meet/docs/blood_meet_manual/svg/"
 d = Drawing(S + "02_find.svg", 960, 400, "On the same network the copies find each other. On another network both switch on Mycelium, and one sends a link")
 d.head(20, 20, "SAME NETWORK")
 d.box(20, 56, 350, 102, "You: hmeet", ["calls out every second: here I am", "with your name, handle and key", "open to all on this network"], True)
