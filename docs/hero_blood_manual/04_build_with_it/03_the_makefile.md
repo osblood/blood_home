@@ -1,6 +1,6 @@
 # The Standard Makefile
 
-**Every service repo has the same Makefile.** Know one, and you know all. `make` alone shows what it can do.
+**Know one repo, and you know all.** `hlab.toml` says what is in a repo, and the program `hlab` knows how that is built. The `Makefile` is the same few lines everywhere: it hands each word on, so `make build` is `hlab make build`. `make` alone shows what there is to do.
 
 ![The standard Makefile](../svg/07_makefile.svg)
 
@@ -29,31 +29,29 @@
 
 ## Set it up in a new repo
 
-```bash
-S=~/hero/code/blood_skills/skills/blood_makefile/resources
-cd ~/hero/code/my_repo
-cp $S/Makefile Makefile
-cp ~/hero/code/blood_lib/scripts/lib.mk lib.mk
-make
+The script of [Your First Service](02_your_first_service.md) does this for you. By hand: `cp ../blood_lib/scripts/thin.mk Makefile`, and a file `hlab.toml`:
+
+```toml
+[[program]]
+name = "hnotes"
+dir = "server"
 ```
 
-The script of [Your First Service](02_your_first_service.md) does this for you.
+## What is in the repo: `hlab.toml`
 
-## What is special in one repo: `repo.mk`
-
-`repo.mk` is optional. It holds settings and extra targets, and never a standard target again.
-
-| Setting | Default |
+| You have | You write |
 |---|---|
-| `NAME` | the first folder in `services/`. Set it when that is a contract of a Rust service |
-| `DIR`, `PKG` | `server`, and the package name in its `package.blood` |
-| `CONTRACT` | `NAME`. Set it when the folder in `services/` has the name of the Rust service: `blood_planner` has `CONTRACT = hero_planner` |
-| `SCHEMAS` | `services/<CONTRACT>/oschemas` |
-| `INTEGRATION_CMD`, `COMPAT_CMD` | the two `run.sh` scripts, when they exist |
+| a service | `[[program]]` with `name` and `dir`, the folder of its package |
+| a window | the same, with `kind = "window"` |
+| a page for a browser | the same, with `kind = "web"` |
+| pictures of each scene of the window | `[[pictures]]` with `program` and `scenes` |
+| a step that only this repo needs | `[[task]]` with `name`, `line` and `run`: programs with their arguments, no shell |
+
+A longer step is a file in `scripts/`, and its task calls that.
 
 ## Rules
 
-1. **Never change the Makefile of one repo.** Change the shared one in `blood_skills`, raise its version, and copy it to all repos.
-2. **The commit is written only when all is committed.** `make` writes it to `<DIR>/stamp.blood`, which is not in Git.
-3. **Every target has a `##` line,** or `make` does not show it.
+1. **Never change the Makefile of one repo.** It is `blood_lib/scripts/thin.mk`. Two repos need the same step? Then it belongs in `hlab`.
+2. **The commit is written only when all is committed.** `hlab` writes it to `<DIR>/stamp.blood`, which is not in Git.
+3. **Every task has a `line`,** which `make` shows.
 4. **No secrets, machine addresses or names, and no target that deletes data.**

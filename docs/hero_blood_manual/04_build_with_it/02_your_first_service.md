@@ -93,7 +93,7 @@ The first line says all that it may touch: the database, the place of the rows, 
 │   ├── gen/                   made by oschema, not in Git
 │   └── stamp.blood            made by make, not in Git
 ├── ui/                        the window, optional: an app of its own
-├── lib.mk                     where the shared libraries come from: the newest of the branch
+├── hlab.toml, Makefile        what is built here, and the few lines that call hlab
 └── integration_test/run.sh
 ```
 

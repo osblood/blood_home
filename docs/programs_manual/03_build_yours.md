@@ -37,6 +37,6 @@ From another Hero that may use it, open its app: `hnav NAME:blood_buildmaster/bu
 
 ## What is needed of a repo
 
-- A `Makefile` with a target `release` or `build` that puts the app in `target/`.
+- An `hlab.toml` that names the apps, and the standard `Makefile`. A repo without `hlab.toml` needs a `Makefile` with a target `release` or `build` that puts the app in `target/`.
 - The libraries `blood_lib`, `blood_oschema` and `poraui` stand beside the repo; the builder brings them.
-- On Linux the build runs in a container with Blood 0.0.28 and 0.0.29, Rust, the window libraries and OpenSSL. On the Mac it runs without a container. A repo that needs OpenSSL there takes the one of Homebrew in its `repo.mk`, as `blood_mycelium` does.
+- On Linux the build runs in a container with Blood 0.0.28 and 0.0.29, Rust, the window libraries and OpenSSL. On the Mac it runs without a container. For a repo that needs OpenSSL there, hlab takes the one of Homebrew.
